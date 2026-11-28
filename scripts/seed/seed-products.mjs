@@ -1,9 +1,10 @@
 /**
- * Adds 100 sample products (with photos, prices, categories and Arabic/English
- * text) to your Sanity dataset, from scripts/seed/products.json.
+ * Adds 2000 cheap sample products (photos, prices, categories, Arabic/English
+ * text) to your Sanity dataset, built from scripts/seed/products.json:
+ * 194 base products plus size/pack/edition variants of them.
  *
- *   npm run seed            add the products (safe to run again: existing ones are
- *                           skipped, only their price is updated to the one in products.json)
+ *   npm run seed               add the products. Safe to run again: existing ones are
+ *                              skipped, only their price is updated to match products.json
  *   npm run seed -- --delete   remove everything this script added
  *
  * Reads NEXT_PUBLIC_SANITY_PROJECT_ID, NEXT_PUBLIC_SANITY_DATASET and
@@ -56,7 +57,58 @@ const client = createClient({
 
 const data = JSON.parse(readFileSync(join(here, 'products.json'), 'utf8'));
 const categoryId = (slug) => `seed-category-${slug}`;
-const productId = (sourceId) => `seed-product-${sourceId}`;
+
+const MIN_PRICE = 0.99;
+const MAX_PRICE = 29.99;
+/** Keeps every price cheap and ending in .99 (e.g. 7.99). */
+const cheapPrice = (value) => Math.min(MAX_PRICE, Math.max(MIN_PRICE, Math.floor(value) + 0.99));
+
+/**
+ * The full list of products to create, in homepage order: the base products first,
+ * then variants taken round-robin (1st variant of every product, then the 2nd, ...)
+ * until `data.target` products are reached.
+ */
+const buildProducts = () => {
+    const groupOf = new Map(data.categories.map((category) => [category.slug, category.variantGroup]));
+
+    const base = data.products.map((product) => ({
+        _id: `seed-product-${product.sourceId}`,
+        title: product.title,
+        titleAr: product.titleAr,
+        description: product.description,
+        descriptionAr: product.descriptionAr,
+        price: product.price,
+        imageUrl: product.image,
+        category: product.category,
+    }));
+
+    const variants = [];
+    const maxOptions = Math.max(...Object.values(data.variantGroups).map((options) => options.length));
+    for (let k = 0; k < maxOptions && base.length + variants.length < data.target; k++) {
+        for (const product of data.products) {
+            if (base.length + variants.length >= data.target) break;
+            const option = data.variantGroups[groupOf.get(product.category)]?.[k];
+            if (!option) continue;
+
+            // Rotate through the product's other photos so variants don't all look identical.
+            const photos = product.images.length > 0 ? product.images : [product.image];
+            variants.push({
+                _id: `seed-product-${product.sourceId}-v${k + 1}`,
+                title: `${product.title} - ${option.en}`,
+                titleAr: `${product.titleAr} - ${option.ar}`,
+                description: `${product.description} Option: ${option.en}.`,
+                descriptionAr: `${product.descriptionAr} الخيار: ${option.ar}.`,
+                price: cheapPrice(product.price * option.priceFactor),
+                imageUrl: photos[k % photos.length],
+                category: product.category,
+            });
+        }
+    }
+
+    return [...base, ...variants];
+};
+
+const inChunks = (items, size) => Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, (i + 1) * size));
 
 const runWithConcurrency = async (items, limit, worker) => {
     let next = 0;
@@ -70,9 +122,10 @@ const runWithConcurrency = async (items, limit, worker) => {
 };
 
 const seed = async () => {
-    console.log(`📦 Adding ${data.categories.length} categories and ${data.products.length} products to "${projectId}/${dataset}"...`);
+    const products = buildProducts();
+    console.log(`📦 Adding ${data.categories.length} categories and ${products.length} products to "${projectId}/${dataset}"...`);
 
-    // Categories (createOrReplace: running again just refreshes them).
+    // 1. Categories (createOrReplace: running again just refreshes them).
     const categoriesTx = client.transaction();
     for (const category of data.categories) {
         categoriesTx.createOrReplace({
@@ -86,70 +139,75 @@ const seed = async () => {
     await categoriesTx.commit();
     console.log(`✅ ${data.categories.length} categories ready`);
 
-    const existingDocs = await client.fetch(`*[_type == "product" && _id in $ids]{ _id, price }`, {
-        ids: data.products.map((product) => productId(product.sourceId)),
-    });
-    const existing = new Set(existingDocs.map((doc) => doc._id));
-
-    // Products added by an earlier run keep everything except the price, which follows products.json.
-    const priceById = new Map(data.products.map((product) => [productId(product.sourceId), product.price]));
-    const outdated = existingDocs.filter((doc) => doc.price !== priceById.get(doc._id));
+    // 2. Products added by an earlier run keep everything except the price, which follows products.json.
+    const existingDocs = await client.fetch(`*[_type == "product" && _id match "seed-product-*"]{ _id, price }`);
+    const existing = new Map(existingDocs.map((doc) => [doc._id, doc.price]));
+    const outdated = products.filter((product) => existing.has(product._id) && existing.get(product._id) !== product.price);
+    for (const chunk of inChunks(outdated, 200)) {
+        const tx = client.transaction();
+        for (const product of chunk) tx.patch(product._id, (patch) => patch.set({ price: product.price }));
+        await tx.commit();
+    }
     if (outdated.length > 0) {
-        const pricesTx = client.transaction();
-        for (const doc of outdated) {
-            pricesTx.patch(doc._id, (patch) => patch.set({ price: priceById.get(doc._id) }));
-        }
-        await pricesTx.commit();
         console.log(`💲 Updated the price of ${outdated.length} products that were already added`);
     }
 
-    let created = 0;
-    let skipped = 0;
-    const failed = [];
+    const toCreate = products.filter((product) => !existing.has(product._id));
+    if (toCreate.length === 0) {
+        console.log(`\n✅ Done: 0 added, ${products.length} already existed.`);
+        return;
+    }
 
-    // Oldest first, so the first product in the file ends up first on the homepage (newest first).
-    const products = [...data.products].reverse();
-
-    await runWithConcurrency(products, 4, async (product) => {
-        const id = productId(product.sourceId);
-        if (existing.has(id)) {
-            skipped++;
-            return;
-        }
-
+    // 3. Upload each photo once (variants share photos with their base product).
+    const imageUrls = [...new Set(toCreate.map((product) => product.imageUrl))];
+    console.log(`🖼️  Uploading ${imageUrls.length} photos (this is the slow part)...`);
+    const assetIdByUrl = new Map();
+    let uploaded = 0;
+    await runWithConcurrency(imageUrls, 6, async (url) => {
         try {
-            const response = await fetch(product.image);
-            if (!response.ok) {
-                throw new Error(`image download failed (HTTP ${response.status})`);
-            }
-            const imageBuffer = Buffer.from(await response.arrayBuffer());
-            const asset = await client.assets.upload('image', imageBuffer, {
-                filename: `${id}${product.image.match(/\.\w+$/)?.[0] ?? ''}`,
+            const response = await fetch(url);
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+            const asset = await client.assets.upload('image', Buffer.from(await response.arrayBuffer()), {
+                filename: url.split('/').slice(-2).join('-'),
             });
+            assetIdByUrl.set(url, asset._id);
+        } catch (error) {
+            console.error(`  ⚠️  Photo failed (${error.message}): ${url}`);
+        }
+        uploaded++;
+        if (uploaded % 50 === 0 || uploaded === imageUrls.length) {
+            console.log(`  ${uploaded}/${imageUrls.length} photos`);
+        }
+    });
 
-            await client.createIfNotExists({
-                _id: id,
+    // 4. Create the products in batches. Oldest first, so the first products in the
+    //    list end up first on the homepage (it shows the newest first).
+    const ready = toCreate.filter((product) => assetIdByUrl.has(product.imageUrl));
+    const skippedNoPhoto = toCreate.length - ready.length;
+    let created = 0;
+    for (const chunk of inChunks([...ready].reverse(), 100)) {
+        const tx = client.transaction();
+        for (const product of chunk) {
+            tx.createIfNotExists({
+                _id: product._id,
                 _type: 'product',
                 title: product.title,
                 titleAr: product.titleAr,
                 description: product.description,
                 descriptionAr: product.descriptionAr,
                 price: product.price,
-                image: { _type: 'image', asset: { _type: 'reference', _ref: asset._id } },
+                image: { _type: 'image', asset: { _type: 'reference', _ref: assetIdByUrl.get(product.imageUrl) } },
                 category: { _type: 'reference', _ref: categoryId(product.category) },
             });
-
-            created++;
-            console.log(`  [${created + skipped}/${products.length}] ${product.title}`);
-        } catch (error) {
-            failed.push(product.title);
-            console.error(`  ⚠️  ${product.title}: ${error.message}`);
         }
-    });
+        await tx.commit();
+        created += chunk.length;
+        console.log(`  ${created}/${ready.length} products`);
+    }
 
-    console.log(`\n✅ Done: ${created} added, ${skipped} already existed, ${failed.length} failed.`);
-    if (failed.length > 0) {
-        console.log('   Run the same command again to retry the failed ones.');
+    console.log(`\n✅ Done: ${created} added, ${existing.size} already existed.`);
+    if (skippedNoPhoto > 0) {
+        console.log(`⚠️  ${skippedNoPhoto} products were skipped because their photo failed. Run the same command again to retry them.`);
         process.exitCode = 1;
     }
 };
@@ -159,27 +217,31 @@ const removeSeeded = async () => {
     const categoryIds = await client.fetch(`*[_type == "productCategory" && _id match "seed-category-*"]._id`);
     console.log(`🗑️  Removing ${products.length} products and ${categoryIds.length} categories added by this script...`);
 
-    // Products first (they reference the categories and images).
-    const tx = client.transaction();
-    for (const product of products) tx.delete(product._id);
-    for (const id of categoryIds) tx.delete(id);
-    if (products.length + categoryIds.length > 0) {
+    // Products first (they reference the categories and photos).
+    for (const chunk of inChunks(products.map((product) => product._id), 200)) {
+        const tx = client.transaction();
+        for (const id of chunk) tx.delete(id);
+        await tx.commit();
+    }
+    if (categoryIds.length > 0) {
+        const tx = client.transaction();
+        for (const id of categoryIds) tx.delete(id);
         await tx.commit();
     }
 
-    // Then their images. An image that is still used somewhere else is left alone.
+    // Then their photos. A photo that is still used by another document is left alone.
+    const assetIds = [...new Set(products.map((product) => product.assetId).filter(Boolean))];
     let removedImages = 0;
-    for (const { assetId } of products) {
-        if (!assetId) continue;
+    await runWithConcurrency(assetIds, 6, async (assetId) => {
         try {
             await client.delete(assetId);
             removedImages++;
         } catch {
             // Still referenced by another document - keep it.
         }
-    }
+    });
 
-    console.log(`✅ Removed ${products.length} products, ${categoryIds.length} categories and ${removedImages} images.`);
+    console.log(`✅ Removed ${products.length} products, ${categoryIds.length} categories and ${removedImages} photos.`);
 };
 
 const run = process.argv.includes('--delete') ? removeSeeded : seed;
