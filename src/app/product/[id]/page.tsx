@@ -1,5 +1,7 @@
 import SalesCampaignBanner from '@/components/layout/SalesCampaignBanner';
 import AddToCartButton from '@/components/product/AddToCartButton';
+import { getI18n } from '@/i18n/server';
+import { localizedDescription, localizedTitle } from '@/i18n/localize';
 import { formatPrice } from '@/lib/utils';
 import { getProductById } from '@/sanity/lib/client';
 import { urlFor } from '@/sanity/lib/image';
@@ -10,11 +12,14 @@ import React from 'react'
 
 const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => {
     const { id } = await params;
-    const product = await getProductById(id);
+    const [product, { locale, t }] = await Promise.all([getProductById(id), getI18n()]);
 
-    if(!product.price) {
-        return <div>Product not found</div>;
+    if(!product?.price) {
+        return <div>{t.product.notFound}</div>;
     }
+
+    const title = localizedTitle(product, locale);
+    const description = localizedDescription(product, locale);
 
     const originalPrice = product.price * 5;
 
@@ -31,11 +36,11 @@ const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => 
                         className='text-gray-600 hover:text-red-600 transition-colors flex items-center gap-1'
                     >
                         <Home className='w-4 h-4' />
-                        <span>Home</span>
+                        <span>{t.product.home}</span>
                     </Link>
-                    <ChevronRight className='w-4 h-4 text-gray-400' />
+                    <ChevronRight className='w-4 h-4 text-gray-400 rtl:rotate-180' />
                     <span className='text-gray-400 truncate'>
-                        {product.title}
+                        {title}
                     </span>
                 </div>
             </div>
@@ -45,14 +50,14 @@ const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => 
         <div className='bg-gradient-to-r from-red-500/10 to-red-600/10 py-6 px-4'>
             <div className='container mx-auto'>
                 <h1 className='text-2xl md:text-4xl font-bold text-center text-red-600 mb-3'>
-                🔥 FLASH SALE - 80% OFF 🔥
+                {t.product.flashSale80}
                 </h1>
                 <div className='flex flex-col items-center gap-2'>
                     <p className='text-center text-red-500 text-sm md:text-base font-semibold animate-pulse'>
-                        ⚡️ Only {Math.floor(Math.random() * 10) + 1} items left at this price!
+                        {t.product.onlyItemsLeft(Math.floor(Math.random() * 10) + 1)}
                     </p>
                     <div className='bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm'>
-                        ⏰ Offer ends soon!
+                        {t.product.offerEndsSoon}
                     </div>
                 </div>
             </div>
@@ -64,15 +69,15 @@ const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => 
                 <div className='flex flex-wrap items-center justify-center gap-6 text-sm'>
                     <div className='flex items-center gap-2'>
                         <span className='text-yellow-600 text-xl'>🚚</span>
-                        <span className='font-medium'>Free Express Shipping</span>
+                        <span className='font-medium'>{t.product.freeExpressShipping}</span>
                     </div>
                     <div className='flex items-center gap-2'>
                         <span className='text-yellow-600 text-xl'>✨</span>
-                        <span className='font-medium'>Satisfaction Guaranteed</span>
+                        <span className='font-medium'>{t.product.satisfactionGuaranteed}</span>
                     </div>
                     <div className='flex items-center gap-2'>
                         <span className='text-yellow-600 text-xl'>🔒</span>
-                        <span className='font-medium'>Secure Checkout</span>
+                        <span className='font-medium'>{t.product.secureCheckout}</span>
                     </div>
                 </div>
             </div>
@@ -89,7 +94,7 @@ const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => 
                                 fill
                                 priority
                                 className='object-cover hover:scale-105 transition-transform duration-300'
-                                alt={product.title ?? 'Product Image'}
+                                alt={title || t.product.imageAlt}
                                 src={urlFor(product.image).url()}
                             />
                         </div>
@@ -99,17 +104,17 @@ const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => 
                 {/* Product information */}
                 <div className='flex flex-col gap-4'>
                     <h1 className='text-2xl md:text-3xl font-bold text-gray-800'>
-                        {product.title}
+                        {title}
                     </h1>
                     <p className='text-gray-600'>
-                        {product.description}
+                        {description}
                     </p>
 
                     {/* Price section */}
                     <div className='flex flex-col gap-2 mt-4'>
                         <div className='flex items-center gap-3'>
-                            <div className='flex items-baseline gap-1'>
-                                <span className='text-xs font-bold text-red-600'>US</span>
+                            <div dir='ltr' className='flex items-baseline gap-1'>
+                                <span className='text-xs font-bold text-red-600'>{t.product.currencyPrefix}</span>
                                 <span className='text-5xl font-black text-red-600 tracking-tight'>
                                     {formatPrice(product.price).replace('$', '')}
                                 </span>
@@ -123,7 +128,7 @@ const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => 
                                         -80%
                                     </span>
                                     <span className='text-red-600 font-bold text-sm'>
-                                        MEGA SAVINGS
+                                        {t.product.megaSavings}
                                     </span>
                                 </div>
                             </div>
@@ -132,23 +137,23 @@ const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => 
                         <div className='flex items-center gap-2 bg-red-50 p-2 rounded-lg'>
                             <span className='text-red-600 font-bold'>💰</span>
                             <span className='text-red-600 font-medium text-sm'>
-                                You save {formatPrice(originalPrice - product.price)}!
+                                {t.product.youSave(formatPrice(originalPrice - product.price))}
                             </span>
                         </div>
 
                         <div className='flex items-center gap-2 text-xs text-gray-600'>
                             <span className='inline-block w-2 h-2 bg-green-500 rounded-full animate-pulse'></span>
-                            <span>{Math.floor(Math.random() * 50) + 20} people bought in the last hour</span>
+                            <span>{t.product.boughtLastHour(Math.floor(Math.random() * 50) + 20)}</span>
                         </div>
                     </div>
 
                     <div className='bg-gradient-to-r from-yellow-500/20 to-yellow-600/20 p-4 rounded-xl mt-4'>
                         <div className='flex items-center gap-2 text-yellow-800'>
                             <span className='text-xl'>⚡️</span>
-                            <span className='font-bold'>Limited Time Offer!</span>
+                            <span className='font-bold'>{t.product.limitedTimeOfferTitle}</span>
                         </div>
                         <div className='text-sm text-yellow-700 mt-1 font-medium'>
-                            Order now before price changes!
+                            {t.product.orderBeforePriceChanges}
                         </div>
                     </div>
 
@@ -157,15 +162,15 @@ const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => 
                     <div className='flex flex-col gap-3 mt-6 text-sm bg-white p-4 rounded-xl shadow-sm border border-gray-100'>
                         <div className='flex items-center gap-3 text-gray-700'>
                             <span className='bg-green-100 p-2 rounded-full'>✅</span>
-                            <span className='font-medium'>In stock - Ships within 24 hours</span>
+                            <span className='font-medium'>{t.product.inStock}</span>
                         </div>
                         <div className='flex items-center gap-3 text-gray-700'>
                             <span className='bg-green-100 p-2 rounded-full'>🔄</span>
-                            <span className='font-medium'>30-day money-back guarantee</span>
+                            <span className='font-medium'>{t.product.moneyBack}</span>
                         </div>
                         <div className='flex items-center gap-3 text-gray-700'>
                             <span className='bg-green-100 p-2 rounded-full'>🛡️</span>
-                            <span className='font-medium'>Secure payment processing</span>
+                            <span className='font-medium'>{t.product.securePayment}</span>
                         </div>
                     </div>
                 </div>

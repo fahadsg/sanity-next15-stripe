@@ -1,6 +1,8 @@
 'use client';
 import { logoutUser } from '@/actions/auth';
 import HeaderSearchBar from '@/components/layout/HeaderSearchBar';
+import LanguageSwitcher from '@/components/layout/LanguageSwitcher';
+import { useI18n } from '@/i18n/I18nProvider';
 import { useCartStore } from '@/stores/cart-store';
 import { User } from '@prisma/client';
 import Link from 'next/link';
@@ -9,10 +11,11 @@ import React, { useEffect, useState } from 'react';
 import { useShallow } from 'zustand/shallow';
 
 const AnnouncementBar = () => {
+    const { t } = useI18n();
     return (
         <div className='w-full bg-black py-2'>
             <div className='container mx-auto flex items-center justify-center px-8'>
-                <span className='text-center text-sm font-medium tracking-wide text-white'>FREE SHIPPING ON ORDERS OVER $15.00 • FREE RETURNS</span>
+                <span className='text-center text-sm font-medium tracking-wide text-white'>{t.header.announcement}</span>
             </div>
         </div>
     );
@@ -25,6 +28,7 @@ type HeaderProps = {
 
 const Header = ({ user, categorySelector }: HeaderProps) => {
     const router = useRouter();
+    const { t } = useI18n();
 
     const [isOpen, setIsOpen] = useState<boolean>(true);
     const [prevScrollY, setPrevScrollY] = useState<number>(0);
@@ -75,7 +79,7 @@ const Header = ({ user, categorySelector }: HeaderProps) => {
 
                             <nav className='hidden md:flex gap-4 lg:gap-6 text-sm font-medium'>
                                 {categorySelector}
-                                <Link href='#'>Sale</Link>
+                                <Link href='#'>{t.header.sale}</Link>
                             </nav>
                         </div>
 
@@ -98,25 +102,27 @@ const Header = ({ user, categorySelector }: HeaderProps) => {
                                             router.refresh();
                                         }}
                                     >
-                                        Sign Out
+                                        {t.header.signOut}
                                     </Link>
                                 </div>
                             ) : (
                                 <React.Fragment>
                                     <Link href='/auth/sign-in' className='text-xs sm:text-sm font-medium text-gray-700 hover:text-gray-900'>
-                                        Sign In
+                                        {t.header.signIn}
                                     </Link>
                                     <Link href='/auth/sign-up' className='text-xs sm:text-sm font-medium text-gray-700 hover:text-gray-900'>
-                                        Sign Up
+                                        {t.header.signUp}
                                     </Link>
                                 </React.Fragment>
                             )}
 
-                            <button onClick={() => open()} className='text-gray-700 hover:text-gray-900 relative'>
+                            <LanguageSwitcher />
+
+                            <button onClick={() => open()} aria-label={t.header.openCart} className='text-gray-700 hover:text-gray-900 relative'>
                                 <svg xmlns='http://www.w3.org/2000/svg' className='h-5 w-5 sm:h-6 sm:w-6' fill='none' viewBox='0 0 24 24' stroke='currentColor'>
                                     <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z' />
                                 </svg>
-                                <span className='absolute -top-1 -right-1 bg-black text-white text-[10px] sm:text-xs w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full flex items-center justify-center'>
+                                <span className='absolute -top-1 -end-1 bg-black text-white text-[10px] sm:text-xs w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full flex items-center justify-center'>
                                     {getTotalItems()}
                                 </span>
                             </button>

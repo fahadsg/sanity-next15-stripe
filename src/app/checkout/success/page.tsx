@@ -1,3 +1,4 @@
+import { getI18n } from "@/i18n/server";
 import { redirect } from "next/navigation";
 import Stripe from "stripe";
 
@@ -17,7 +18,7 @@ const CheckoutSuccessPage = async ({ searchParams }: { searchParams: Promise<{ s
         redirect('/');
     }
 
-    const session = await getCheckoutSession(session_id);
+    const [session, { t }] = await Promise.all([getCheckoutSession(session_id), getI18n()]);
 
     if(!session) {
         redirect("/");
@@ -32,17 +33,17 @@ const CheckoutSuccessPage = async ({ searchParams }: { searchParams: Promise<{ s
                             <path strokeLinecap='round' strokeLinejoin='round' strokeWidth='2' d='M5 13l4 4L19 7' />
                         </svg>
                     </div>
-                    <h1 className='text-2xl font-bold text-gray-900 mb-2'>Thank you for your order!</h1>
+                    <h1 className='text-2xl font-bold text-gray-900 mb-2'>{t.checkout.thankYou}</h1>
                     <p className='text-gray-600 mb-6'>
-                        We have received your order, and will send you a confirmation email shortly!
+                        {t.checkout.received}
                     </p>
                     <div className='text-sm text-gray-500'>
-                        Order total: {new Intl.NumberFormat('en-US', {
+                        {t.checkout.orderTotal} <span dir='ltr'>{new Intl.NumberFormat('en-US', {
                             style: 'currency',
                             currency: session.currency || 'USD',
-                        }).format((session.amount_total || 0) / 100)}
+                        }).format((session.amount_total || 0) / 100)}</span>
                     </div>
-                    <div className='text-sm text-gray-500'>Order email: {session.customer_details?.email}</div>
+                    <div className='text-sm text-gray-500'>{t.checkout.orderEmail} {session.customer_details?.email}</div>
                 </div>
             </div>
         </div>

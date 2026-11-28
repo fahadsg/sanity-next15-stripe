@@ -65,7 +65,9 @@ export type Product = {
   _updatedAt: string;
   _rev: string;
   title?: string;
+  titleAr?: string;
   description?: string;
+  descriptionAr?: string;
   price?: number;
   image?: {
     asset?: {
@@ -94,7 +96,9 @@ export type ProductCategory = {
   _updatedAt: string;
   _rev: string;
   title?: string;
+  titleAr?: string;
   description?: string;
+  descriptionAr?: string;
   slug?: Slug;
 };
 

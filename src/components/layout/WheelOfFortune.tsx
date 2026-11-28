@@ -2,6 +2,8 @@
 
 import { addWinningItemToCart } from '@/actions/cart-actions';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
+import { useI18n } from '@/i18n/I18nProvider';
+import { localizedDescription, localizedTitle } from '@/i18n/localize';
 import { Product } from '@/sanity.types';
 import { urlFor } from '@/sanity/lib/image';
 import { mapServerCart, useCartStore } from '@/stores/cart-store';
@@ -91,7 +93,10 @@ const getTextStyle = (): React.CSSProperties => {
 
 const WinningItem = ({ product, onClose }: {product: Product, onClose: () => void}) => {
     const router = useRouter();
-    
+    const { locale, t } = useI18n();
+    const title = localizedTitle(product, locale);
+    const description = localizedDescription(product, locale);
+
     const { cartId, setStore, open: openCart } = useCartStore(
         useShallow((state) => ({
             cartId: state.cartId,
@@ -140,7 +145,7 @@ const WinningItem = ({ product, onClose }: {product: Product, onClose: () => voi
                             [text-shadow:_0_1px_2px_rgb(0_0_0_/_10%)]
                         `}
                     >
-                        🎉 Congratulations 🎉
+                        {t.wheel.congratulationsTitle}
                     </h3>
 
                     <div className='flex flex-col items-center gap-6'>
@@ -158,14 +163,14 @@ const WinningItem = ({ product, onClose }: {product: Product, onClose: () => voi
                                 <div className='relative bg-gradient-to-br from-white to-gray-50 p-4 rounded-xl shadow-2xl'>
                                     {/* Price tag */}
                                     <div className='absolute -top-3 -right-3 bg-red-600 text-white px-4 py-1 rounded-full font-black text-lg shadow-lg z-10'>
-                                        FREE!
+                                        {t.wheel.free}
                                     </div>
 
                                     {/* Image */}
                                     <div className='relative rounded-lg overflow-hidden border-2 border-yellow-400/50 shadow-[0_0_15px_rgba(234,179,8,0.3)]'>
                                         <Image
                                             src={urlFor(product.image).width(256).url()}
-                                            alt={product.title || 'Winning Product!'}
+                                            alt={title || t.wheel.winningProductAlt}
                                             className='object-cover transform transition-all duration-500 group-hover:scale-105'
                                             width={256}
                                             height={256}
@@ -174,7 +179,7 @@ const WinningItem = ({ product, onClose }: {product: Product, onClose: () => voi
                                         <div className='absolute inset-0 bg-gradient-to-tr from-yellow-400/20 to-transparent' />
 
                                         <div className='absolute bottom-2 left-2 bg-yellow-500/90 text-white text-xs font-bold px-2 py-1 rounded-full backdrop-blur-sm'>
-                                            Limited Time Only!
+                                            {t.wheel.limitedTimeOnly}
                                         </div>
                                     </div>
                                 </div>
@@ -183,14 +188,14 @@ const WinningItem = ({ product, onClose }: {product: Product, onClose: () => voi
 
                         <div className='text-center space-y-2'>
                             <h4 className='text-xl font-bold text-gray-800'>
-                                You won:
+                                {t.wheel.youWon}
                             </h4>
                             <p className='text-lg text-emerald-600 font-semibold'>
-                                {product.title}
+                                {title}
                             </p>
-                            {product.description && (
+                            {description && (
                                 <p className='text-sm text-muted-foreground'>
-                                    {product.description}
+                                    {description}
                                 </p>
                             )}
                         </div>
@@ -212,12 +217,12 @@ const WinningItem = ({ product, onClose }: {product: Product, onClose: () => voi
                     {isAdding ? (
                         <>
                             <Loader2 className='w-5 h-5 animate-spin' />
-                            Adding to Cart...
+                            {t.wheel.addingToCart}
                         </>
                     ) : (
                         <>
                             <ShoppingCart className='w-5 h-5' />
-                            Claim Your Prize!
+                            {t.wheel.claimPrize}
                         </>
                     )}
                 </button>
@@ -241,6 +246,7 @@ type WheelOfFortuneProps = {
     winningIndex: number;
 }
 const WheelOfFortune = ({ products, winningIndex }: WheelOfFortuneProps) => {
+    const { locale, t } = useI18n();
 
     const [isOpen, setIsOpen] = useState<boolean>(false);
 
@@ -301,10 +307,10 @@ const WheelOfFortune = ({ products, winningIndex }: WheelOfFortuneProps) => {
                     <div className='p-6 text-center relative overflow-hidden'>
                         <div className='absolute inset-0 bg-gradient-to-r from-red-500/20 to-orange-500/20 animate-pulse' />
                         <h2 className='text-2xl font-bold mb-2 animate-bounce'>
-                            Spin & Win! 🎁
+                            {t.wheel.title}
                         </h2>
                         <p className='text-muted-foreground mb-4 relative animate-pulse'>
-                            Try your luck! Spin the wheel for a chance to win amazing prizes!
+                            {t.wheel.subtitle}
                         </p>
                         <div className='absolute -left-10 top-1/2 h-8 w-40 bg-white/20 rotate-45 animate-[shine_2s_infinite]' />
                     </div>
@@ -312,6 +318,7 @@ const WheelOfFortune = ({ products, winningIndex }: WheelOfFortuneProps) => {
 
                 <div className='flex flex-col items-center justify-center p-8 gap-4 bg-gray-50'>
                     <div 
+                        dir='ltr'
                         className={`
                             relative w-[350px] h-[350px] md:w-[600px] md:h-[600px] transition-all duration-1000 ease-in-out transform
                             ${showWinningItem ? 'scale-0 opacity-0 rotate-180' : 'scale-100 opacity-100'}
@@ -352,7 +359,7 @@ const WheelOfFortune = ({ products, winningIndex }: WheelOfFortuneProps) => {
                                         className='truncate px-2'
                                     >
                                         <span className='truncate'>
-                                            {product.title}
+                                            {localizedTitle(product, locale)}
                                         </span>
                                         <PriceTag
                                             price={(product.price || 0) * 5}
@@ -400,14 +407,14 @@ const WheelOfFortune = ({ products, winningIndex }: WheelOfFortuneProps) => {
                                     <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
                                     <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
                                 </svg>
-                                Spinning...
+                                {t.wheel.spinning}
                             </span>
                         ) : hasSpun ? (
-                            "🎉 Congratulations! 🎉"
+                            t.wheel.congratulations
                         ) : (
                             <>
                                 <span className='animate-[pulse_1s_ease-in-out_infinite]'>🎁</span>
-                                {" SPIN NOW! "}
+                                {t.wheel.spinNow}
                                 <span className='animate-[pulse_1s_ease-in-out_infinite]'>🎁</span>
                             </>
                         )}

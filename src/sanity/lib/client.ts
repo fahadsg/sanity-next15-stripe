@@ -37,8 +37,11 @@ export const getProductById = async (id: string) => {
 export const searchProducts = async (searchQuery: string) => {
   const query = `*[_type == "product" && (
     title match "*" + $searchQuery + "*" ||
+    titleAr match "*" + $searchQuery + "*" ||
     description match "*" + $searchQuery + "*" ||
+    descriptionAr match "*" + $searchQuery + "*" ||
     category->title match "*" + $searchQuery + "*" ||
+    category->titleAr match "*" + $searchQuery + "*" ||
     category->slug.current match "*" + $searchQuery + "*"
   )]`;
 

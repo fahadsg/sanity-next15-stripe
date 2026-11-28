@@ -1,9 +1,11 @@
 'use client';
+import { useI18n } from '@/i18n/I18nProvider';
 import { useRouter } from 'next/navigation';
 import React from 'react';
 
 const SalesCampaignBanner = () => {
     const router = useRouter();
+    const { t } = useI18n();
 
     return (
         <div className='w-full bg-gradient-to-r from-red-600 via-orange-500 to-red-600 py-3 relative overflow-hidden'>
@@ -11,13 +13,13 @@ const SalesCampaignBanner = () => {
                 <div className='flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-6 text-white'>
                     <div className='flex items-center gap-2'>
                         <span className='text-xl sm:text-2xl font-bold animate-bounce'>🔥</span>
-                        <div className='text-sm sm:text-base font-bold'>FLASH SALE ENDS IN:</div>
-                        <div className='bg-white/20 rounded px-2 py-1 font-mono font-bold'>23:59:59</div>
+                        <div className='text-sm sm:text-base font-bold'>{t.banner.flashSaleEndsIn}</div>
+                        <div dir='ltr' className='bg-white/20 rounded px-2 py-1 font-mono font-bold'>23:59:59</div>
                     </div>
 
                     <div className='flex items-center gap-2'>
                         <span className='text-xl font-bold'>⚡</span>
-                        <span className='font-bold text-yellow-200 animate-pulse'>UP TO 95% OFF!</span>
+                        <span className='font-bold text-yellow-200 animate-pulse'>{t.banner.upTo95}</span>
                     </div>
 
                     <button
@@ -26,7 +28,7 @@ const SalesCampaignBanner = () => {
                             router.push('/');
                         }}
                     >
-                        SHOP NOW!
+                        {t.banner.shopNow}
                     </button>
                 </div>
             </div>

@@ -1,7 +1,9 @@
 "use client"
+import { useI18n } from "@/i18n/I18nProvider";
 import React from "react";
 
 const Footer = () => {
+  const { t } = useI18n();
   return (
     <footer className="bg-gray-900 text-white pt-16 pb-8">
       <div className="container mx-auto px-4">
@@ -9,8 +11,7 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold mb-4">DEAL</h3>
             <p className="text-gray-400 mb-4">
-              Your destination for premium products and exceptional shopping
-              experience.
+              {t.footer.tagline}
             </p>
             <div className="flex gap-4">
               {[
@@ -31,17 +32,9 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="font-bold mb-4">Shop</h4>
+            <h4 className="font-bold mb-4">{t.footer.shop}</h4>
             <ul className="space-y-2">
-              {[
-                "New Arrivals",
-                "Best Sellers",
-                "Sale",
-                "Electronics",
-                "Fashion",
-                "Home & Garden",
-                "Beauty",
-              ].map((item, index) => (
+              {t.footer.shopLinks.map((item, index) => (
                 <li key={index}>
                   <a
                     href="#"
@@ -55,16 +48,9 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="font-bold mb-4">Customer Service</h4>
+            <h4 className="font-bold mb-4">{t.footer.customerService}</h4>
             <ul className="space-y-2">
-              {[
-                "Contact Us",
-                "FAQs",
-                "Shipping & Returns",
-                "Track Order",
-                "Privacy Policy",
-                "Terms & Conditions",
-              ].map((item, index) => (
+              {t.footer.serviceLinks.map((item, index) => (
                 <li key={index}>
                   <a
                     href="#"
@@ -78,17 +64,17 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="font-bold mb-4">Contact</h4>
+            <h4 className="font-bold mb-4">{t.footer.contact}</h4>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
                 <i className="fas fa-map-marker-alt mt-1 text-indigo-400"></i>
-                <span className="text-gray-400">
-                  1234 Market Street, Suite 900, San Francisco, CA 94103
+                <span dir="ltr" className="text-gray-400">
+                  {t.footer.address}
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <i className="fas fa-phone text-indigo-400"></i>
-                <span className="text-gray-400">+1 (555) 123-4567</span>
+                <span dir="ltr" className="text-gray-400">+1 (555) 123-4567</span>
               </li>
               <li className="flex items-center gap-3">
                 <i className="fas fa-envelope text-indigo-400"></i>
@@ -102,7 +88,7 @@ const Footer = () => {
 
         <div className="flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-500 text-sm mb-4 md:mb-0">
-            © 2025 LuxeMarket. All rights reserved.
+            {t.footer.rights}
           </p>
           <div className="flex gap-4">
             {[

@@ -2,6 +2,7 @@
 
 import { getCurrentSession } from '@/actions/auth';
 import { getOrCreateCart } from '@/actions/cart-actions';
+import { getI18n } from '@/i18n/server';
 import Stripe from 'stripe';
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
@@ -10,6 +11,7 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
 
 export const createCheckoutSession = async (cartId: string) => {
     const { user } = await getCurrentSession();
+    const { t } = await getI18n();
     const cart = await getOrCreateCart(cartId);
 
     if(cart.items.length === 0) {
@@ -17,8 +19,6 @@ export const createCheckoutSession = async (cartId: string) => {
     }
 
     const totalPrice = cart.items.reduce((acc, item) => acc + (item.price * item.quantity), 0);
-
-    console.log(cart.items.map((item) => item.title))
 
     const session = await stripe.checkout.sessions.create({
         mode: 'payment',
@@ -51,7 +51,7 @@ export const createCheckoutSession = async (cartId: string) => {
                         currency: 'usd',
                         amount: totalPrice >= 15 ? 0 : 5 * 100 // $5.00 USD
                     },
-                    display_name: totalPrice >= 15 ? 'Free Shipping' : 'Shipping',
+                    display_name: totalPrice >= 15 ? t.checkout.freeShipping : t.checkout.shipping,
                     delivery_estimate: {
                         minimum: {
                             unit: 'business_day',
