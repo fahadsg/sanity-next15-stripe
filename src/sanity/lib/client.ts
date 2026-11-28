@@ -10,6 +10,16 @@ export const getAllProducts = async () => {
   return products.data as Product[];
 }
 
+/** The newest `limit` products, plus how many products exist in total. */
+export const getProductsPage = async (limit: number) => {
+  const query = `{
+    "products": *[_type == "product"] | order(_createdAt desc) [0...$limit],
+    "total": count(*[_type == "product"])
+  }`
+  const result = await sanityFetch({ query: query, params: { limit } })
+  return result.data as { products: Product[]; total: number };
+}
+
 export const getAllCategories = async () => {
   const query = `*[_type == "productCategory"]`
   const categories = await sanityFetch({ query: query })

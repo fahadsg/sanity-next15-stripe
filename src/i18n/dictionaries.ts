@@ -59,6 +59,8 @@ const en = {
         flashSaleEnding: '⚡️ Flash Sale Ending Soon! ⏰ Limited Time Only',
         searchSubtitle: 'Discover amazing deals matching your search',
         dealsAvailable: (count: number) => `🎉 ${count} Amazing Deals Available Now!`,
+        showing: (shown: number, total: number) => `Showing ${shown} of ${total} products`,
+        loadMore: 'Load more',
     },
     cart: {
         title: 'Shopping Cart',
@@ -204,6 +206,8 @@ const ar: Dictionary = {
         flashSaleEnding: '⚡️ التخفيضات الخاطفة تنتهي قريباً! ⏰ لفترة محدودة فقط',
         searchSubtitle: 'اكتشف عروضاً رائعة تطابق بحثك',
         dealsAvailable: (count) => `🎉 ${count} عرضاً رائعاً متاحاً الآن!`,
+        showing: (shown, total) => `عرض ${shown} من أصل ${total} منتج`,
+        loadMore: 'عرض المزيد',
     },
     cart: {
         title: 'سلة التسوق',
