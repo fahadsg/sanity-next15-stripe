@@ -31,7 +31,7 @@ const HeaderCategorySelector = async () => {
 
         <div className='absolute top-full start-0 pt-2 opacity-0 invisible peer-hover:opacity-100 peer-hover:visible hover:opacity-100 hover:visible transition-all duration'>
             <div className='w-64 bg-white rounded-lg shadow-xl border border-gray-100 overflow-hidden'>
-                <div className='py-2'>
+                <div className='py-2 max-h-[70vh] overflow-y-auto'>
                     {categories.map((category) => (
                         <Link
                             key={category._id}

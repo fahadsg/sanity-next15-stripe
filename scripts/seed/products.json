@@ -1,0 +1,1127 @@
+{
+  "_source": "Sample product data and images from https://dummyjson.com (free demo API). Arabic translations added for this store.",
+  "categories": [
+    {
+      "slug": "beauty",
+      "title": "Beauty",
+      "titleAr": "الجمال"
+    },
+    {
+      "slug": "fragrances",
+      "title": "Fragrances",
+      "titleAr": "العطور"
+    },
+    {
+      "slug": "furniture",
+      "title": "Furniture",
+      "titleAr": "الأثاث"
+    },
+    {
+      "slug": "groceries",
+      "title": "Groceries",
+      "titleAr": "البقالة"
+    },
+    {
+      "slug": "home-decoration",
+      "title": "Home Decoration",
+      "titleAr": "ديكور المنزل"
+    },
+    {
+      "slug": "kitchen-accessories",
+      "title": "Kitchen Accessories",
+      "titleAr": "أدوات المطبخ"
+    },
+    {
+      "slug": "laptops",
+      "title": "Laptops",
+      "titleAr": "أجهزة اللابتوب"
+    },
+    {
+      "slug": "mens-shirts",
+      "title": "Men's Shirts",
+      "titleAr": "قمصان رجالية"
+    },
+    {
+      "slug": "mens-shoes",
+      "title": "Men's Shoes",
+      "titleAr": "أحذية رجالية"
+    },
+    {
+      "slug": "mens-watches",
+      "title": "Men's Watches",
+      "titleAr": "ساعات رجالية"
+    },
+    {
+      "slug": "mobile-accessories",
+      "title": "Mobile Accessories",
+      "titleAr": "إكسسوارات الجوال"
+    },
+    {
+      "slug": "motorcycle",
+      "title": "Motorcycles",
+      "titleAr": "الدراجات النارية"
+    },
+    {
+      "slug": "skin-care",
+      "title": "Skin Care",
+      "titleAr": "العناية بالبشرة"
+    },
+    {
+      "slug": "smartphones",
+      "title": "Smartphones",
+      "titleAr": "الهواتف الذكية"
+    },
+    {
+      "slug": "sports-accessories",
+      "title": "Sports Accessories",
+      "titleAr": "مستلزمات رياضية"
+    },
+    {
+      "slug": "sunglasses",
+      "title": "Sunglasses",
+      "titleAr": "نظارات شمسية"
+    },
+    {
+      "slug": "tablets",
+      "title": "Tablets",
+      "titleAr": "الأجهزة اللوحية"
+    },
+    {
+      "slug": "tops",
+      "title": "Tops & Dresses",
+      "titleAr": "بلوزات وفساتين"
+    },
+    {
+      "slug": "vehicle",
+      "title": "Vehicles",
+      "titleAr": "السيارات"
+    },
+    {
+      "slug": "womens-bags",
+      "title": "Women's Bags",
+      "titleAr": "حقائب نسائية"
+    },
+    {
+      "slug": "womens-dresses",
+      "title": "Women's Dresses",
+      "titleAr": "فساتين نسائية"
+    },
+    {
+      "slug": "womens-jewellery",
+      "title": "Women's Jewellery",
+      "titleAr": "مجوهرات نسائية"
+    },
+    {
+      "slug": "womens-shoes",
+      "title": "Women's Shoes",
+      "titleAr": "أحذية نسائية"
+    },
+    {
+      "slug": "womens-watches",
+      "title": "Women's Watches",
+      "titleAr": "ساعات نسائية"
+    }
+  ],
+  "products": [
+    {
+      "sourceId": 1,
+      "category": "beauty",
+      "price": 9.99,
+      "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+      "title": "Essence Mascara Lash Princess",
+      "titleAr": "ماسكارا Essence Lash Princess",
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+      "descriptionAr": "ماسكارا Essence Lash Princess من أشهر أنواع الماسكارا بفضل قدرتها على تكثيف الرموش وتطويلها. احصلي على رموش لافتة بتركيبة تدوم طويلاً وخالية من التجارب على الحيوانات."
+    },
+    {
+      "sourceId": 6,
+      "category": "fragrances",
+      "price": 49.99,
+      "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp",
+      "title": "Calvin Klein CK One",
+      "titleAr": "عطر Calvin Klein CK One",
+      "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+      "descriptionAr": "عطر CK One من Calvin Klein عطر كلاسيكي للجنسين، معروف برائحته المنعشة والنظيفة. عطر متعدد الاستخدامات يناسب الاستعمال اليومي."
+    },
+    {
+      "sourceId": 11,
+      "category": "furniture",
+      "price": 1899.99,
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
+      "title": "Annibale Colombo Bed",
+      "titleAr": "سرير Annibale Colombo",
+      "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+      "descriptionAr": "سرير Annibale Colombo إطار سرير فاخر وأنيق، مصنوع من خامات عالية الجودة لغرفة نوم مريحة وعصرية."
+    },
+    {
+      "sourceId": 16,
+      "category": "groceries",
+      "price": 1.99,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
+      "title": "Apple",
+      "titleAr": "تفاح",
+      "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+      "descriptionAr": "تفاح طازج ومقرمش، مثالي كوجبة خفيفة أو لإضافته إلى وصفات متنوعة."
+    },
+    {
+      "sourceId": 43,
+      "category": "home-decoration",
+      "price": 59.99,
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp",
+      "title": "Decoration Swing",
+      "titleAr": "أرجوحة ديكور",
+      "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+      "descriptionAr": "أرجوحة الديكور إضافة ساحرة لديكور منزلك. مصنوعة بتفاصيل دقيقة تضفي لمسة من الأناقة والمرح على أي غرفة."
+    },
+    {
+      "sourceId": 48,
+      "category": "kitchen-accessories",
+      "price": 7.99,
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp",
+      "title": "Bamboo Spatula",
+      "titleAr": "ملعقة تقليب من الخيزران",
+      "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+      "descriptionAr": "ملعقة التقليب المصنوعة من الخيزران الصديق للبيئة أداة مطبخ متعددة الاستخدامات. مثالية لقلب الطعام وتحريكه وتقديم أطباق متنوعة."
+    },
+    {
+      "sourceId": 78,
+      "category": "laptops",
+      "price": 1999.99,
+      "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+      "title": "Apple MacBook Pro 14 Inch Space Grey",
+      "titleAr": "Apple MacBook Pro مقاس 14 إنش رمادي فلكي",
+      "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+      "descriptionAr": "MacBook Pro مقاس 14 إنش باللون الرمادي الفلكي لابتوب قوي وأنيق، مزوّد بمعالج Apple M1 Pro لأداء استثنائي وشاشة Retina مذهلة."
+    },
+    {
+      "sourceId": 83,
+      "category": "mens-shirts",
+      "price": 29.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp",
+      "title": "Blue & Black Check Shirt",
+      "titleAr": "قميص مربعات أزرق وأسود",
+      "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+      "descriptionAr": "قميص المربعات الأزرق والأسود قميص رجالي أنيق ومريح بنقشة مربعات كلاسيكية. مصنوع من قماش عالي الجودة ويناسب المناسبات اليومية وشبه الرسمية."
+    },
+    {
+      "sourceId": 88,
+      "category": "mens-shoes",
+      "price": 149.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+      "title": "Nike Air Jordan 1 Red And Black",
+      "titleAr": "Nike Air Jordan 1 أحمر وأسود",
+      "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+      "descriptionAr": "حذاء Nike Air Jordan 1 باللونين الأحمر والأسود حذاء كرة سلة أيقوني، معروف بتصميمه الأنيق وأدائه العالي، والمفضل لدى عشاق الأحذية الرياضية والرياضيين."
+    },
+    {
+      "sourceId": 93,
+      "category": "mens-watches",
+      "price": 89.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
+      "title": "Brown Leather Belt Watch",
+      "titleAr": "ساعة بحزام جلد بني",
+      "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+      "descriptionAr": "ساعة الحزام الجلدي البني ساعة أنيقة بتصميم كلاسيكي. بحزام من الجلد الطبيعي ومينا أنيق، تضيف لمسة من الرقي إلى إطلالتك."
+    },
+    {
+      "sourceId": 99,
+      "category": "mobile-accessories",
+      "price": 99.99,
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
+      "title": "Amazon Echo Plus",
+      "titleAr": "Amazon Echo Plus",
+      "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+      "descriptionAr": "Amazon Echo Plus سماعة ذكية مع تحكم صوتي مدمج عبر Alexa. تتميز بجودة صوت عالية وتعمل كمركز للتحكم في أجهزة المنزل الذكي."
+    },
+    {
+      "sourceId": 113,
+      "category": "motorcycle",
+      "price": 3999.99,
+      "image": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp",
+      "title": "Generic Motorcycle",
+      "titleAr": "دراجة نارية عامة",
+      "description": "The Generic Motorcycle is a versatile and reliable bike suitable for various riding preferences. With a balanced design, it provides a comfortable and efficient riding experience.",
+      "descriptionAr": "دراجة نارية موثوقة ومتعددة الاستخدامات تناسب أساليب القيادة المختلفة. بتصميم متوازن يوفّر تجربة قيادة مريحة وفعّالة."
+    },
+    {
+      "sourceId": 118,
+      "category": "skin-care",
+      "price": 8.99,
+      "image": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/thumbnail.webp",
+      "title": "Attitude Super Leaves Hand Soap",
+      "titleAr": "صابون يدين Attitude Super Leaves",
+      "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+      "descriptionAr": "صابون اليدين Attitude Super Leaves صابون طبيعي ومغذٍّ غني بفوائد الأوراق الخضراء. ينظّف يديك ويرطّبهما ويتركهما منتعشتين وناعمتين."
+    },
+    {
+      "sourceId": 121,
+      "category": "smartphones",
+      "price": 199.99,
+      "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp",
+      "title": "iPhone 5s",
+      "titleAr": "iPhone 5s",
+      "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+      "descriptionAr": "iPhone 5s هاتف ذكي كلاسيكي اشتهر بتصميمه المدمج ومزاياه المتقدمة وقت إطلاقه. ورغم أنه طراز قديم، لا يزال يقدم تجربة استخدام موثوقة."
+    },
+    {
+      "sourceId": 137,
+      "category": "sports-accessories",
+      "price": 19.99,
+      "image": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
+      "title": "American Football",
+      "titleAr": "كرة قدم أمريكية",
+      "description": "The American Football is a classic ball used in American football games. It is designed for throwing and catching, making it an essential piece of equipment for the sport.",
+      "descriptionAr": "كرة القدم الأمريكية الكلاسيكية المستخدمة في المباريات. مصممة للرمي والالتقاط، وهي قطعة أساسية لممارسة هذه الرياضة."
+    },
+    {
+      "sourceId": 154,
+      "category": "sunglasses",
+      "price": 29.99,
+      "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+      "title": "Black Sun Glasses",
+      "titleAr": "نظارة شمسية سوداء",
+      "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+      "descriptionAr": "النظارة الشمسية السوداء خيار كلاسيكي وأنيق بإطار أسود رفيع وعدسات ملونة. توفر حماية من الأشعة فوق البنفسجية ومظهراً عصرياً."
+    },
+    {
+      "sourceId": 159,
+      "category": "tablets",
+      "price": 499.99,
+      "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+      "title": "iPad Mini 2021 Starlight",
+      "titleAr": "iPad Mini 2021 بلون Starlight",
+      "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+      "descriptionAr": "iPad Mini 2021 بلون Starlight جهاز لوحي صغير وقوي من Apple. بشاشة Retina مذهلة ومعالج قوي من سلسلة A وتصميم أنيق، يقدم تجربة استخدام فاخرة."
+    },
+    {
+      "sourceId": 162,
+      "category": "tops",
+      "price": 29.99,
+      "image": "https://cdn.dummyjson.com/product-images/tops/blue-frock/thumbnail.webp",
+      "title": "Blue Frock",
+      "titleAr": "فستان أزرق",
+      "description": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
+      "descriptionAr": "الفستان الأزرق فستان ساحر وأنيق يناسب مناسبات متعددة. بلونه الأزرق الزاهي وتصميمه المريح، يضيف لمسة من الأناقة إلى خزانتك."
+    },
+    {
+      "sourceId": 167,
+      "category": "vehicle",
+      "price": 28999.99,
+      "image": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
+      "title": "300 Touring",
+      "titleAr": "سيارة 300 Touring",
+      "description": "The 300 Touring is a stylish and comfortable sedan, known for its luxurious features and smooth performance.",
+      "descriptionAr": "300 Touring سيارة سيدان أنيقة ومريحة، معروفة بمزاياها الفاخرة وأدائها السلس."
+    },
+    {
+      "sourceId": 172,
+      "category": "womens-bags",
+      "price": 49.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp",
+      "title": "Blue Women's Handbag",
+      "titleAr": "حقيبة يد نسائية زرقاء",
+      "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+      "descriptionAr": "حقيبة اليد النسائية الزرقاء إكسسوار أنيق وواسع للاستخدام اليومي. بلونها الأزرق الزاهي وجيوبها المتعددة، تجمع بين الأناقة والعملية."
+    },
+    {
+      "sourceId": 177,
+      "category": "womens-dresses",
+      "price": 129.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp",
+      "title": "Black Women's Gown",
+      "titleAr": "فستان سهرة نسائي أسود",
+      "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+      "descriptionAr": "فستان السهرة النسائي الأسود فستان أنيق لا يفقد جاذبيته. بتصميمه الأسود الانسيابي، مثالي للمناسبات الرسمية والخاصة وينضح بالرقي والأناقة."
+    },
+    {
+      "sourceId": 182,
+      "category": "womens-jewellery",
+      "price": 29.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
+      "title": "Green Crystal Earring",
+      "titleAr": "قرط كريستال أخضر",
+      "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+      "descriptionAr": "قرط الكريستال الأخضر إكسسوار لامع بحجر كريستال أخضر زاهٍ. بتصميم كلاسيكي يضيف لمسة أناقة إلى إطلالتك، مثالي للمناسبات الرسمية والخاصة."
+    },
+    {
+      "sourceId": 185,
+      "category": "womens-shoes",
+      "price": 19.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/thumbnail.webp",
+      "title": "Black & Brown Slipper",
+      "titleAr": "شبشب أسود وبني",
+      "description": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
+      "descriptionAr": "الشبشب الأسود والبني خيار مريح وأنيق للاستخدام اليومي. بمزيج من اللونين الأسود والبني يضيف لمسة من الرقي إلى أوقات راحتك."
+    },
+    {
+      "sourceId": 190,
+      "category": "womens-watches",
+      "price": 4999.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp",
+      "title": "IWC Ingenieur Automatic Steel",
+      "titleAr": "ساعة IWC Ingenieur أوتوماتيك ستيل",
+      "description": "The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece. With a stainless steel case and automatic movement, it combines precision and style for watch enthusiasts.",
+      "descriptionAr": "ساعة IWC Ingenieur Automatic Steel ساعة متينة وراقية. بهيكل من الفولاذ المقاوم للصدأ وحركة أوتوماتيكية، تجمع بين الدقة والأناقة لعشاق الساعات."
+    },
+    {
+      "sourceId": 2,
+      "category": "beauty",
+      "price": 19.99,
+      "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+      "title": "Eyeshadow Palette with Mirror",
+      "titleAr": "باليت ظلال عيون مع مرآة",
+      "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+      "descriptionAr": "باليت ظلال العيون مع المرآة يقدم تشكيلة متنوعة من الألوان لإطلالات عيون مذهلة. ومع المرآة المدمجة يسهل وضع المكياج أثناء التنقل."
+    },
+    {
+      "sourceId": 7,
+      "category": "fragrances",
+      "price": 129.99,
+      "image": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
+      "title": "Chanel Coco Noir Eau De",
+      "titleAr": "عطر Chanel Coco Noir",
+      "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+      "descriptionAr": "عطر Coco Noir من Chanel عطر أنيق وغامض بنفحات الجريب فروت والورد وخشب الصندل. مثالي لمناسبات المساء."
+    },
+    {
+      "sourceId": 12,
+      "category": "furniture",
+      "price": 2499.99,
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+      "title": "Annibale Colombo Sofa",
+      "titleAr": "كنبة Annibale Colombo",
+      "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+      "descriptionAr": "كنبة Annibale Colombo مقعد راقٍ ومريح بتصميم رائع وتنجيد فاخر لغرفة معيشتك."
+    },
+    {
+      "sourceId": 17,
+      "category": "groceries",
+      "price": 12.99,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
+      "title": "Beef Steak",
+      "titleAr": "ستيك لحم بقري",
+      "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+      "descriptionAr": "ستيك لحم بقري عالي الجودة، رائع للشوي أو للطهي بدرجة النضج التي تفضلها."
+    },
+    {
+      "sourceId": 44,
+      "category": "home-decoration",
+      "price": 29.99,
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp",
+      "title": "Family Tree Photo Frame",
+      "titleAr": "إطار صور شجرة العائلة",
+      "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+      "descriptionAr": "إطار صور شجرة العائلة طريقة أنيقة ومؤثرة لعرض ذكريات عائلتك الغالية. بفتحات متعددة للصور يروي قصة أحبائك."
+    },
+    {
+      "sourceId": 49,
+      "category": "kitchen-accessories",
+      "price": 5.99,
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
+      "title": "Black Aluminium Cup",
+      "titleAr": "كوب ألمنيوم أسود",
+      "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
+      "descriptionAr": "كوب الألمنيوم الأسود كوب أنيق ومتين يناسب المشروبات الساخنة والباردة. تصميمه الأسود الأنيق يضيف لمسة عصرية إلى أكوابك."
+    },
+    {
+      "sourceId": 79,
+      "category": "laptops",
+      "price": 1799.99,
+      "image": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp",
+      "title": "Asus Zenbook Pro Dual Screen Laptop",
+      "titleAr": "لابتوب Asus Zenbook Pro بشاشتين",
+      "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+      "descriptionAr": "لابتوب Asus Zenbook Pro بشاشتين جهاز عالي الأداء يوفر إنتاجية ومرونة للمحترفين المبدعين."
+    },
+    {
+      "sourceId": 84,
+      "category": "mens-shirts",
+      "price": 24.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/thumbnail.webp",
+      "title": "Gigabyte Aorus Men Tshirt",
+      "titleAr": "تيشيرت رجالي Gigabyte Aorus",
+      "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
+      "descriptionAr": "تيشيرت Gigabyte Aorus الرجالي قميص عصري ومريح لعشاق الألعاب. بشعار Aorus وتصميم أنيق، مثالي للتعبير عن أسلوبك في اللعب."
+    },
+    {
+      "sourceId": 89,
+      "category": "mens-shoes",
+      "price": 79.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp",
+      "title": "Nike Baseball Cleats",
+      "titleAr": "حذاء بيسبول Nike",
+      "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+      "descriptionAr": "حذاء البيسبول من Nike مصمم لأقصى ثبات وأداء في ملعب البيسبول. يوفر الثبات والدعم للاعبين خلال المباريات والتدريبات."
+    },
+    {
+      "sourceId": 94,
+      "category": "mens-watches",
+      "price": 1499.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp",
+      "title": "Longines Master Collection",
+      "titleAr": "ساعة Longines Master Collection",
+      "description": "The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship. With a timeless design, it's a symbol of luxury and sophistication.",
+      "descriptionAr": "ساعة Longines Master Collection ساعة أنيقة وراقية معروفة بدقتها وحرفيتها. بتصميم خالد، هي رمز للفخامة والرقي."
+    },
+    {
+      "sourceId": 100,
+      "category": "mobile-accessories",
+      "price": 129.99,
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp",
+      "title": "Apple Airpods",
+      "titleAr": "سماعات Apple AirPods",
+      "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+      "descriptionAr": "سماعات Apple AirPods تقدم تجربة صوت لاسلكية سلسة. مع سهولة الاقتران وجودة صوت عالية ودعم Siri، مثالية للاستماع أثناء التنقل."
+    },
+    {
+      "sourceId": 114,
+      "category": "motorcycle",
+      "price": 8999.99,
+      "image": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/thumbnail.webp",
+      "title": "Kawasaki Z800",
+      "titleAr": "دراجة نارية Kawasaki Z800",
+      "description": "The Kawasaki Z800 is a powerful and agile sportbike known for its striking design and performance. It's equipped with advanced features, making it a favorite among motorcycle enthusiasts.",
+      "descriptionAr": "Kawasaki Z800 دراجة رياضية قوية ورشيقة معروفة بتصميمها اللافت وأدائها. مزودة بمزايا متقدمة تجعلها المفضلة لدى عشاق الدراجات النارية."
+    },
+    {
+      "sourceId": 119,
+      "category": "skin-care",
+      "price": 12.99,
+      "image": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp",
+      "title": "Olay Ultra Moisture Shea Butter Body Wash",
+      "titleAr": "غسول جسم Olay بزبدة الشيا",
+      "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+      "descriptionAr": "غسول الجسم Olay Ultra Moisture بزبدة الشيا غسول فاخر يرطّب بشرتك ويغذيها بقوة زبدة الشيا. استمتع برغوة غنية وبشرة ناعمة كالحرير."
+    },
+    {
+      "sourceId": 122,
+      "category": "smartphones",
+      "price": 299.99,
+      "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
+      "title": "iPhone 6",
+      "titleAr": "iPhone 6",
+      "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+      "descriptionAr": "iPhone 6 هاتف ذكي أنيق وقادر بشاشة أكبر وأداء محسّن. قدّم مزايا وتصميماً جديدين جعلاه خياراً شائعاً في وقته."
+    },
+    {
+      "sourceId": 138,
+      "category": "sports-accessories",
+      "price": 8.99,
+      "image": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp",
+      "title": "Baseball Ball",
+      "titleAr": "كرة بيسبول",
+      "description": "The Baseball Ball is a standard baseball used in baseball games. It features a durable leather cover and is designed for pitching, hitting, and fielding in the game of baseball.",
+      "descriptionAr": "كرة البيسبول القياسية المستخدمة في المباريات. بغطاء جلدي متين، مصممة للرمي والضرب والالتقاط."
+    },
+    {
+      "sourceId": 155,
+      "category": "sunglasses",
+      "price": 24.99,
+      "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
+      "title": "Classic Sun Glasses",
+      "titleAr": "نظارة شمسية كلاسيكية",
+      "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+      "descriptionAr": "النظارة الشمسية الكلاسيكية بتصميم خالد وإطار محايد وعدسات تحمي من الأشعة فوق البنفسجية. متعددة الاستخدامات وتناسب مناسبات مختلفة."
+    },
+    {
+      "sourceId": 160,
+      "category": "tablets",
+      "price": 599.99,
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
+      "title": "Samsung Galaxy Tab S8 Plus Grey",
+      "titleAr": "Samsung Galaxy Tab S8 Plus رمادي",
+      "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+      "descriptionAr": "Samsung Galaxy Tab S8 Plus باللون الرمادي جهاز لوحي عالي الأداء بنظام Android. بشاشة AMOLED كبيرة ومعالج قوي ودعم قلم S Pen، مثالي للعمل والترفيه."
+    },
+    {
+      "sourceId": 163,
+      "category": "tops",
+      "price": 19.99,
+      "image": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp",
+      "title": "Girl Summer Dress",
+      "titleAr": "فستان صيفي للبنات",
+      "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+      "descriptionAr": "فستان صيفي لطيف وخفيف مصمم للطقس الحار. بنقوش مرحة وقماش خفيف، مثالي للبقاء منتعشة وأنيقة في الصيف."
+    },
+    {
+      "sourceId": 168,
+      "category": "vehicle",
+      "price": 32999.99,
+      "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+      "title": "Charger SXT RWD",
+      "titleAr": "سيارة Charger SXT RWD",
+      "description": "The Charger SXT RWD is a powerful and sporty rear-wheel-drive sedan, offering a blend of performance and practicality.",
+      "descriptionAr": "Charger SXT RWD سيارة سيدان رياضية وقوية بدفع خلفي، تجمع بين الأداء والعملية."
+    },
+    {
+      "sourceId": 173,
+      "category": "womens-bags",
+      "price": 129.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+      "title": "Heshe Women's Leather Bag",
+      "titleAr": "حقيبة جلد نسائية Heshe",
+      "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+      "descriptionAr": "حقيبة Heshe الجلدية النسائية حقيبة فاخرة عالية الجودة للمرأة الراقية. بتصميم خالد وصناعة متينة، إكسسوار متعدد الاستخدامات."
+    },
+    {
+      "sourceId": 178,
+      "category": "womens-dresses",
+      "price": 89.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/thumbnail.webp",
+      "title": "Corset Leather With Skirt",
+      "titleAr": "كورسيه جلد مع تنورة",
+      "description": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
+      "descriptionAr": "طقم الكورسيه الجلدي مع التنورة إطلالة جريئة تجمع كورسيه أنيقاً مع تنورة مطابقة. مثالي لعاشقات الموضة، ويلفت الأنظار في أي مناسبة."
+    },
+    {
+      "sourceId": 183,
+      "category": "womens-jewellery",
+      "price": 24.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp",
+      "title": "Green Oval Earring",
+      "titleAr": "قرط بيضاوي أخضر",
+      "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+      "descriptionAr": "القرط البيضاوي الأخضر إكسسوار أنيق بشكل بيضاوي مميز. لونه الأخضر وتصميمه العصري يجعلانه قطعة لافتة للمناسبات اليومية والرسمية."
+    },
+    {
+      "sourceId": 186,
+      "category": "womens-shoes",
+      "price": 79.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
+      "title": "Calvin Klein Heel Shoes",
+      "titleAr": "حذاء كعب Calvin Klein",
+      "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+      "descriptionAr": "حذاء الكعب من Calvin Klein أنيق وراقٍ ومصمم للمناسبات الرسمية. بتصميم كلاسيكي وخامات عالية الجودة يكمل إطلالتك الأنيقة."
+    },
+    {
+      "sourceId": 191,
+      "category": "womens-watches",
+      "price": 15999.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/thumbnail.webp",
+      "title": "Rolex Cellini Moonphase",
+      "titleAr": "ساعة Rolex Cellini Moonphase",
+      "description": "The Rolex Cellini Moonphase watch is a masterpiece of horology. Featuring a moon phase complication, it showcases the craftsmanship and elegance that Rolex is renowned for.",
+      "descriptionAr": "ساعة Rolex Cellini Moonphase تحفة في صناعة الساعات. بخاصية عرض أطوار القمر، تُظهر الحرفية والأناقة التي تشتهر بها Rolex."
+    },
+    {
+      "sourceId": 3,
+      "category": "beauty",
+      "price": 14.99,
+      "image": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+      "title": "Powder Canister",
+      "titleAr": "بودرة تثبيت",
+      "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+      "descriptionAr": "بودرة تثبيت ناعمة جداً لتثبيت المكياج والتحكم في اللمعان. بتركيبة خفيفة وشفافة تمنح لمسة نهائية ناعمة وغير لامعة."
+    },
+    {
+      "sourceId": 8,
+      "category": "fragrances",
+      "price": 89.99,
+      "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+      "title": "Dior J'adore",
+      "titleAr": "عطر Dior J'adore",
+      "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+      "descriptionAr": "عطر J'adore من Dior عطر زهري فاخر، معروف بمزيج اليلانغ يلانغ والورد والياسمين. يجسّد الأنوثة والرقي."
+    },
+    {
+      "sourceId": 13,
+      "category": "furniture",
+      "price": 299.99,
+      "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
+      "title": "Bedside Table African Cherry",
+      "titleAr": "طاولة سرير من خشب الكرز الأفريقي",
+      "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+      "descriptionAr": "طاولة السرير من خشب الكرز الأفريقي إضافة أنيقة وعملية لغرفة نومك، توفر مساحة تخزين مريحة ولمسة من الأناقة."
+    },
+    {
+      "sourceId": 18,
+      "category": "groceries",
+      "price": 8.99,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp",
+      "title": "Cat Food",
+      "titleAr": "طعام قطط",
+      "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+      "descriptionAr": "طعام قطط مغذٍّ مصمم لتلبية الاحتياجات الغذائية لقطتك."
+    },
+    {
+      "sourceId": 45,
+      "category": "home-decoration",
+      "price": 39.99,
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp",
+      "title": "House Showpiece Plant",
+      "titleAr": "نبتة زينة صناعية",
+      "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+      "descriptionAr": "نبتة الزينة الصناعية تضفي لمسة من الطبيعة على منزلك دون الحاجة إلى عناية. تضيف الخضرة والأناقة إلى أي مساحة."
+    },
+    {
+      "sourceId": 50,
+      "category": "kitchen-accessories",
+      "price": 9.99,
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp",
+      "title": "Black Whisk",
+      "titleAr": "مضرب بيض أسود",
+      "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
+      "descriptionAr": "مضرب البيض الأسود أداة أساسية في المطبخ لخفق المكونات. بمقبض مريح وتصميم أنيق، أداة عملية وعصرية."
+    },
+    {
+      "sourceId": 80,
+      "category": "laptops",
+      "price": 1399.99,
+      "image": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp",
+      "title": "Huawei Matebook X Pro",
+      "titleAr": "لابتوب Huawei Matebook X Pro",
+      "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+      "descriptionAr": "Huawei Matebook X Pro لابتوب نحيف وأنيق بشاشة لمس عالية الدقة، يقدم تجربة فاخرة للمستخدمين أثناء التنقل."
+    },
+    {
+      "sourceId": 85,
+      "category": "mens-shirts",
+      "price": 34.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp",
+      "title": "Man Plaid Shirt",
+      "titleAr": "قميص رجالي كاروهات",
+      "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+      "descriptionAr": "قميص الكاروهات الرجالي قميص خالد ومتعدد الاستخدامات بنقشة كاروهات كلاسيكية. قصته المريحة وأسلوبه الكاجوال يجعلانه أساسياً في خزانتك."
+    },
+    {
+      "sourceId": 90,
+      "category": "mens-shoes",
+      "price": 89.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+      "title": "Puma Future Rider Trainers",
+      "titleAr": "حذاء Puma Future Rider",
+      "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+      "descriptionAr": "حذاء Puma Future Rider يجمع بين الطابع الكلاسيكي والراحة العصرية. مثالي للإطلالات اليومية، خيار أنيق ومريح للاستخدام اليومي."
+    },
+    {
+      "sourceId": 95,
+      "category": "mens-watches",
+      "price": 8999.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
+      "title": "Rolex Cellini Date Black Dial",
+      "titleAr": "ساعة Rolex Cellini Date بمينا أسود",
+      "description": "The Rolex Cellini Date with Black Dial is a classic and prestigious watch. With a black dial and date complication, it exudes sophistication and is a symbol of Rolex's heritage.",
+      "descriptionAr": "ساعة Rolex Cellini Date بالمينا الأسود ساعة كلاسيكية مرموقة. بمينا أسود وخاصية عرض التاريخ، تنضح بالرقي وتمثل إرث Rolex."
+    },
+    {
+      "sourceId": 101,
+      "category": "mobile-accessories",
+      "price": 549.99,
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+      "title": "Apple AirPods Max Silver",
+      "titleAr": "سماعات Apple AirPods Max فضي",
+      "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+      "descriptionAr": "سماعات Apple AirPods Max باللون الفضي سماعات رأس فاخرة بصوت عالي الدقة ومعادل صوت تكيّفي وعزل نشط للضوضاء. استمتع بصوت غامر بأناقة."
+    },
+    {
+      "sourceId": 115,
+      "category": "motorcycle",
+      "price": 14999.99,
+      "image": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/thumbnail.webp",
+      "title": "MotoGP CI.H1",
+      "titleAr": "دراجة نارية MotoGP CI.H1",
+      "description": "The MotoGP CI.H1 is a high-performance motorcycle inspired by MotoGP racing technology. It offers cutting-edge features and precision engineering for an exhilarating riding experience.",
+      "descriptionAr": "MotoGP CI.H1 دراجة نارية عالية الأداء مستوحاة من تقنيات سباقات MotoGP. تقدم مزايا متطورة وهندسة دقيقة لتجربة قيادة مثيرة."
+    },
+    {
+      "sourceId": 120,
+      "category": "skin-care",
+      "price": 9.99,
+      "image": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp",
+      "title": "Vaseline Men Body and Face Lotion",
+      "titleAr": "لوشن Vaseline Men للجسم والوجه",
+      "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+      "descriptionAr": "لوشن Vaseline Men للجسم والوجه مصمم خصيصاً لترطيب بشرة الرجال لفترة طويلة. يُمتص بسرعة ويحافظ على البشرة رطبة وصحية."
+    },
+    {
+      "sourceId": 123,
+      "category": "smartphones",
+      "price": 1099.99,
+      "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+      "title": "iPhone 13 Pro",
+      "titleAr": "iPhone 13 Pro",
+      "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+      "descriptionAr": "iPhone 13 Pro هاتف ذكي متطور بنظام كاميرات قوي ومعالج عالي الأداء وشاشة مذهلة. يقدم مزايا متقدمة لمن يطلبون أفضل التقنيات."
+    },
+    {
+      "sourceId": 139,
+      "category": "sports-accessories",
+      "price": 24.99,
+      "image": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/thumbnail.webp",
+      "title": "Baseball Glove",
+      "titleAr": "قفاز بيسبول",
+      "description": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
+      "descriptionAr": "قفاز البيسبول قفاز واقٍ يرتديه لاعبو البيسبول. مصمم لالتقاط الكرة، ويمنح اللاعبين الراحة والتحكم أثناء اللعب."
+    },
+    {
+      "sourceId": 156,
+      "category": "sunglasses",
+      "price": 34.99,
+      "image": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp",
+      "title": "Green and Black Glasses",
+      "titleAr": "نظارة خضراء وسوداء",
+      "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+      "descriptionAr": "النظارة الخضراء والسوداء بمزيج جريء من اللونين الأخضر والأسود، تضيف لمسة حيوية إلى مجموعة نظاراتك. أنيقة ولافتة للنظر."
+    },
+    {
+      "sourceId": 161,
+      "category": "tablets",
+      "price": 349.99,
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
+      "title": "Samsung Galaxy Tab White",
+      "titleAr": "Samsung Galaxy Tab أبيض",
+      "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
+      "descriptionAr": "Samsung Galaxy Tab باللون الأبيض جهاز لوحي أنيق ومتعدد الاستخدامات بنظام Android. بشاشة زاهية وبطارية تدوم طويلاً ومزايا متعددة، يقدم تجربة رائعة لمختلف المهام."
+    },
+    {
+      "sourceId": 164,
+      "category": "tops",
+      "price": 34.99,
+      "image": "https://cdn.dummyjson.com/product-images/tops/gray-dress/thumbnail.webp",
+      "title": "Gray Dress",
+      "titleAr": "فستان رمادي",
+      "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+      "descriptionAr": "الفستان الرمادي خيار أنيق ومتعدد الاستخدامات لمناسبات مختلفة. بلونه الرمادي المحايد يمكن تنسيقه بأسلوب رسمي أو كاجوال، قطعة أساسية لعاشقات الموضة."
+    },
+    {
+      "sourceId": 169,
+      "category": "vehicle",
+      "price": 24999.99,
+      "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp",
+      "title": "Dodge Hornet GT Plus",
+      "titleAr": "سيارة Dodge Hornet GT Plus",
+      "description": "The Dodge Hornet GT Plus is a compact and agile hatchback, perfect for urban driving with a touch of sportiness.",
+      "descriptionAr": "Dodge Hornet GT Plus سيارة هاتشباك صغيرة ورشيقة، مثالية للقيادة في المدينة بلمسة رياضية."
+    },
+    {
+      "sourceId": 174,
+      "category": "womens-bags",
+      "price": 599.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+      "title": "Prada Women Bag",
+      "titleAr": "حقيبة نسائية Prada",
+      "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+      "descriptionAr": "حقيبة Prada النسائية حقيبة مصممين أيقونية تنضح بالأناقة والفخامة. مصنوعة بدقة وتحمل شعار Prada، قطعة لافتة لعاشقات الموضة."
+    },
+    {
+      "sourceId": 179,
+      "category": "womens-dresses",
+      "price": 79.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp",
+      "title": "Corset With Black Skirt",
+      "titleAr": "كورسيه مع تنورة سوداء",
+      "description": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
+      "descriptionAr": "طقم الكورسيه مع التنورة السوداء إطلالة أنيقة ومتعددة الاستخدامات تجمع كورسيه عصرياً مع تنورة سوداء كلاسيكية. يقدم مظهراً متناسقاً وعصرياً لمناسبات مختلفة."
+    },
+    {
+      "sourceId": 184,
+      "category": "womens-jewellery",
+      "price": 19.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp",
+      "title": "Tropical Earring",
+      "titleAr": "قرط استوائي",
+      "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+      "descriptionAr": "القرط الاستوائي إكسسوار مرح مستوحى من الطبيعة الاستوائية. بألوان زاهية وتصميم حيوي، مثالي لإضافة لمسة صيفية إلى إطلالتك."
+    },
+    {
+      "sourceId": 187,
+      "category": "womens-shoes",
+      "price": 49.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/thumbnail.webp",
+      "title": "Golden Shoes Woman",
+      "titleAr": "حذاء نسائي ذهبي",
+      "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+      "descriptionAr": "الحذاء النسائي الذهبي خيار ساحر للمناسبات الخاصة. بلونه الذهبي وتصميمه الأنيق يضيف لمسة من الفخامة إلى إطلالتك."
+    },
+    {
+      "sourceId": 192,
+      "category": "womens-watches",
+      "price": 10999.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
+      "title": "Rolex Datejust Women",
+      "titleAr": "ساعة Rolex Datejust نسائية",
+      "description": "The Rolex Datejust Women's watch is an iconic timepiece designed for women. With a timeless design and a date complication, it offers both elegance and functionality.",
+      "descriptionAr": "ساعة Rolex Datejust النسائية ساعة أيقونية مصممة للمرأة. بتصميم خالد وخاصية عرض التاريخ، تجمع بين الأناقة والعملية."
+    },
+    {
+      "sourceId": 4,
+      "category": "beauty",
+      "price": 12.99,
+      "image": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+      "title": "Red Lipstick",
+      "titleAr": "أحمر شفاه أحمر",
+      "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+      "descriptionAr": "أحمر الشفاه الأحمر خيار كلاسيكي وجريء لإضافة لمسة لون إلى شفتيك. بتركيبة كريمية غنية بالصبغة يمنح لوناً زاهياً يدوم طويلاً."
+    },
+    {
+      "sourceId": 9,
+      "category": "fragrances",
+      "price": 69.99,
+      "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp",
+      "title": "Dolce Shine Eau de",
+      "titleAr": "عطر Dolce Shine",
+      "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+      "descriptionAr": "عطر Dolce Shine من Dolce & Gabbana عطر فاكهي منعش بنفحات المانجو والياسمين والأخشاب الشقراء. رائحة مبهجة وشبابية."
+    },
+    {
+      "sourceId": 14,
+      "category": "furniture",
+      "price": 499.99,
+      "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+      "title": "Knoll Saarinen Executive Conference Chair",
+      "titleAr": "كرسي اجتماعات تنفيذي Knoll Saarinen",
+      "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+      "descriptionAr": "كرسي الاجتماعات التنفيذي Knoll Saarinen كرسي عصري ومريح، مثالي لمكتبك أو قاعة اجتماعاتك بتصميمه الخالد."
+    },
+    {
+      "sourceId": 19,
+      "category": "groceries",
+      "price": 9.99,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp",
+      "title": "Chicken Meat",
+      "titleAr": "لحم دجاج",
+      "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+      "descriptionAr": "لحم دجاج طازج وطري، مناسب لمختلف طرق الطهي."
+    },
+    {
+      "sourceId": 46,
+      "category": "home-decoration",
+      "price": 14.99,
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
+      "title": "Plant Pot",
+      "titleAr": "أصيص نباتات",
+      "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+      "descriptionAr": "أصيص النباتات وعاء أنيق لنباتاتك المفضلة. بتصميم أنيق يكمل حديقتك الداخلية أو الخارجية ويضيف لمسة عصرية إلى عرض نباتاتك."
+    },
+    {
+      "sourceId": 51,
+      "category": "kitchen-accessories",
+      "price": 39.99,
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+      "title": "Boxed Blender",
+      "titleAr": "خلاط",
+      "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+      "descriptionAr": "خلاط قوي وصغير الحجم، مثالي للعصائر والمشروبات المخفوقة وغيرها. تصميمه العملي ووظائفه المتعددة تجعله جهاز مطبخ متعدد الاستخدامات."
+    },
+    {
+      "sourceId": 81,
+      "category": "laptops",
+      "price": 1099.99,
+      "image": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
+      "title": "Lenovo Yoga 920",
+      "titleAr": "لابتوب Lenovo Yoga 920",
+      "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+      "descriptionAr": "Lenovo Yoga 920 لابتوب قابل للتحويل 2 في 1 بمفصل مرن، يمكنك استخدامه كلابتوب أو جهاز لوحي، ويوفر المرونة وسهولة الحمل."
+    },
+    {
+      "sourceId": 86,
+      "category": "mens-shirts",
+      "price": 19.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/thumbnail.webp",
+      "title": "Man Short Sleeve Shirt",
+      "titleAr": "قميص رجالي بأكمام قصيرة",
+      "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
+      "descriptionAr": "القميص الرجالي بأكمام قصيرة خيار منعش وأنيق للأيام الدافئة. بقصة مريحة وأكمام قصيرة، مثالي لإطلالة مريحة ومرتبة."
+    },
+    {
+      "sourceId": 91,
+      "category": "mens-shoes",
+      "price": 119.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+      "title": "Sports Sneakers Off White & Red",
+      "titleAr": "حذاء رياضي أوف وايت وأحمر",
+      "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+      "descriptionAr": "الحذاء الرياضي باللونين الأوف وايت والأحمر يجمع بين الأناقة والعملية، خيار عصري لعشاق الرياضة. مزيج الأحمر والأوف وايت يضيف لمسة جريئة وحيوية."
+    },
+    {
+      "sourceId": 96,
+      "category": "mens-watches",
+      "price": 12999.99,
+      "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp",
+      "title": "Rolex Cellini Moonphase",
+      "titleAr": "ساعة Rolex Cellini Moonphase",
+      "description": "The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite design. It reflects Rolex's commitment to precision and elegance.",
+      "descriptionAr": "ساعة Rolex Cellini Moonphase تحفة في صناعة الساعات بخاصية عرض أطوار القمر وتصميم رائع. تعكس التزام Rolex بالدقة والأناقة."
+    },
+    {
+      "sourceId": 102,
+      "category": "mobile-accessories",
+      "price": 79.99,
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp",
+      "title": "Apple Airpower Wireless Charger",
+      "titleAr": "شاحن لاسلكي Apple AirPower",
+      "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+      "descriptionAr": "شاحن Apple AirPower اللاسلكي يوفر طريقة مريحة لشحن أجهزة Apple المتوافقة لاسلكياً. ضع أجهزتك على قاعدة الشحن لتشحن دون عناء."
+    },
+    {
+      "sourceId": 116,
+      "category": "motorcycle",
+      "price": 2999.99,
+      "image": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/thumbnail.webp",
+      "title": "Scooter Motorcycle",
+      "titleAr": "دراجة نارية سكوتر",
+      "description": "The Scooter Motorcycle is a practical and fuel-efficient bike ideal for urban commuting. It features a step-through design and user-friendly controls for easy maneuverability.",
+      "descriptionAr": "دراجة السكوتر النارية دراجة عملية وموفرة للوقود، مثالية للتنقل في المدينة. بتصميم سهل الركوب وأدوات تحكم بسيطة لقيادة سلسة."
+    },
+    {
+      "sourceId": 124,
+      "category": "smartphones",
+      "price": 899.99,
+      "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
+      "title": "iPhone X",
+      "titleAr": "iPhone X",
+      "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+      "descriptionAr": "iPhone X هاتف ذكي رائد بشاشة OLED بلا حواف وتقنية التعرف على الوجه Face ID وأداء مبهر. يمثل نقلة في تصميم iPhone وابتكاره."
+    },
+    {
+      "sourceId": 140,
+      "category": "sports-accessories",
+      "price": 14.99,
+      "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
+      "title": "Basketball",
+      "titleAr": "كرة سلة",
+      "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+      "descriptionAr": "كرة السلة القياسية المستخدمة في المباريات. مصممة للتنطيط والتصويب والتمرير، وتناسب اللعب في الصالات والملاعب الخارجية."
+    },
+    {
+      "sourceId": 157,
+      "category": "sunglasses",
+      "price": 19.99,
+      "image": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp",
+      "title": "Party Glasses",
+      "titleAr": "نظارة حفلات",
+      "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+      "descriptionAr": "نظارة الحفلات مصممة لإضافة لمسة مميزة إلى إطلالتك في الحفلات. بأشكال فريدة وإطارات ملونة، مثالية لإطلالة مرحة في المناسبات."
+    },
+    {
+      "sourceId": 165,
+      "category": "tops",
+      "price": 24.99,
+      "image": "https://cdn.dummyjson.com/product-images/tops/short-frock/thumbnail.webp",
+      "title": "Short Frock",
+      "titleAr": "فستان قصير",
+      "description": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
+      "descriptionAr": "الفستان القصير فستان مرح وعصري. مثالي للنزهات والمناسبات الخاصة، يجمع بين الأناقة والراحة لإطلالة عصرية."
+    },
+    {
+      "sourceId": 170,
+      "category": "vehicle",
+      "price": 36999.99,
+      "image": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/thumbnail.webp",
+      "title": "Durango SXT RWD",
+      "titleAr": "سيارة Durango SXT RWD",
+      "description": "The Durango SXT RWD is a spacious and versatile SUV, known for its strong performance and family-friendly features.",
+      "descriptionAr": "Durango SXT RWD سيارة SUV واسعة ومتعددة الاستخدامات، معروفة بأدائها القوي ومزاياها المناسبة للعائلة."
+    },
+    {
+      "sourceId": 175,
+      "category": "womens-bags",
+      "price": 39.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+      "title": "White Faux Leather Backpack",
+      "titleAr": "حقيبة ظهر بيضاء من الجلد الصناعي",
+      "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+      "descriptionAr": "حقيبة الظهر البيضاء من الجلد الصناعي حقيبة عصرية وعملية للمرأة الحديثة. بتصميم أبيض أنيق ومساحة تخزين واسعة، مثالية للإطلالات اليومية والتنقل."
+    },
+    {
+      "sourceId": 180,
+      "category": "womens-dresses",
+      "price": 49.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/thumbnail.webp",
+      "title": "Dress Pea",
+      "titleAr": "فستان منقّط",
+      "description": "The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a playful and fun element to your wardrobe, making it a great choice for day-to-day wear.",
+      "descriptionAr": "الفستان المنقّط فستان أنيق ومريح بنقشة مرحة. مثالي للنزهات، ويضيف لمسة من المرح إلى خزانتك، خيار رائع للاستخدام اليومي."
+    },
+    {
+      "sourceId": 188,
+      "category": "womens-shoes",
+      "price": 29.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp",
+      "title": "Pampi Shoes",
+      "titleAr": "حذاء Pampi",
+      "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+      "descriptionAr": "حذاء Pampi يجمع بين الراحة والأناقة للاستخدام اليومي. بتصميم متعدد الاستخدامات يناسب مختلف المناسبات الكاجوال ويمنح إطلالة عصرية ومريحة."
+    },
+    {
+      "sourceId": 193,
+      "category": "womens-watches",
+      "price": 799.99,
+      "image": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp",
+      "title": "Watch Gold for Women",
+      "titleAr": "ساعة ذهبية نسائية",
+      "description": "The Gold Women's Watch is a stunning accessory that combines luxury and style. Featuring a gold-plated case and a chic design, it adds a touch of glamour to any outfit.",
+      "descriptionAr": "الساعة الذهبية النسائية إكسسوار مذهل يجمع بين الفخامة والأناقة. بهيكل مطلي بالذهب وتصميم أنيق، تضيف لمسة من البريق إلى أي إطلالة."
+    },
+    {
+      "sourceId": 5,
+      "category": "beauty",
+      "price": 8.99,
+      "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
+      "title": "Red Nail Polish",
+      "titleAr": "طلاء أظافر أحمر",
+      "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
+      "descriptionAr": "طلاء الأظافر الأحمر يمنح أظافرك لوناً أحمر غنياً ولامعاً. بتركيبة سريعة الجفاف يقدم لمسة نهائية بجودة الصالونات في المنزل."
+    },
+    {
+      "sourceId": 10,
+      "category": "fragrances",
+      "price": 79.99,
+      "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+      "title": "Gucci Bloom Eau de",
+      "titleAr": "عطر Gucci Bloom",
+      "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+      "descriptionAr": "عطر Gucci Bloom من Gucci عطر زهري آسر بنفحات مسك الروم والياسمين وزهرة رانغون. رائحة عصرية ورومانسية."
+    },
+    {
+      "sourceId": 15,
+      "category": "furniture",
+      "price": 799.99,
+      "image": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp",
+      "title": "Wooden Bathroom Sink With Mirror",
+      "titleAr": "مغسلة حمام خشبية مع مرآة",
+      "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+      "descriptionAr": "مغسلة الحمام الخشبية مع المرآة إضافة فريدة وأنيقة لحمامك، بسطح مغسلة خشبي ومرآة مطابقة."
+    },
+    {
+      "sourceId": 20,
+      "category": "groceries",
+      "price": 4.99,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp",
+      "title": "Cooking Oil",
+      "titleAr": "زيت طبخ",
+      "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+      "descriptionAr": "زيت طبخ متعدد الاستخدامات يناسب القلي والتشويح ومختلف أنواع الطهي."
+    },
+    {
+      "sourceId": 47,
+      "category": "home-decoration",
+      "price": 49.99,
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
+      "title": "Table Lamp",
+      "titleAr": "مصباح طاولة",
+      "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+      "descriptionAr": "مصباح الطاولة إضاءة عملية وزخرفية لمساحة معيشتك. بتصميم عصري يوفر إضاءة عامة وإضاءة للقراءة والعمل، ويحسّن أجواء المكان."
+    },
+    {
+      "sourceId": 52,
+      "category": "kitchen-accessories",
+      "price": 29.99,
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp",
+      "title": "Carbon Steel Wok",
+      "titleAr": "مقلاة ووك من الفولاذ الكربوني",
+      "description": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.",
+      "descriptionAr": "مقلاة الووك من الفولاذ الكربوني مقلاة متعددة الاستخدامات للتقليب السريع والتشويح والقلي العميق. بنيتها المتينة توزع الحرارة بالتساوي لوجبات لذيذة."
+    },
+    {
+      "sourceId": 82,
+      "category": "laptops",
+      "price": 1499.99,
+      "image": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+      "title": "New DELL XPS 13 9300 Laptop",
+      "titleAr": "لابتوب DELL XPS 13 9300 الجديد",
+      "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+      "descriptionAr": "لابتوب DELL XPS 13 9300 الجديد جهاز صغير وقوي بشاشة InfinityEdge شبه بلا حواف وأداء عالٍ لمختلف المهام."
+    }
+  ]
+}
