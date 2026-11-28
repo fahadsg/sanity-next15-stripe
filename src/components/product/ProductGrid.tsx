@@ -1,8 +1,6 @@
-
-import { Product } from '@/sanity.types';
 import ProductItem from '@/components/product/ProductItem';
+import { Product } from '@/sanity.types';
 import React from 'react'
-
 
 type ProductGridProps = {
     products: Product[];
@@ -20,4 +18,4 @@ const ProductGrid = ({ products }: ProductGridProps) => {
   )
 }
 
-export default ProductGrid;
+export default ProductGrid

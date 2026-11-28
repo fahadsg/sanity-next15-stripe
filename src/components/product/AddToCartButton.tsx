@@ -30,7 +30,7 @@ const AddToCartButton = ({ product }: AddToCartButtonProps) => {
         // Add the item to the cart
         await new Promise(resolve => setTimeout(resolve, 600));
 
-        addItem({
+        await addItem({
             id: product._id,
             title: product.title,
             price: product.price,

@@ -4,7 +4,7 @@ import { addWinningItemToCart } from '@/actions/cart-actions';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { Product } from '@/sanity.types';
 import { urlFor } from '@/sanity/lib/image';
-import { useCartStore } from '@/stores/cart-store';
+import { mapServerCart, useCartStore } from '@/stores/cart-store';
 import { Loader2, ShoppingCart } from 'lucide-react';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
@@ -107,10 +107,10 @@ const WinningItem = ({ product, onClose }: {product: Product, onClose: () => voi
         }
         setIsAdding(true);
 
-        const updatedCart = await addWinningItemToCart(cartId, product);
+        const updatedCart = await addWinningItemToCart(cartId);
         localStorage.setItem("has-played-wheel-of-fortune", 'true');
 
-        setStore(updatedCart);
+        setStore(mapServerCart(updatedCart));
         
         await new Promise(resolve => setTimeout(resolve, 500));
         router.refresh();
@@ -296,7 +296,7 @@ const WheelOfFortune = ({ products, winningIndex }: WheelOfFortuneProps) => {
 
     return (
         <Dialog open={isOpen} onOpenChange={setIsOpen}>
-            <DialogContent >
+            <DialogContent className='sm:max-w-[800px] p-0'>
                 <DialogTitle>
                     <div className='p-6 text-center relative overflow-hidden'>
                         <div className='absolute inset-0 bg-gradient-to-r from-red-500/20 to-orange-500/20 animate-pulse' />

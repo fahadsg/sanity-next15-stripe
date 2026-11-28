@@ -19,10 +19,12 @@ const Home = async () => {
     return (
         <div>
           <SalesCampaignBanner />
-          <WheelOfFortune
-            products={randomProducts}
-            winningIndex={winningIndex}
-          />
+          {winningIndex >= 0 && (
+            <WheelOfFortune
+              products={randomProducts}
+              winningIndex={winningIndex}
+            />
+          )}
 
           <section className='container mx-auto py-8'>
             <ProductGrid products={products} />

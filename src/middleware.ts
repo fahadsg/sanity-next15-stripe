@@ -21,6 +21,11 @@ export async function middleware(request: NextRequest): Promise<NextResponse> {
 		return response;
 	}
 
+	// Stripe webhooks are server-to-server (no Origin header) and are verified by signature
+	if (request.nextUrl.pathname.startsWith("/api/stripe/webhook")) {
+		return NextResponse.next();
+	}
+
     /* CSRF Protection */
 	const originHeader = request.headers.get("Origin");
 	// NOTE: You may need to use `X-Forwarded-Host` instead

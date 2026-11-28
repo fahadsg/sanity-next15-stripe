@@ -156,7 +156,7 @@ export const loginUser = async (email: string, password: string) => {
     if(!user) {
         return {
             user: null,
-            error: "User not found",
+            error: "Invalid email or password",
         }
     }
 
@@ -164,7 +164,7 @@ export const loginUser = async (email: string, password: string) => {
     if(!passwordValid) {
         return {
             user: null,
-            error: "Invalid password",
+            error: "Invalid email or password",
         }
     }
 

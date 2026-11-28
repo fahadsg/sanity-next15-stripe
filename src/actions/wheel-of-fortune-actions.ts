@@ -20,7 +20,10 @@ export const getWheelOfFortuneConfiguration = async () => {
     const month = today.getMonth();
     const year = today.getFullYear();
 
-    const winningIndex = (day * 31 + month * 12 + year) % randomProducts.length;
+    // -1 means there are no products to win
+    const winningIndex = randomProducts.length > 0
+        ? (day * 31 + month * 12 + year) % randomProducts.length
+        : -1;
 
     return {
         randomProducts,

@@ -27,7 +27,7 @@ export const createCheckoutSession = async (cartId: string) => {
                 currency: 'usd',
                 product_data: {
                     name: item.title,
-                    images: [item.image]
+                    images: item.image ? [item.image] : []
                 },
                 unit_amount: Math.round(item.price * 100)
             },

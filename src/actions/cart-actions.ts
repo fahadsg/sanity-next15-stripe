@@ -1,11 +1,11 @@
 "use server";
 
 import { getCurrentSession } from "@/actions/auth";
+import { getWheelOfFortuneConfiguration } from "@/actions/wheel-of-fortune-actions";
 import prisma from "@/lib/prisma";
-import { Product } from "@/sanity.types";
+import { getProductById } from "@/sanity/lib/client";
 import { urlFor } from "@/sanity/lib/image";
 import { revalidatePath } from "next/cache";
-import { cookies } from "next/headers";
 
 export const createCart = async () => {
     const { user } = await getCurrentSession();
@@ -64,56 +64,68 @@ export const getOrCreateCart = async (cartId?: string | null) => {
     return cart;
 }
 
+/**
+ * Sets the quantity of a product in the cart (0 removes it).
+ * Title, price and image are always read from Sanity on the server,
+ * never trusted from the client.
+ */
 export const updateCartItem = async (
     cartId: string,
     sanityProductId: string,
     data: {
-        title?: string,
-        price?: number,
-        image?: string,
-        quantity?: number,
+        quantity: number,
     }
 ) => {
     const cart = await getOrCreateCart(cartId);
+    const quantity = Math.floor(Number(data.quantity));
+
+    if(!Number.isFinite(quantity) || quantity < 0) {
+        return cart;
+    }
 
     const existingItem = cart.items.find(
         (item) => sanityProductId === item.sanityProductId
     );
 
     if(existingItem) {
-        // Update quantity
-        if(data.quantity === 0) {
+        if(quantity === 0) {
             await prisma.cartLineItem.delete({
                 where: {
                     id: existingItem.id
                 }
-            })
-        } else if(data.quantity && data.quantity > 0) {
+            });
+        } else {
             await prisma.cartLineItem.update({
                 where: {
                     id: existingItem.id
                 },
                 data: {
-                    quantity: data.quantity
+                    // Prize items (price 0) are limited to a single unit
+                    quantity: existingItem.price === 0 ? 1 : quantity
                 }
-            })
+            });
         }
-    } else if(data.quantity && data.quantity > 0) {
+    } else if(quantity > 0) {
+        const product = await getProductById(sanityProductId);
+        if(!product || !product.title || product.price === undefined) {
+            return cart;
+        }
+
         await prisma.cartLineItem.create({
             data: {
                 id: crypto.randomUUID(),
                 cartId: cart.id,
                 sanityProductId,
-                quantity: data.quantity || 1,
-                title: data.title || '',
-                price: data.price || 0,
-                image: data.image || '',
+                quantity,
+                title: product.title,
+                price: product.price,
+                image: product.image ? urlFor(product.image).url() : '',
             }
         });
     }
 
     revalidatePath("/");
-    return getOrCreateCart(cartId);
+    return getOrCreateCart(cart.id);
 }
 
 export const syncCartWithUser = async (cartId: string | null) => {
@@ -182,16 +194,18 @@ export const syncCartWithUser = async (cartId: string | null) => {
     }
 
     for(const item of existingAnonymousCart.items) {
-        const existingItem = existingUserCart.items.find((item) => item.sanityProductId === item.sanityProductId);
+        const existingItem = existingUserCart.items.find(
+            (userItem) => userItem.sanityProductId === item.sanityProductId
+        );
 
         if(existingItem) {
-            // add two cart quantities together
+            // add two cart quantities together (prize items stay at 1)
             await prisma.cartLineItem.update({
                 where: {
                     id: existingItem.id
                 },
                 data: {
-                    quantity: existingItem.quantity + item.quantity
+                    quantity: existingItem.price === 0 ? 1 : existingItem.quantity + item.quantity
                 }
             })
         } else {
@@ -220,16 +234,41 @@ export const syncCartWithUser = async (cartId: string | null) => {
     return getOrCreateCart(existingUserCart.id);
 }
 
-export const addWinningItemToCart = async (cartId: string, product: Product) => {
-
+/**
+ * Adds today's wheel-of-fortune prize to the cart for free.
+ * The prize is computed on the server so a client can't claim an arbitrary product.
+ */
+export const addWinningItemToCart = async (cartId: string) => {
     const cart = await getOrCreateCart(cartId);
 
-    const updatedCart = await updateCartItem(cart.id, product._id, {
-        title: `🎁 ${product.title} (Won)`,
-        price: 0,
-        image: product.image ? urlFor(product.image).url() : '',
-        quantity: 1,
-    });
+    const { randomProducts, winningIndex } = await getWheelOfFortuneConfiguration();
+    const product = winningIndex >= 0 ? randomProducts[winningIndex] : undefined;
+    if(!product || !product.title) {
+        return cart;
+    }
 
-    return updatedCart;
+    const title = `🎁 ${product.title} (Won)`;
+    const existingItem = cart.items.find((item) => item.sanityProductId === product._id);
+
+    if(existingItem) {
+        await prisma.cartLineItem.update({
+            where: { id: existingItem.id },
+            data: { title, price: 0, quantity: 1 }
+        });
+    } else {
+        await prisma.cartLineItem.create({
+            data: {
+                id: crypto.randomUUID(),
+                cartId: cart.id,
+                sanityProductId: product._id,
+                quantity: 1,
+                title,
+                price: 0,
+                image: product.image ? urlFor(product.image).url() : '',
+            }
+        });
+    }
+
+    revalidatePath("/");
+    return getOrCreateCart(cart.id);
 }

@@ -73,7 +73,9 @@ export async function POST(req: Request) {
                 });
 
                 if(!cart) {
-                    throw new Error("Cart not found");
+                    // Cart was already processed (Stripe retries events) - acknowledge to stop retries
+                    console.log(`Cart ${cartId} not found, event ${event.id} probably already handled`);
+                    return NextResponse.json({ success: true });
                 }
 
                 const order = await sanityClient.create({

@@ -3,12 +3,35 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
 export type CartItem = {
-    id: string;
+    id: string; // Sanity product id
     title: string;
     price: number;
     quantity: number;
     image: string;
 };
+
+type ServerCart = {
+    id: string;
+    items: {
+        sanityProductId: string;
+        title: string;
+        price: number;
+        quantity: number;
+        image: string;
+    }[];
+};
+
+/** Converts a cart returned by the server (Prisma) into the client store shape. */
+export const mapServerCart = (cart: ServerCart): { cartId: string; items: CartItem[] } => ({
+    cartId: cart.id,
+    items: cart.items.map((item) => ({
+        id: item.sanityProductId,
+        title: item.title,
+        price: item.price,
+        quantity: item.quantity,
+        image: item.image,
+    })),
+});
 
 type CartStore = {
     items: CartItem[];
@@ -39,33 +62,20 @@ export const useCartStore = create<CartStore>()(
             setStore: (store) => set(store),
 
             addItem: async (item) => {
-                const { cartId } = get();
+                const { cartId, items } = get();
                 if (!cartId) {
                     return;
                 }
 
+                const existingItem = items.find((i) => i.id === item.id);
+                const newQuantity = (existingItem?.quantity ?? 0) + item.quantity;
+
                 const updatedCart = await updateCartItem(cartId, item.id, {
-                    title: item.title,
-                    price: item.price,
-                    image: item.image,
-                    quantity: item.quantity,
+                    quantity: newQuantity,
                 });
 
-                set((state) => {
-                    const existingItem = state.items.find((i) => i.id === item.id);
-                    if(existingItem) {
-                        return {
-                            ...state,
-                            cartId: updatedCart.id,
-                            items: state.items.map((i) => i.id === item.id ? { ...i, quantity: i.quantity + item.quantity} : i)
-                        }
-                    }
-                    return {
-                        ...state,
-                        cartId: updatedCart.id,
-                        items: [...state.items, { ...item }],
-                    };
-                });
+                // The server is the source of truth (prices come from Sanity)
+                set(mapServerCart(updatedCart));
             },
 
             removeItem: async (id) => {
@@ -78,13 +88,7 @@ export const useCartStore = create<CartStore>()(
                     quantity: 0,
                 });
 
-                set((state) => {
-                    return {
-                        ...state,
-                        cartId: updatedCart.id,
-                        items: state.items.filter((item) => item.id !== id)
-                    };
-                });
+                set(mapServerCart(updatedCart));
             },
 
             updateQuantity: async (id, quantity) => {
@@ -97,30 +101,19 @@ export const useCartStore = create<CartStore>()(
                     quantity: quantity,
                 });
 
-                set((state) => ({
-                    ...state,
-                    cartId: updatedCart.id,
-                    items: state.items.map((item) => item.id === id ? { ...item, quantity } : item)
-                }));
+                set(mapServerCart(updatedCart));
             },
 
             syncWithUser: async () => {
-                const { cartId } = get();
+                let { cartId } = get();
                 if(!cartId) {
                     const cart = await getOrCreateCart();
-                    set((state) => ({
-                        ...state,
-                        cartId: cart.id,
-                        items: cart.items
-                    }));
+                    set(mapServerCart(cart));
+                    cartId = cart.id;
                 }
                 const syncedCart = await syncCartWithUser(cartId);
                 if(syncedCart) {
-                    set((state) => ({
-                        ...state,
-                        cartId: syncedCart.id,
-                        items: syncedCart.items,
-                    }))
+                    set(mapServerCart(syncedCart));
                 }
             },
 
