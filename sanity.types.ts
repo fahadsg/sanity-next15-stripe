@@ -28,6 +28,7 @@ export type Order = {
   stripeCheckoutSessionId?: string;
   stripePaymentIntentId?: string;
   totalPrice?: number;
+  currency?: string;
   shippingAddress?: ShippingAddress;
   orderItems?: Array<{
     _key: string;

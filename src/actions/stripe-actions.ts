@@ -3,6 +3,7 @@
 import { getCurrentSession } from '@/actions/auth';
 import { getOrCreateCart } from '@/actions/cart-actions';
 import { getI18n } from '@/i18n/server';
+import { convertPrice, FREE_SHIPPING_THRESHOLD_USD, getCurrency, SHIPPING_FEE_USD } from '@/i18n/currency';
 import Stripe from 'stripe';
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
@@ -11,7 +12,9 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
 
 export const createCheckoutSession = async (cartId: string) => {
     const { user } = await getCurrentSession();
-    const { t } = await getI18n();
+    const { locale, t } = await getI18n();
+    // Charge in the currency the customer saw: SAR in Arabic, USD in English.
+    const currency = getCurrency(locale).toLowerCase();
     const cart = await getOrCreateCart(cartId);
 
     if(cart.items.length === 0) {
@@ -24,12 +27,12 @@ export const createCheckoutSession = async (cartId: string) => {
         mode: 'payment',
         line_items: cart.items.map((item) => ({
             price_data: {
-                currency: 'usd',
+                currency,
                 product_data: {
                     name: item.title,
                     images: item.image ? [item.image] : []
                 },
-                unit_amount: Math.round(item.price * 100)
+                unit_amount: Math.round(convertPrice(item.price, locale) * 100)
             },
             quantity: item.quantity,
         })),
@@ -48,10 +51,10 @@ export const createCheckoutSession = async (cartId: string) => {
                 shipping_rate_data: {
                     type: 'fixed_amount',
                     fixed_amount: {
-                        currency: 'usd',
-                        amount: totalPrice >= 15 ? 0 : 5 * 100 // $5.00 USD
+                        currency,
+                        amount: totalPrice >= FREE_SHIPPING_THRESHOLD_USD ? 0 : Math.round(convertPrice(SHIPPING_FEE_USD, locale) * 100)
                     },
-                    display_name: totalPrice >= 15 ? t.checkout.freeShipping : t.checkout.shipping,
+                    display_name: totalPrice >= FREE_SHIPPING_THRESHOLD_USD ? t.checkout.freeShipping : t.checkout.shipping,
                     delivery_estimate: {
                         minimum: {
                             unit: 'business_day',

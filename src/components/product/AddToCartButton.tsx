@@ -1,7 +1,7 @@
 "use client";
 import { useI18n } from '@/i18n/I18nProvider';
 import { localizedTitle } from '@/i18n/localize';
-import { formatPrice } from '@/lib/utils'
+import { convertPrice, formatPrice, getCurrency } from '@/i18n/currency'
 import { Product } from '@/sanity.types'
 import { urlFor } from '@/sanity/lib/image';
 import { useCartStore } from '@/stores/cart-store';
@@ -49,8 +49,8 @@ const AddToCartButton = ({ product }: AddToCartButtonProps) => {
                     cartId: cartId,
                     productId: product._id,
                     productName: product.title,
-                    price: product.price,
-                    currency: 'USD',
+                    price: convertPrice(product.price, locale),
+                    currency: getCurrency(locale),
                 })
             }
         } catch(e) {}
@@ -99,7 +99,7 @@ const AddToCartButton = ({ product }: AddToCartButtonProps) => {
                         d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
                     />
                 </svg>
-                {t.product.addToCart(formatPrice(product.price))}
+                {t.product.addToCart(formatPrice(product.price, locale))}
             </>
         )}
     </button>

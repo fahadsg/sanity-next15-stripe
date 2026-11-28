@@ -4,6 +4,7 @@ import React, { useActionState } from 'react';
 import Form from 'next/form';
 import { Loader2 } from 'lucide-react';
 import { useI18n } from '@/i18n/I18nProvider';
+import { FREE_SHIPPING_THRESHOLD_USD, formatPrice } from '@/i18n/currency';
 
 const initialState = {
     message: '',
@@ -15,7 +16,7 @@ type SignInProps = {
 
 const SignIn = ({ action }: SignInProps) => {
     const [state, formAction, isPending] = useActionState(action, initialState);
-    const { t } = useI18n();
+    const { locale, t } = useI18n();
 
     return (
         <Form action={formAction} className='max-w-md mx-auto my-16 p-8 bg-white rounded-lg shadow-md'>
@@ -59,7 +60,7 @@ const SignIn = ({ action }: SignInProps) => {
                 {/* Copywriting */}
                 <div className='text-center'>
                     <p className='text-xs text-gray-500 mb-2'>{t.auth.signIn.perk1}</p>
-                    <p className='text-xs text-gray-500 mb-4'>{t.auth.signIn.perk2}</p>
+                    <p className='text-xs text-gray-500 mb-4'>{t.auth.signIn.perk2(formatPrice(FREE_SHIPPING_THRESHOLD_USD, locale))}</p>
                 </div>
 
                 {/* Submit Button */}

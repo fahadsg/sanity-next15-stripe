@@ -3,6 +3,7 @@ import { logoutUser } from '@/actions/auth';
 import HeaderSearchBar from '@/components/layout/HeaderSearchBar';
 import LanguageSwitcher from '@/components/layout/LanguageSwitcher';
 import { useI18n } from '@/i18n/I18nProvider';
+import { FREE_SHIPPING_THRESHOLD_USD, formatPrice } from '@/i18n/currency';
 import { useCartStore } from '@/stores/cart-store';
 import { User } from '@prisma/client';
 import Link from 'next/link';
@@ -11,11 +12,11 @@ import React, { useEffect, useState } from 'react';
 import { useShallow } from 'zustand/shallow';
 
 const AnnouncementBar = () => {
-    const { t } = useI18n();
+    const { locale, t } = useI18n();
     return (
         <div className='w-full bg-black py-2'>
             <div className='container mx-auto flex items-center justify-center px-8'>
-                <span className='text-center text-sm font-medium tracking-wide text-white'>{t.header.announcement}</span>
+                <span className='text-center text-sm font-medium tracking-wide text-white'>{t.header.announcement(formatPrice(FREE_SHIPPING_THRESHOLD_USD, locale))}</span>
             </div>
         </div>
     );

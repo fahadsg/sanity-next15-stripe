@@ -2,7 +2,7 @@ import SalesCampaignBanner from '@/components/layout/SalesCampaignBanner';
 import AddToCartButton from '@/components/product/AddToCartButton';
 import { getI18n } from '@/i18n/server';
 import { localizedDescription, localizedTitle } from '@/i18n/localize';
-import { formatPrice } from '@/lib/utils';
+import { formatPrice, formatPriceNumber } from '@/i18n/currency';
 import { getProductById } from '@/sanity/lib/client';
 import { urlFor } from '@/sanity/lib/image';
 import { Home, ChevronRight } from 'lucide-react';
@@ -116,12 +116,12 @@ const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => 
                             <div dir='ltr' className='flex items-baseline gap-1'>
                                 <span className='text-xs font-bold text-red-600'>{t.product.currencyPrefix}</span>
                                 <span className='text-5xl font-black text-red-600 tracking-tight'>
-                                    {formatPrice(product.price).replace('$', '')}
+                                    {formatPriceNumber(product.price, locale)}
                                 </span>
                             </div>
                             <div className='flex flex-col'>
                                 <span className='text-lg text-gray-400 line-through decoration-red-500/50 decoration-2'>
-                                    {formatPrice(originalPrice)}
+                                    {formatPrice(originalPrice, locale)}
                                 </span>
                                 <div className='flex items-center gap-2'>
                                     <span className='bg-red-600 text-white px-2 py-0.5 rounded text-sm font-bold animate-pulse'>
@@ -137,7 +137,7 @@ const ProductPage = async ({ params }: { params: Promise<{ id: string }> } ) => 
                         <div className='flex items-center gap-2 bg-red-50 p-2 rounded-lg'>
                             <span className='text-red-600 font-bold'>💰</span>
                             <span className='text-red-600 font-medium text-sm'>
-                                {t.product.youSave(formatPrice(originalPrice - product.price))}
+                                {t.product.youSave(formatPrice(originalPrice - product.price, locale))}
                             </span>
                         </div>
 

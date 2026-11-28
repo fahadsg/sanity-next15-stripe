@@ -61,7 +61,7 @@ export const orderItem = defineType({
         }),
         defineField({
             name: 'price',
-            title: 'Price',
+            title: 'Unit Price (USD)',
             type: 'number',
         }),
     ]
@@ -114,8 +114,15 @@ export const order = defineType({
         }),
         defineField({
             name: 'totalPrice',
-            title: 'Total Price (USD)',
+            title: 'Total Price',
+            description: 'Amount charged, in the currency below.',
             type: 'number',
+        }),
+        defineField({
+            name: 'currency',
+            title: 'Currency',
+            description: 'USD for English checkouts, SAR for Arabic checkouts.',
+            type: 'string',
         }),
         defineField({
             name: 'shippingAddress',

@@ -4,6 +4,7 @@ import { addWinningItemToCart } from '@/actions/cart-actions';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { useI18n } from '@/i18n/I18nProvider';
 import { localizedDescription, localizedTitle } from '@/i18n/localize';
+import { formatPrice } from '@/i18n/currency';
 import { Product } from '@/sanity.types';
 import { urlFor } from '@/sanity/lib/image';
 import { mapServerCart, useCartStore } from '@/stores/cart-store';
@@ -232,10 +233,11 @@ const WinningItem = ({ product, onClose }: {product: Product, onClose: () => voi
 }
 
 const PriceTag = ({price}: { price: number }) => {
+    const { locale } = useI18n();
     return (
         <div className='flex items-center'>
             <span className='text-white text-base font-extrabold drop-shadow-lg [text-shadow:_-2px_-2px_0_#22c55e,_2px_-2px_0_#22c55e,-2px_2px_0_#22c55e,_2px_2px_0_#22c55e]'>
-                ${price.toFixed(2)}
+                {formatPrice(price, locale)}
             </span>
         </div>
     )

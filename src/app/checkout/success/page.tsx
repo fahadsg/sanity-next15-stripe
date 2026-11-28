@@ -1,4 +1,5 @@
 import { getI18n } from "@/i18n/server";
+import { formatMoney } from "@/i18n/currency";
 import { redirect } from "next/navigation";
 import Stripe from "stripe";
 
@@ -18,7 +19,7 @@ const CheckoutSuccessPage = async ({ searchParams }: { searchParams: Promise<{ s
         redirect('/');
     }
 
-    const [session, { t }] = await Promise.all([getCheckoutSession(session_id), getI18n()]);
+    const [session, { locale, t }] = await Promise.all([getCheckoutSession(session_id), getI18n()]);
 
     if(!session) {
         redirect("/");
@@ -38,10 +39,7 @@ const CheckoutSuccessPage = async ({ searchParams }: { searchParams: Promise<{ s
                         {t.checkout.received}
                     </p>
                     <div className='text-sm text-gray-500'>
-                        {t.checkout.orderTotal} <span dir='ltr'>{new Intl.NumberFormat('en-US', {
-                            style: 'currency',
-                            currency: session.currency || 'USD',
-                        }).format((session.amount_total || 0) / 100)}</span>
+                        {t.checkout.orderTotal} <span dir='ltr'>{formatMoney((session.amount_total || 0) / 100, session.currency || 'USD', locale)}</span>
                     </div>
                     <div className='text-sm text-gray-500'>{t.checkout.orderEmail} {session.customer_details?.email}</div>
                 </div>

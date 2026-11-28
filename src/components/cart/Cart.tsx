@@ -2,7 +2,7 @@
 
 import { createCheckoutSession } from '@/actions/stripe-actions';
 import { useI18n } from '@/i18n/I18nProvider';
-import { formatPrice } from '@/lib/utils';
+import { convertPrice, FREE_SHIPPING_THRESHOLD_USD, formatMoney, formatPrice, getCurrency } from '@/i18n/currency';
 import { useCartStore, type CartItem as CartItemType } from '@/stores/cart-store';
 import { Loader2, ShoppingCart, X } from 'lucide-react';
 import Image from 'next/image';
@@ -10,7 +10,6 @@ import Link from 'next/link';
 import React, { useEffect, useMemo, useState } from 'react';
 import { useShallow } from 'zustand/shallow';
 
-const freeShippingAmount = 15; // $15 for free shipping
 
 const CartItem = ({item}: {item: CartItemType}) => {
     const { removeItem, updateQuantity } = useCartStore(
@@ -21,7 +20,7 @@ const CartItem = ({item}: {item: CartItemType}) => {
     );
 
     const isFreeItem = item.price === 0;
-    const { t } = useI18n();
+    const { locale, t } = useI18n();
 
     return (
         <div key={`cart-item-${item.id}`} className='flex gap-4 p-4 hover:bg-gray-50'>
@@ -42,7 +41,7 @@ const CartItem = ({item}: {item: CartItemType}) => {
                     {isFreeItem ? (
                         <span className='text-emerald-600 font-medium'>{t.cart.free}</span>
                     ) : (
-                        formatPrice(item.price)
+                        formatPrice(item.price, locale)
                     )}
                 </div>
                 <div className='flex items-center gap-3 mt-2'>
@@ -103,7 +102,8 @@ const Cart = () => {
         initCart();
     }, []);
 
-    const { t } = useI18n();
+    const { locale, t } = useI18n();
+    const currency = getCurrency(locale);
     const [loadingProceed, setLoadingProceed] = useState<boolean>(false);
     const handleProceedToCheckout = async () => {
         if(!cartId || loadingProceed) {
@@ -119,8 +119,8 @@ const Cart = () => {
             if(anyWindow.umami) {
                 anyWindow.umami.track('proceed_to_checkout', {
                     cartId: cartId,
-                    totalPrice: getTotalPrice(),
-                    currency: 'USD',
+                    totalPrice: displayTotal,
+                    currency,
                 })
             }
         } catch(e) {}
@@ -130,11 +130,17 @@ const Cart = () => {
         setLoadingProceed(false);
     }
 
+    // Free shipping is decided on the USD total (same rule as the Stripe checkout).
     const totalPrice = getTotalPrice();
 
     const remainingForFreeShipping = useMemo(() => {
-        return Math.max(0, freeShippingAmount - totalPrice);
+        return Math.max(0, FREE_SHIPPING_THRESHOLD_USD - totalPrice);
     }, [totalPrice]);
+
+    // Sum of the converted unit prices, so it matches what Stripe charges to the cent.
+    const displayTotal = useMemo(() => {
+        return items.reduce((sum, item) => sum + convertPrice(item.price, locale) * item.quantity, 0);
+    }, [items, locale]);
 
     return (
         <>
@@ -212,13 +218,13 @@ const Cart = () => {
                                     <div className='flex items-center gap-2 text-blue-800 mb-2'>
                                         <span>🚚</span>
                                         <span className='font-medium'>
-                                            {t.cart.addMoreForFreeShipping(formatPrice(remainingForFreeShipping))}
+                                            {t.cart.addMoreForFreeShipping(formatPrice(remainingForFreeShipping, locale))}
                                         </span>
                                     </div>
                                     <div className='w-full bg-blue-200 rounded-full h-2'>
                                         <div
                                             className='bg-blue-600 h-2 rounded-full transition-all duration-300'
-                                            style={{ width: `${Math.min(100, (totalPrice / freeShippingAmount) * 100)}%` }}
+                                            style={{ width: `${Math.min(100, (totalPrice / FREE_SHIPPING_THRESHOLD_USD) * 100)}%` }}
                                         />
                                     </div>
                                 </div>
@@ -238,7 +244,7 @@ const Cart = () => {
                                 <div className='space-y-2'>
                                     <div className='flex items-center justify-between text-sm'>
                                         <span className='text-gray-500'>{t.cart.subtotal}</span>
-                                        <span className='font-medium'>{formatPrice(totalPrice)}</span>
+                                        <span className='font-medium'>{formatMoney(displayTotal, currency, locale)}</span>
                                     </div>
                                     <div className='flex items-center justify-between text-sm'>
                                         <span className='text-gray-500'>{t.cart.shipping}</span>
@@ -251,7 +257,7 @@ const Cart = () => {
                                 <div className='border-t pt-4'>
                                     <div className='flex items-center justify-between mb-4'>
                                         <span className='font-medium text-lg'>{t.cart.total}</span>
-                                        <span className='font-bold text-lg'>{formatPrice(totalPrice)}</span>
+                                        <span className='font-bold text-lg'>{formatMoney(displayTotal, currency, locale)}</span>
                                     </div>
 
                                     <button

@@ -89,6 +89,7 @@ export async function POST(req: Request) {
                     stripeCheckoutSessionId: session.id,
                     stripePaymentIntentId: session.payment_intent as string,
                     totalPrice: Number(session.amount_total) / 100,
+                    currency: (session.currency || 'usd').toUpperCase(),
                     shippingAddress: {
                         _type: 'shippingAddress',
                         name: session.customer_details?.name,
@@ -118,7 +119,7 @@ export async function POST(req: Request) {
                         email: order.customerEmail || '-',
                         orderId: order.orderNumber,
                         orderTotal: order.totalPrice,
-                        orderCurrency: 'USD',
+                        orderCurrency: (session.currency || 'usd').toUpperCase(),
                     });
                 } catch(e) {
                     console.log("Umami tracking error");
