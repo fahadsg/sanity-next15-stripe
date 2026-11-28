@@ -2,7 +2,8 @@
  * Adds 100 sample products (with photos, prices, categories and Arabic/English
  * text) to your Sanity dataset, from scripts/seed/products.json.
  *
- *   npm run seed            add the products (safe to run again: skips existing ones)
+ *   npm run seed            add the products (safe to run again: existing ones are
+ *                           skipped, only their price is updated to the one in products.json)
  *   npm run seed -- --delete   remove everything this script added
  *
  * Reads NEXT_PUBLIC_SANITY_PROJECT_ID, NEXT_PUBLIC_SANITY_DATASET and
@@ -85,9 +86,22 @@ const seed = async () => {
     await categoriesTx.commit();
     console.log(`✅ ${data.categories.length} categories ready`);
 
-    const existing = new Set(await client.fetch(`*[_type == "product" && _id in $ids]._id`, {
+    const existingDocs = await client.fetch(`*[_type == "product" && _id in $ids]{ _id, price }`, {
         ids: data.products.map((product) => productId(product.sourceId)),
-    }));
+    });
+    const existing = new Set(existingDocs.map((doc) => doc._id));
+
+    // Products added by an earlier run keep everything except the price, which follows products.json.
+    const priceById = new Map(data.products.map((product) => [productId(product.sourceId), product.price]));
+    const outdated = existingDocs.filter((doc) => doc.price !== priceById.get(doc._id));
+    if (outdated.length > 0) {
+        const pricesTx = client.transaction();
+        for (const doc of outdated) {
+            pricesTx.patch(doc._id, (patch) => patch.set({ price: priceById.get(doc._id) }));
+        }
+        await pricesTx.commit();
+        console.log(`💲 Updated the price of ${outdated.length} products that were already added`);
+    }
 
     let created = 0;
     let skipped = 0;
