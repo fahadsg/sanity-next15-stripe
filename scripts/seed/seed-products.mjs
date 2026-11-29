@@ -4,7 +4,7 @@
  * 194 base products plus size/pack/edition variants of them.
  *
  *   npm run seed               add the products. Safe to run again: existing ones are
- *                              skipped, only their price is updated to match products.json
+ *                              skipped, only their price and rating are updated to match products.json
  *   npm run seed -- --delete   remove everything this script added
  *
  * Reads NEXT_PUBLIC_SANITY_PROJECT_ID, NEXT_PUBLIC_SANITY_DATASET and
@@ -78,6 +78,7 @@ const buildProducts = () => {
         description: product.description,
         descriptionAr: product.descriptionAr,
         price: product.price,
+        rating: product.rating,
         imageUrl: product.image,
         category: product.category,
     }));
@@ -99,6 +100,7 @@ const buildProducts = () => {
                 description: `${product.description} Option: ${option.en}.`,
                 descriptionAr: `${product.descriptionAr} الخيار: ${option.ar}.`,
                 price: cheapPrice(product.price * option.priceFactor),
+                rating: product.rating,
                 imageUrl: photos[k % photos.length],
                 category: product.category,
             });
@@ -139,17 +141,20 @@ const seed = async () => {
     await categoriesTx.commit();
     console.log(`✅ ${data.categories.length} categories ready`);
 
-    // 2. Products added by an earlier run keep everything except the price, which follows products.json.
-    const existingDocs = await client.fetch(`*[_type == "product" && _id match "seed-product-*"]{ _id, price }`);
-    const existing = new Map(existingDocs.map((doc) => [doc._id, doc.price]));
-    const outdated = products.filter((product) => existing.has(product._id) && existing.get(product._id) !== product.price);
+    // 2. Products added by an earlier run keep everything except price and rating, which follow products.json.
+    const existingDocs = await client.fetch(`*[_type == "product" && _id match "seed-product-*"]{ _id, price, rating }`);
+    const existing = new Map(existingDocs.map((doc) => [doc._id, doc]));
+    const outdated = products.filter((product) => {
+        const doc = existing.get(product._id);
+        return doc && (doc.price !== product.price || doc.rating !== product.rating);
+    });
     for (const chunk of inChunks(outdated, 200)) {
         const tx = client.transaction();
-        for (const product of chunk) tx.patch(product._id, (patch) => patch.set({ price: product.price }));
+        for (const product of chunk) tx.patch(product._id, (patch) => patch.set({ price: product.price, rating: product.rating }));
         await tx.commit();
     }
     if (outdated.length > 0) {
-        console.log(`💲 Updated the price of ${outdated.length} products that were already added`);
+        console.log(`💲 Updated the price/rating of ${outdated.length} products that were already added`);
     }
 
     const toCreate = products.filter((product) => !existing.has(product._id));
@@ -196,6 +201,7 @@ const seed = async () => {
                 description: product.description,
                 descriptionAr: product.descriptionAr,
                 price: product.price,
+                rating: product.rating,
                 image: { _type: 'image', asset: { _type: 'reference', _ref: assetIdByUrl.get(product.imageUrl) } },
                 category: { _type: 'reference', _ref: categoryId(product.category) },
             });

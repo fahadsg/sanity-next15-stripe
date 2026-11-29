@@ -2,6 +2,7 @@ import { getCurrentSession } from "@/actions/auth";
 import { getWheelOfFortuneConfiguration } from "@/actions/wheel-of-fortune-actions";
 import SalesCampaignBanner from "@/components/layout/SalesCampaignBanner";
 import WheelOfFortune from "@/components/layout/WheelOfFortune";
+import CategoryStrip from "@/components/layout/CategoryStrip";
 import LoadMore from "@/components/product/LoadMore";
 import ProductGrid from "@/components/product/ProductGrid";
 import { parseLimit } from "@/lib/pagination";
@@ -24,6 +25,7 @@ const Home = async ({ searchParams }: HomeProps) => {
     return (
         <div>
           <SalesCampaignBanner />
+          <CategoryStrip />
           {winningIndex >= 0 && (
             <WheelOfFortune
               products={randomProducts}
@@ -31,7 +33,7 @@ const Home = async ({ searchParams }: HomeProps) => {
             />
           )}
 
-          <section className='container mx-auto py-8'>
+          <section className='container mx-auto px-3 py-6'>
             <ProductGrid products={products} />
 
             <LoadMore shown={products.length} total={total} limit={limit} pathname='/' />

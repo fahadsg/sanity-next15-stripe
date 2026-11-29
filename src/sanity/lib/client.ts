@@ -26,6 +26,16 @@ export const getAllCategories = async () => {
   return categories.data as ProductCategory[];
 }
 
+/** All categories, each with the photo of one of its products (for the category strip). */
+export const getCategoriesWithImage = async () => {
+  const query = `*[_type == "productCategory" && defined(slug.current)] | order(title asc) {
+    ...,
+    "image": *[_type == "product" && references(^._id) && defined(image.asset)][0].image
+  }`
+  const categories = await sanityFetch({ query: query })
+  return categories.data as (ProductCategory & { image?: Product['image'] })[];
+}
+
 export const getCategoryBySlug = async (slug: string) => {
   const query = `*[_type == "productCategory" && slug.current == $slug][0]`
   const category = await sanityFetch({ query: query, params: { slug } });

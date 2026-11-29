@@ -1,59 +1,72 @@
-import { getI18n } from '@/i18n/server';
-import { localizedTitle } from '@/i18n/localize';
+import QuickAddButton from '@/components/product/QuickAddButton';
+import StarRating from '@/components/product/StarRating';
 import { formatPrice } from '@/i18n/currency';
+import { localizedTitle } from '@/i18n/localize';
+import { getI18n } from '@/i18n/server';
 import { Product } from '@/sanity.types';
 import { urlFor } from '@/sanity/lib/image';
 import Image from 'next/image';
 import Link from 'next/link';
-import React from 'react'
+import React from 'react';
+
+/** The "original" price shown crossed out is 5x the price, i.e. 80% off (same as the product page). */
+const ORIGINAL_PRICE_MULTIPLIER = 5;
+const DISCOUNT_PERCENT = Math.round((1 - 1 / ORIGINAL_PRICE_MULTIPLIER) * 100);
 
 type ProductItemProps = {
     product: Product;
-}
+};
+
 const ProductItem = async ({ product }: ProductItemProps) => {
-  const { locale, t } = await getI18n();
-  const title = localizedTitle(product, locale);
-  const soldCount = 100 + Math.abs(product._id.split("").reduce((acc, char) => acc + char.charCodeAt(0), 0) % 500);
+    const { locale, t } = await getI18n();
+    const title = localizedTitle(product, locale);
+    const price = product.price || 0;
+    const href = `/product/${product._id}`;
+    const soldCount = 100 + Math.abs(product._id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0) % 500);
 
-  return (
-    <div className='bg-white rounded-lg overflow-hidden relative'>
-        <div className='absolute top-2 end-2 z-10'>
-            <span className='bg-red-500 text-white text-xs font-bold px-2 py-1 rounded-full animate-bounce'>{t.product.hot}</span>
-        </div>
+    return (
+        <div className='group flex flex-col'>
+            <Link href={href} className='relative block aspect-square overflow-hidden rounded-lg bg-gray-50'>
+                {product.image && (
+                    <Image
+                        src={urlFor(product.image).width(400).height(400).fit('crop').url()}
+                        alt={title || t.product.imageAlt}
+                        fill
+                        sizes='(min-width: 1280px) 16vw, (min-width: 1024px) 20vw, (min-width: 768px) 25vw, (min-width: 640px) 33vw, 50vw'
+                        className='object-cover transition-transform duration-300 group-hover:scale-105'
+                    />
+                )}
+                <span dir='ltr' className='absolute top-2 start-2 rounded bg-orange-600 px-1.5 py-0.5 text-[11px] font-bold leading-none text-white'>
+                    {t.product.discount(DISCOUNT_PERCENT)}
+                </span>
+            </Link>
 
-        <div className='relative h-48 w-full'>
-            {product.image && (
-                <Image
-                    src={urlFor(product.image).width(256).url()}
-                    alt={title || t.product.imageAlt}
-                    fill
-                    className='object-contain p-2'
-                    loading='lazy'
-                />
-            )}
-        </div>
-
-        <div className='p-4'>
-            <h3 className='text-sm font-medium line-clamp-2 h-10 mb-1'>{title}</h3>
-            <div className='flex flex-col'>
-                <div className='flex items-center gap-2'>
-                    <span className='text-lg font-bold text-red-500'>{formatPrice(product.price || 0, locale)}</span>
-                    <span className='text-sm text-gray-400 line-through'>{formatPrice((product.price || 0) * 5, locale)}</span>
-                </div>
-                <div className='text-xs text-green-500 font-semibold mb-2'>
-                    🔥 {t.product.soldLast24h(soldCount)}
-                </div>
-                <Link 
-                    href={`/product/${product._id}`}
-                    className='w-full text-center bg-gradient-to-r from-red-500 to-orange-500 text-white py-2 rounded-full text-sm font-bold hover:brightness-110 transition-all'
-                >
-                    {t.product.grabItNow}
+            <div className='mt-2 flex flex-1 flex-col gap-1'>
+                <Link href={href} className='hover:underline'>
+                    <h3 className='line-clamp-2 min-h-[2.5em] text-[13px] leading-[1.25em] text-gray-800'>{title}</h3>
                 </Link>
-                <div className='text-xs text-red-500 text-center mt-1 animate-pulse'>⚡ {t.product.limitedTimeOffer}</div>
+
+                <div className='flex items-center justify-between gap-2'>
+                    <div className='flex min-w-0 flex-wrap items-baseline gap-x-1.5'>
+                        <span className='text-base font-bold text-orange-600'>{formatPrice(price, locale)}</span>
+                        <span className='text-[11px] text-gray-400 line-through'>{formatPrice(price * ORIGINAL_PRICE_MULTIPLIER, locale)}</span>
+                    </div>
+                    <QuickAddButton product={product} />
+                </div>
+
+                <div className='flex items-center gap-1.5 text-[11px] text-gray-500'>
+                    {typeof product.rating === 'number' && (
+                        <>
+                            <StarRating rating={product.rating} label={t.product.ratingLabel(product.rating.toFixed(1))} />
+                            <span>{product.rating.toFixed(1)}</span>
+                            <span aria-hidden='true' className='text-gray-300'>|</span>
+                        </>
+                    )}
+                    <span>{t.product.soldShort(soldCount)}</span>
+                </div>
             </div>
         </div>
-    </div>
-  )
-}
+    );
+};
 
-export default ProductItem
+export default ProductItem;

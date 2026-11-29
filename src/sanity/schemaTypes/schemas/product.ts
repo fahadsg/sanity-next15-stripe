@@ -33,6 +33,13 @@ export const product = defineType({
             type: 'number',
         }),
         defineField({
+            name: 'rating',
+            title: 'Rating (0-5) - التقييم',
+            description: 'Average customer rating, shown as stars on the product card. Leave empty to hide the stars.',
+            type: 'number',
+            validation: (rule) => rule.min(0).max(5),
+        }),
+        defineField({
             name: 'image',
             title: 'Image',
             type: 'image',

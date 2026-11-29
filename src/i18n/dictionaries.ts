@@ -52,6 +52,15 @@ const en = {
         securePayment: 'Secure payment processing',
         addToCart: (price: string) => `Add to Cart - ${price}`,
         addingToCart: 'Adding to Cart...',
+        quickAdd: (title: string) => `Add ${title} to cart`,
+        added: 'Added to cart',
+        discount: (percent: number) => `-${percent}%`,
+        ratingLabel: (rating: string) => `Rated ${rating} out of 5`,
+        soldShort: (count: number) => `${count}+ sold`,
+    },
+    categoryStrip: {
+        title: 'Shop by category',
+        all: 'All',
     },
     listing: {
         categoryTitle: (title: string) => `${title} - UP TO 90% OFF! 🔥`,
@@ -200,6 +209,15 @@ const ar: Dictionary = {
         securePayment: 'معالجة دفع آمنة',
         addToCart: (price) => `أضف إلى السلة - ${price}`,
         addingToCart: 'جارٍ الإضافة إلى السلة...',
+        quickAdd: (title) => `أضف ${title} إلى السلة`,
+        added: 'تمت الإضافة إلى السلة',
+        discount: (percent) => `-${percent}%`,
+        ratingLabel: (rating) => `التقييم ${rating} من 5`,
+        soldShort: (count) => `بيع ${count}+`,
+    },
+    categoryStrip: {
+        title: 'تسوّق حسب التصنيف',
+        all: 'الكل',
     },
     listing: {
         categoryTitle: (title) => `${title} - خصم حتى 90%! 🔥`,

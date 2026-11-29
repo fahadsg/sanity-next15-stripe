@@ -1,4 +1,5 @@
 import SalesCampaignBanner from '@/components/layout/SalesCampaignBanner';
+import CategoryStrip from '@/components/layout/CategoryStrip';
 import LoadMore from '@/components/product/LoadMore';
 import ProductGrid from '@/components/product/ProductGrid';
 import { parseLimit } from '@/lib/pagination';
@@ -20,6 +21,7 @@ const CategoryPage = async ({ params, searchParams }: CategoryPageProps) => {
     return (
         <div>
             <SalesCampaignBanner />
+            <CategoryStrip activeSlug={slug} />
 
             <div className='bg-red-50 p-4'>
                 <div className='container mx-auto'>
@@ -48,7 +50,7 @@ const CategoryPage = async ({ params, searchParams }: CategoryPageProps) => {
                 </div>
             </div>
 
-            <section className='container mx-auto py-8'>
+            <section className='container mx-auto px-3 py-6'>
                 <div className='text-center mb-8'>
                     <p className='text-sm text-gray-500'>{t.listing.dealsAvailable(total)}</p>
                 </div>

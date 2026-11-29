@@ -781,7 +781,8 @@
    "title": "Essence Mascara Lash Princess",
    "titleAr": "ماسكارا Essence Lash Princess",
    "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
-   "descriptionAr": "ماسكارا Essence Lash Princess من أشهر أنواع الماسكارا بفضل قدرتها على تكثيف الرموش وتطويلها. احصلي على رموش لافتة بتركيبة تدوم طويلاً وخالية من التجارب على الحيوانات."
+   "descriptionAr": "ماسكارا Essence Lash Princess من أشهر أنواع الماسكارا بفضل قدرتها على تكثيف الرموش وتطويلها. احصلي على رموش لافتة بتركيبة تدوم طويلاً وخالية من التجارب على الحيوانات.",
+   "rating": 2.6
   },
   {
    "sourceId": 6,
@@ -796,7 +797,8 @@
    "title": "Calvin Klein CK One",
    "titleAr": "عطر Calvin Klein CK One",
    "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
-   "descriptionAr": "عطر CK One من Calvin Klein عطر كلاسيكي للجنسين، معروف برائحته المنعشة والنظيفة. عطر متعدد الاستخدامات يناسب الاستعمال اليومي."
+   "descriptionAr": "عطر CK One من Calvin Klein عطر كلاسيكي للجنسين، معروف برائحته المنعشة والنظيفة. عطر متعدد الاستخدامات يناسب الاستعمال اليومي.",
+   "rating": 4.4
   },
   {
    "sourceId": 11,
@@ -811,7 +813,8 @@
    "title": "Annibale Colombo Bed",
    "titleAr": "سرير Annibale Colombo",
    "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
-   "descriptionAr": "سرير Annibale Colombo إطار سرير فاخر وأنيق، مصنوع من خامات عالية الجودة لغرفة نوم مريحة وعصرية."
+   "descriptionAr": "سرير Annibale Colombo إطار سرير فاخر وأنيق، مصنوع من خامات عالية الجودة لغرفة نوم مريحة وعصرية.",
+   "rating": 4.8
   },
   {
    "sourceId": 16,
@@ -824,7 +827,8 @@
    "title": "Apple",
    "titleAr": "تفاح",
    "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
-   "descriptionAr": "تفاح طازج ومقرمش، مثالي كوجبة خفيفة أو لإضافته إلى وصفات متنوعة."
+   "descriptionAr": "تفاح طازج ومقرمش، مثالي كوجبة خفيفة أو لإضافته إلى وصفات متنوعة.",
+   "rating": 4.2
   },
   {
    "sourceId": 43,
@@ -839,7 +843,8 @@
    "title": "Decoration Swing",
    "titleAr": "أرجوحة ديكور",
    "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
-   "descriptionAr": "أرجوحة الديكور إضافة ساحرة لديكور منزلك. مصنوعة بتفاصيل دقيقة تضفي لمسة من الأناقة والمرح على أي غرفة."
+   "descriptionAr": "أرجوحة الديكور إضافة ساحرة لديكور منزلك. مصنوعة بتفاصيل دقيقة تضفي لمسة من الأناقة والمرح على أي غرفة.",
+   "rating": 3.2
   },
   {
    "sourceId": 48,
@@ -852,7 +857,8 @@
    "title": "Bamboo Spatula",
    "titleAr": "ملعقة تقليب من الخيزران",
    "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
-   "descriptionAr": "ملعقة التقليب المصنوعة من الخيزران الصديق للبيئة أداة مطبخ متعددة الاستخدامات. مثالية لقلب الطعام وتحريكه وتقديم أطباق متنوعة."
+   "descriptionAr": "ملعقة التقليب المصنوعة من الخيزران الصديق للبيئة أداة مطبخ متعددة الاستخدامات. مثالية لقلب الطعام وتحريكه وتقديم أطباق متنوعة.",
+   "rating": 3.3
   },
   {
    "sourceId": 78,
@@ -867,7 +873,8 @@
    "title": "Apple MacBook Pro 14 Inch Space Grey",
    "titleAr": "Apple MacBook Pro مقاس 14 إنش رمادي فلكي",
    "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
-   "descriptionAr": "MacBook Pro مقاس 14 إنش باللون الرمادي الفلكي لابتوب قوي وأنيق، مزوّد بمعالج Apple M1 Pro لأداء استثنائي وشاشة Retina مذهلة."
+   "descriptionAr": "MacBook Pro مقاس 14 إنش باللون الرمادي الفلكي لابتوب قوي وأنيق، مزوّد بمعالج Apple M1 Pro لأداء استثنائي وشاشة Retina مذهلة.",
+   "rating": 3.6
   },
   {
    "sourceId": 83,
@@ -883,7 +890,8 @@
    "title": "Blue & Black Check Shirt",
    "titleAr": "قميص مربعات أزرق وأسود",
    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
-   "descriptionAr": "قميص المربعات الأزرق والأسود قميص رجالي أنيق ومريح بنقشة مربعات كلاسيكية. مصنوع من قماش عالي الجودة ويناسب المناسبات اليومية وشبه الرسمية."
+   "descriptionAr": "قميص المربعات الأزرق والأسود قميص رجالي أنيق ومريح بنقشة مربعات كلاسيكية. مصنوع من قماش عالي الجودة ويناسب المناسبات اليومية وشبه الرسمية.",
+   "rating": 3.6
   },
   {
    "sourceId": 88,
@@ -899,7 +907,8 @@
    "title": "Nike Air Jordan 1 Red And Black",
    "titleAr": "Nike Air Jordan 1 أحمر وأسود",
    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
-   "descriptionAr": "حذاء Nike Air Jordan 1 باللونين الأحمر والأسود حذاء كرة سلة أيقوني، معروف بتصميمه الأنيق وأدائه العالي، والمفضل لدى عشاق الأحذية الرياضية والرياضيين."
+   "descriptionAr": "حذاء Nike Air Jordan 1 باللونين الأحمر والأسود حذاء كرة سلة أيقوني، معروف بتصميمه الأنيق وأدائه العالي، والمفضل لدى عشاق الأحذية الرياضية والرياضيين.",
+   "rating": 4.8
   },
   {
    "sourceId": 93,
@@ -914,7 +923,8 @@
    "title": "Brown Leather Belt Watch",
    "titleAr": "ساعة بحزام جلد بني",
    "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
-   "descriptionAr": "ساعة الحزام الجلدي البني ساعة أنيقة بتصميم كلاسيكي. بحزام من الجلد الطبيعي ومينا أنيق، تضيف لمسة من الرقي إلى إطلالتك."
+   "descriptionAr": "ساعة الحزام الجلدي البني ساعة أنيقة بتصميم كلاسيكي. بحزام من الجلد الطبيعي ومينا أنيق، تضيف لمسة من الرقي إلى إطلالتك.",
+   "rating": 4.2
   },
   {
    "sourceId": 99,
@@ -928,7 +938,8 @@
    "title": "Amazon Echo Plus",
    "titleAr": "Amazon Echo Plus",
    "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
-   "descriptionAr": "Amazon Echo Plus سماعة ذكية مع تحكم صوتي مدمج عبر Alexa. تتميز بجودة صوت عالية وتعمل كمركز للتحكم في أجهزة المنزل الذكي."
+   "descriptionAr": "Amazon Echo Plus سماعة ذكية مع تحكم صوتي مدمج عبر Alexa. تتميز بجودة صوت عالية وتعمل كمركز للتحكم في أجهزة المنزل الذكي.",
+   "rating": 5.0
   },
   {
    "sourceId": 113,
@@ -944,7 +955,8 @@
    "title": "Generic Motorcycle",
    "titleAr": "دراجة نارية عامة",
    "description": "The Generic Motorcycle is a versatile and reliable bike suitable for various riding preferences. With a balanced design, it provides a comfortable and efficient riding experience.",
-   "descriptionAr": "دراجة نارية موثوقة ومتعددة الاستخدامات تناسب أساليب القيادة المختلفة. بتصميم متوازن يوفّر تجربة قيادة مريحة وفعّالة."
+   "descriptionAr": "دراجة نارية موثوقة ومتعددة الاستخدامات تناسب أساليب القيادة المختلفة. بتصميم متوازن يوفّر تجربة قيادة مريحة وفعّالة.",
+   "rating": 4.9
   },
   {
    "sourceId": 118,
@@ -959,7 +971,8 @@
    "title": "Attitude Super Leaves Hand Soap",
    "titleAr": "صابون يدين Attitude Super Leaves",
    "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
-   "descriptionAr": "صابون اليدين Attitude Super Leaves صابون طبيعي ومغذٍّ غني بفوائد الأوراق الخضراء. ينظّف يديك ويرطّبهما ويتركهما منتعشتين وناعمتين."
+   "descriptionAr": "صابون اليدين Attitude Super Leaves صابون طبيعي ومغذٍّ غني بفوائد الأوراق الخضراء. ينظّف يديك ويرطّبهما ويتركهما منتعشتين وناعمتين.",
+   "rating": 3.2
   },
   {
    "sourceId": 121,
@@ -974,7 +987,8 @@
    "title": "iPhone 5s",
    "titleAr": "iPhone 5s",
    "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
-   "descriptionAr": "iPhone 5s هاتف ذكي كلاسيكي اشتهر بتصميمه المدمج ومزاياه المتقدمة وقت إطلاقه. ورغم أنه طراز قديم، لا يزال يقدم تجربة استخدام موثوقة."
+   "descriptionAr": "iPhone 5s هاتف ذكي كلاسيكي اشتهر بتصميمه المدمج ومزاياه المتقدمة وقت إطلاقه. ورغم أنه طراز قديم، لا يزال يقدم تجربة استخدام موثوقة.",
+   "rating": 2.8
   },
   {
    "sourceId": 137,
@@ -987,7 +1001,8 @@
    "title": "American Football",
    "titleAr": "كرة قدم أمريكية",
    "description": "The American Football is a classic ball used in American football games. It is designed for throwing and catching, making it an essential piece of equipment for the sport.",
-   "descriptionAr": "كرة القدم الأمريكية الكلاسيكية المستخدمة في المباريات. مصممة للرمي والالتقاط، وهي قطعة أساسية لممارسة هذه الرياضة."
+   "descriptionAr": "كرة القدم الأمريكية الكلاسيكية المستخدمة في المباريات. مصممة للرمي والالتقاط، وهي قطعة أساسية لممارسة هذه الرياضة.",
+   "rating": 4.9
   },
   {
    "sourceId": 154,
@@ -1002,7 +1017,8 @@
    "title": "Black Sun Glasses",
    "titleAr": "نظارة شمسية سوداء",
    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
-   "descriptionAr": "النظارة الشمسية السوداء خيار كلاسيكي وأنيق بإطار أسود رفيع وعدسات ملونة. توفر حماية من الأشعة فوق البنفسجية ومظهراً عصرياً."
+   "descriptionAr": "النظارة الشمسية السوداء خيار كلاسيكي وأنيق بإطار أسود رفيع وعدسات ملونة. توفر حماية من الأشعة فوق البنفسجية ومظهراً عصرياً.",
+   "rating": 4.4
   },
   {
    "sourceId": 159,
@@ -1018,7 +1034,8 @@
    "title": "iPad Mini 2021 Starlight",
    "titleAr": "iPad Mini 2021 بلون Starlight",
    "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
-   "descriptionAr": "iPad Mini 2021 بلون Starlight جهاز لوحي صغير وقوي من Apple. بشاشة Retina مذهلة ومعالج قوي من سلسلة A وتصميم أنيق، يقدم تجربة استخدام فاخرة."
+   "descriptionAr": "iPad Mini 2021 بلون Starlight جهاز لوحي صغير وقوي من Apple. بشاشة Retina مذهلة ومعالج قوي من سلسلة A وتصميم أنيق، يقدم تجربة استخدام فاخرة.",
+   "rating": 3.2
   },
   {
    "sourceId": 162,
@@ -1034,7 +1051,8 @@
    "title": "Blue Frock",
    "titleAr": "فستان أزرق",
    "description": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
-   "descriptionAr": "الفستان الأزرق فستان ساحر وأنيق يناسب مناسبات متعددة. بلونه الأزرق الزاهي وتصميمه المريح، يضيف لمسة من الأناقة إلى خزانتك."
+   "descriptionAr": "الفستان الأزرق فستان ساحر وأنيق يناسب مناسبات متعددة. بلونه الأزرق الزاهي وتصميمه المريح، يضيف لمسة من الأناقة إلى خزانتك.",
+   "rating": 4.2
   },
   {
    "sourceId": 167,
@@ -1052,7 +1070,8 @@
    "title": "300 Touring",
    "titleAr": "سيارة 300 Touring",
    "description": "The 300 Touring is a stylish and comfortable sedan, known for its luxurious features and smooth performance.",
-   "descriptionAr": "300 Touring سيارة سيدان أنيقة ومريحة، معروفة بمزاياها الفاخرة وأدائها السلس."
+   "descriptionAr": "300 Touring سيارة سيدان أنيقة ومريحة، معروفة بمزاياها الفاخرة وأدائها السلس.",
+   "rating": 4.0
   },
   {
    "sourceId": 172,
@@ -1067,7 +1086,8 @@
    "title": "Blue Women's Handbag",
    "titleAr": "حقيبة يد نسائية زرقاء",
    "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
-   "descriptionAr": "حقيبة اليد النسائية الزرقاء إكسسوار أنيق وواسع للاستخدام اليومي. بلونها الأزرق الزاهي وجيوبها المتعددة، تجمع بين الأناقة والعملية."
+   "descriptionAr": "حقيبة اليد النسائية الزرقاء إكسسوار أنيق وواسع للاستخدام اليومي. بلونها الأزرق الزاهي وجيوبها المتعددة، تجمع بين الأناقة والعملية.",
+   "rating": 2.9
   },
   {
    "sourceId": 177,
@@ -1083,7 +1103,8 @@
    "title": "Black Women's Gown",
    "titleAr": "فستان سهرة نسائي أسود",
    "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
-   "descriptionAr": "فستان السهرة النسائي الأسود فستان أنيق لا يفقد جاذبيته. بتصميمه الأسود الانسيابي، مثالي للمناسبات الرسمية والخاصة وينضح بالرقي والأناقة."
+   "descriptionAr": "فستان السهرة النسائي الأسود فستان أنيق لا يفقد جاذبيته. بتصميمه الأسود الانسيابي، مثالي للمناسبات الرسمية والخاصة وينضح بالرقي والأناقة.",
+   "rating": 3.6
   },
   {
    "sourceId": 182,
@@ -1098,7 +1119,8 @@
    "title": "Green Crystal Earring",
    "titleAr": "قرط كريستال أخضر",
    "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
-   "descriptionAr": "قرط الكريستال الأخضر إكسسوار لامع بحجر كريستال أخضر زاهٍ. بتصميم كلاسيكي يضيف لمسة أناقة إلى إطلالتك، مثالي للمناسبات الرسمية والخاصة."
+   "descriptionAr": "قرط الكريستال الأخضر إكسسوار لامع بحجر كريستال أخضر زاهٍ. بتصميم كلاسيكي يضيف لمسة أناقة إلى إطلالتك، مثالي للمناسبات الرسمية والخاصة.",
+   "rating": 4.0
   },
   {
    "sourceId": 185,
@@ -1114,7 +1136,8 @@
    "title": "Black & Brown Slipper",
    "titleAr": "شبشب أسود وبني",
    "description": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
-   "descriptionAr": "الشبشب الأسود والبني خيار مريح وأنيق للاستخدام اليومي. بمزيج من اللونين الأسود والبني يضيف لمسة من الرقي إلى أوقات راحتك."
+   "descriptionAr": "الشبشب الأسود والبني خيار مريح وأنيق للاستخدام اليومي. بمزيج من اللونين الأسود والبني يضيف لمسة من الرقي إلى أوقات راحتك.",
+   "rating": 2.5
   },
   {
    "sourceId": 190,
@@ -1129,7 +1152,8 @@
    "title": "IWC Ingenieur Automatic Steel",
    "titleAr": "ساعة IWC Ingenieur أوتوماتيك ستيل",
    "description": "The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece. With a stainless steel case and automatic movement, it combines precision and style for watch enthusiasts.",
-   "descriptionAr": "ساعة IWC Ingenieur Automatic Steel ساعة متينة وراقية. بهيكل من الفولاذ المقاوم للصدأ وحركة أوتوماتيكية، تجمع بين الدقة والأناقة لعشاق الساعات."
+   "descriptionAr": "ساعة IWC Ingenieur Automatic Steel ساعة متينة وراقية. بهيكل من الفولاذ المقاوم للصدأ وحركة أوتوماتيكية، تجمع بين الدقة والأناقة لعشاق الساعات.",
+   "rating": 2.9
   },
   {
    "sourceId": 2,
@@ -1142,7 +1166,8 @@
    "title": "Eyeshadow Palette with Mirror",
    "titleAr": "باليت ظلال عيون مع مرآة",
    "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
-   "descriptionAr": "باليت ظلال العيون مع المرآة يقدم تشكيلة متنوعة من الألوان لإطلالات عيون مذهلة. ومع المرآة المدمجة يسهل وضع المكياج أثناء التنقل."
+   "descriptionAr": "باليت ظلال العيون مع المرآة يقدم تشكيلة متنوعة من الألوان لإطلالات عيون مذهلة. ومع المرآة المدمجة يسهل وضع المكياج أثناء التنقل.",
+   "rating": 2.9
   },
   {
    "sourceId": 7,
@@ -1157,7 +1182,8 @@
    "title": "Chanel Coco Noir Eau De",
    "titleAr": "عطر Chanel Coco Noir",
    "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
-   "descriptionAr": "عطر Coco Noir من Chanel عطر أنيق وغامض بنفحات الجريب فروت والورد وخشب الصندل. مثالي لمناسبات المساء."
+   "descriptionAr": "عطر Coco Noir من Chanel عطر أنيق وغامض بنفحات الجريب فروت والورد وخشب الصندل. مثالي لمناسبات المساء.",
+   "rating": 4.3
   },
   {
    "sourceId": 12,
@@ -1172,7 +1198,8 @@
    "title": "Annibale Colombo Sofa",
    "titleAr": "كنبة Annibale Colombo",
    "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
-   "descriptionAr": "كنبة Annibale Colombo مقعد راقٍ ومريح بتصميم رائع وتنجيد فاخر لغرفة معيشتك."
+   "descriptionAr": "كنبة Annibale Colombo مقعد راقٍ ومريح بتصميم رائع وتنجيد فاخر لغرفة معيشتك.",
+   "rating": 3.9
   },
   {
    "sourceId": 17,
@@ -1185,7 +1212,8 @@
    "title": "Beef Steak",
    "titleAr": "ستيك لحم بقري",
    "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
-   "descriptionAr": "ستيك لحم بقري عالي الجودة، رائع للشوي أو للطهي بدرجة النضج التي تفضلها."
+   "descriptionAr": "ستيك لحم بقري عالي الجودة، رائع للشوي أو للطهي بدرجة النضج التي تفضلها.",
+   "rating": 4.5
   },
   {
    "sourceId": 44,
@@ -1198,7 +1226,8 @@
    "title": "Family Tree Photo Frame",
    "titleAr": "إطار صور شجرة العائلة",
    "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
-   "descriptionAr": "إطار صور شجرة العائلة طريقة أنيقة ومؤثرة لعرض ذكريات عائلتك الغالية. بفتحات متعددة للصور يروي قصة أحبائك."
+   "descriptionAr": "إطار صور شجرة العائلة طريقة أنيقة ومؤثرة لعرض ذكريات عائلتك الغالية. بفتحات متعددة للصور يروي قصة أحبائك.",
+   "rating": 4.5
   },
   {
    "sourceId": 49,
@@ -1212,7 +1241,8 @@
    "title": "Black Aluminium Cup",
    "titleAr": "كوب ألمنيوم أسود",
    "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
-   "descriptionAr": "كوب الألمنيوم الأسود كوب أنيق ومتين يناسب المشروبات الساخنة والباردة. تصميمه الأسود الأنيق يضيف لمسة عصرية إلى أكوابك."
+   "descriptionAr": "كوب الألمنيوم الأسود كوب أنيق ومتين يناسب المشروبات الساخنة والباردة. تصميمه الأسود الأنيق يضيف لمسة عصرية إلى أكوابك.",
+   "rating": 4.5
   },
   {
    "sourceId": 79,
@@ -1227,7 +1257,8 @@
    "title": "Asus Zenbook Pro Dual Screen Laptop",
    "titleAr": "لابتوب Asus Zenbook Pro بشاشتين",
    "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
-   "descriptionAr": "لابتوب Asus Zenbook Pro بشاشتين جهاز عالي الأداء يوفر إنتاجية ومرونة للمحترفين المبدعين."
+   "descriptionAr": "لابتوب Asus Zenbook Pro بشاشتين جهاز عالي الأداء يوفر إنتاجية ومرونة للمحترفين المبدعين.",
+   "rating": 4.0
   },
   {
    "sourceId": 84,
@@ -1243,7 +1274,8 @@
    "title": "Gigabyte Aorus Men Tshirt",
    "titleAr": "تيشيرت رجالي Gigabyte Aorus",
    "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
-   "descriptionAr": "تيشيرت Gigabyte Aorus الرجالي قميص عصري ومريح لعشاق الألعاب. بشعار Aorus وتصميم أنيق، مثالي للتعبير عن أسلوبك في اللعب."
+   "descriptionAr": "تيشيرت Gigabyte Aorus الرجالي قميص عصري ومريح لعشاق الألعاب. بشعار Aorus وتصميم أنيق، مثالي للتعبير عن أسلوبك في اللعب.",
+   "rating": 3.2
   },
   {
    "sourceId": 89,
@@ -1259,7 +1291,8 @@
    "title": "Nike Baseball Cleats",
    "titleAr": "حذاء بيسبول Nike",
    "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
-   "descriptionAr": "حذاء البيسبول من Nike مصمم لأقصى ثبات وأداء في ملعب البيسبول. يوفر الثبات والدعم للاعبين خلال المباريات والتدريبات."
+   "descriptionAr": "حذاء البيسبول من Nike مصمم لأقصى ثبات وأداء في ملعب البيسبول. يوفر الثبات والدعم للاعبين خلال المباريات والتدريبات.",
+   "rating": 3.9
   },
   {
    "sourceId": 94,
@@ -1274,7 +1307,8 @@
    "title": "Longines Master Collection",
    "titleAr": "ساعة Longines Master Collection",
    "description": "The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship. With a timeless design, it's a symbol of luxury and sophistication.",
-   "descriptionAr": "ساعة Longines Master Collection ساعة أنيقة وراقية معروفة بدقتها وحرفيتها. بتصميم خالد، هي رمز للفخامة والرقي."
+   "descriptionAr": "ساعة Longines Master Collection ساعة أنيقة وراقية معروفة بدقتها وحرفيتها. بتصميم خالد، هي رمز للفخامة والرقي.",
+   "rating": 3.9
   },
   {
    "sourceId": 100,
@@ -1289,7 +1323,8 @@
    "title": "Apple Airpods",
    "titleAr": "سماعات Apple AirPods",
    "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
-   "descriptionAr": "سماعات Apple AirPods تقدم تجربة صوت لاسلكية سلسة. مع سهولة الاقتران وجودة صوت عالية ودعم Siri، مثالية للاستماع أثناء التنقل."
+   "descriptionAr": "سماعات Apple AirPods تقدم تجربة صوت لاسلكية سلسة. مع سهولة الاقتران وجودة صوت عالية ودعم Siri، مثالية للاستماع أثناء التنقل.",
+   "rating": 4.2
   },
   {
    "sourceId": 114,
@@ -1305,7 +1340,8 @@
    "title": "Kawasaki Z800",
    "titleAr": "دراجة نارية Kawasaki Z800",
    "description": "The Kawasaki Z800 is a powerful and agile sportbike known for its striking design and performance. It's equipped with advanced features, making it a favorite among motorcycle enthusiasts.",
-   "descriptionAr": "Kawasaki Z800 دراجة رياضية قوية ورشيقة معروفة بتصميمها اللافت وأدائها. مزودة بمزايا متقدمة تجعلها المفضلة لدى عشاق الدراجات النارية."
+   "descriptionAr": "Kawasaki Z800 دراجة رياضية قوية ورشيقة معروفة بتصميمها اللافت وأدائها. مزودة بمزايا متقدمة تجعلها المفضلة لدى عشاق الدراجات النارية.",
+   "rating": 4.0
   },
   {
    "sourceId": 119,
@@ -1320,7 +1356,8 @@
    "title": "Olay Ultra Moisture Shea Butter Body Wash",
    "titleAr": "غسول جسم Olay بزبدة الشيا",
    "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
-   "descriptionAr": "غسول الجسم Olay Ultra Moisture بزبدة الشيا غسول فاخر يرطّب بشرتك ويغذيها بقوة زبدة الشيا. استمتع برغوة غنية وبشرة ناعمة كالحرير."
+   "descriptionAr": "غسول الجسم Olay Ultra Moisture بزبدة الشيا غسول فاخر يرطّب بشرتك ويغذيها بقوة زبدة الشيا. استمتع برغوة غنية وبشرة ناعمة كالحرير.",
+   "rating": 4.5
   },
   {
    "sourceId": 122,
@@ -1335,7 +1372,8 @@
    "title": "iPhone 6",
    "titleAr": "iPhone 6",
    "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
-   "descriptionAr": "iPhone 6 هاتف ذكي أنيق وقادر بشاشة أكبر وأداء محسّن. قدّم مزايا وتصميماً جديدين جعلاه خياراً شائعاً في وقته."
+   "descriptionAr": "iPhone 6 هاتف ذكي أنيق وقادر بشاشة أكبر وأداء محسّن. قدّم مزايا وتصميماً جديدين جعلاه خياراً شائعاً في وقته.",
+   "rating": 3.4
   },
   {
    "sourceId": 138,
@@ -1348,7 +1386,8 @@
    "title": "Baseball Ball",
    "titleAr": "كرة بيسبول",
    "description": "The Baseball Ball is a standard baseball used in baseball games. It features a durable leather cover and is designed for pitching, hitting, and fielding in the game of baseball.",
-   "descriptionAr": "كرة البيسبول القياسية المستخدمة في المباريات. بغطاء جلدي متين، مصممة للرمي والضرب والالتقاط."
+   "descriptionAr": "كرة البيسبول القياسية المستخدمة في المباريات. بغطاء جلدي متين، مصممة للرمي والضرب والالتقاط.",
+   "rating": 2.6
   },
   {
    "sourceId": 155,
@@ -1363,7 +1402,8 @@
    "title": "Classic Sun Glasses",
    "titleAr": "نظارة شمسية كلاسيكية",
    "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
-   "descriptionAr": "النظارة الشمسية الكلاسيكية بتصميم خالد وإطار محايد وعدسات تحمي من الأشعة فوق البنفسجية. متعددة الاستخدامات وتناسب مناسبات مختلفة."
+   "descriptionAr": "النظارة الشمسية الكلاسيكية بتصميم خالد وإطار محايد وعدسات تحمي من الأشعة فوق البنفسجية. متعددة الاستخدامات وتناسب مناسبات مختلفة.",
+   "rating": 3.9
   },
   {
    "sourceId": 160,
@@ -1379,7 +1419,8 @@
    "title": "Samsung Galaxy Tab S8 Plus Grey",
    "titleAr": "Samsung Galaxy Tab S8 Plus رمادي",
    "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
-   "descriptionAr": "Samsung Galaxy Tab S8 Plus باللون الرمادي جهاز لوحي عالي الأداء بنظام Android. بشاشة AMOLED كبيرة ومعالج قوي ودعم قلم S Pen، مثالي للعمل والترفيه."
+   "descriptionAr": "Samsung Galaxy Tab S8 Plus باللون الرمادي جهاز لوحي عالي الأداء بنظام Android. بشاشة AMOLED كبيرة ومعالج قوي ودعم قلم S Pen، مثالي للعمل والترفيه.",
+   "rating": 4.7
   },
   {
    "sourceId": 163,
@@ -1395,7 +1436,8 @@
    "title": "Girl Summer Dress",
    "titleAr": "فستان صيفي للبنات",
    "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
-   "descriptionAr": "فستان صيفي لطيف وخفيف مصمم للطقس الحار. بنقوش مرحة وقماش خفيف، مثالي للبقاء منتعشة وأنيقة في الصيف."
+   "descriptionAr": "فستان صيفي لطيف وخفيف مصمم للطقس الحار. بنقوش مرحة وقماش خفيف، مثالي للبقاء منتعشة وأنيقة في الصيف.",
+   "rating": 4.8
   },
   {
    "sourceId": 168,
@@ -1413,7 +1455,8 @@
    "title": "Charger SXT RWD",
    "titleAr": "سيارة Charger SXT RWD",
    "description": "The Charger SXT RWD is a powerful and sporty rear-wheel-drive sedan, offering a blend of performance and practicality.",
-   "descriptionAr": "Charger SXT RWD سيارة سيدان رياضية وقوية بدفع خلفي، تجمع بين الأداء والعملية."
+   "descriptionAr": "Charger SXT RWD سيارة سيدان رياضية وقوية بدفع خلفي، تجمع بين الأداء والعملية.",
+   "rating": 2.6
   },
   {
    "sourceId": 173,
@@ -1428,7 +1471,8 @@
    "title": "Heshe Women's Leather Bag",
    "titleAr": "حقيبة جلد نسائية Heshe",
    "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
-   "descriptionAr": "حقيبة Heshe الجلدية النسائية حقيبة فاخرة عالية الجودة للمرأة الراقية. بتصميم خالد وصناعة متينة، إكسسوار متعدد الاستخدامات."
+   "descriptionAr": "حقيبة Heshe الجلدية النسائية حقيبة فاخرة عالية الجودة للمرأة الراقية. بتصميم خالد وصناعة متينة، إكسسوار متعدد الاستخدامات.",
+   "rating": 4.9
   },
   {
    "sourceId": 178,
@@ -1444,7 +1488,8 @@
    "title": "Corset Leather With Skirt",
    "titleAr": "كورسيه جلد مع تنورة",
    "description": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
-   "descriptionAr": "طقم الكورسيه الجلدي مع التنورة إطلالة جريئة تجمع كورسيه أنيقاً مع تنورة مطابقة. مثالي لعاشقات الموضة، ويلفت الأنظار في أي مناسبة."
+   "descriptionAr": "طقم الكورسيه الجلدي مع التنورة إطلالة جريئة تجمع كورسيه أنيقاً مع تنورة مطابقة. مثالي لعاشقات الموضة، ويلفت الأنظار في أي مناسبة.",
+   "rating": 3.0
   },
   {
    "sourceId": 183,
@@ -1459,7 +1504,8 @@
    "title": "Green Oval Earring",
    "titleAr": "قرط بيضاوي أخضر",
    "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
-   "descriptionAr": "القرط البيضاوي الأخضر إكسسوار أنيق بشكل بيضاوي مميز. لونه الأخضر وتصميمه العصري يجعلانه قطعة لافتة للمناسبات اليومية والرسمية."
+   "descriptionAr": "القرط البيضاوي الأخضر إكسسوار أنيق بشكل بيضاوي مميز. لونه الأخضر وتصميمه العصري يجعلانه قطعة لافتة للمناسبات اليومية والرسمية.",
+   "rating": 3.6
   },
   {
    "sourceId": 186,
@@ -1475,7 +1521,8 @@
    "title": "Calvin Klein Heel Shoes",
    "titleAr": "حذاء كعب Calvin Klein",
    "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
-   "descriptionAr": "حذاء الكعب من Calvin Klein أنيق وراقٍ ومصمم للمناسبات الرسمية. بتصميم كلاسيكي وخامات عالية الجودة يكمل إطلالتك الأنيقة."
+   "descriptionAr": "حذاء الكعب من Calvin Klein أنيق وراقٍ ومصمم للمناسبات الرسمية. بتصميم كلاسيكي وخامات عالية الجودة يكمل إطلالتك الأنيقة.",
+   "rating": 4.9
   },
   {
    "sourceId": 191,
@@ -1490,7 +1537,8 @@
    "title": "Rolex Cellini Moonphase (Women's)",
    "titleAr": "ساعة Rolex Cellini Moonphase (نسائية)",
    "description": "The Rolex Cellini Moonphase watch is a masterpiece of horology. Featuring a moon phase complication, it showcases the craftsmanship and elegance that Rolex is renowned for.",
-   "descriptionAr": "ساعة Rolex Cellini Moonphase تحفة في صناعة الساعات. بخاصية عرض أطوار القمر، تُظهر الحرفية والأناقة التي تشتهر بها Rolex."
+   "descriptionAr": "ساعة Rolex Cellini Moonphase تحفة في صناعة الساعات. بخاصية عرض أطوار القمر، تُظهر الحرفية والأناقة التي تشتهر بها Rolex.",
+   "rating": 3.8
   },
   {
    "sourceId": 3,
@@ -1503,7 +1551,8 @@
    "title": "Powder Canister",
    "titleAr": "بودرة تثبيت",
    "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
-   "descriptionAr": "بودرة تثبيت ناعمة جداً لتثبيت المكياج والتحكم في اللمعان. بتركيبة خفيفة وشفافة تمنح لمسة نهائية ناعمة وغير لامعة."
+   "descriptionAr": "بودرة تثبيت ناعمة جداً لتثبيت المكياج والتحكم في اللمعان. بتركيبة خفيفة وشفافة تمنح لمسة نهائية ناعمة وغير لامعة.",
+   "rating": 4.6
   },
   {
    "sourceId": 8,
@@ -1518,7 +1567,8 @@
    "title": "Dior J'adore",
    "titleAr": "عطر Dior J'adore",
    "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
-   "descriptionAr": "عطر J'adore من Dior عطر زهري فاخر، معروف بمزيج اليلانغ يلانغ والورد والياسمين. يجسّد الأنوثة والرقي."
+   "descriptionAr": "عطر J'adore من Dior عطر زهري فاخر، معروف بمزيج اليلانغ يلانغ والورد والياسمين. يجسّد الأنوثة والرقي.",
+   "rating": 3.8
   },
   {
    "sourceId": 13,
@@ -1533,7 +1583,8 @@
    "title": "Bedside Table African Cherry",
    "titleAr": "طاولة سرير من خشب الكرز الأفريقي",
    "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
-   "descriptionAr": "طاولة السرير من خشب الكرز الأفريقي إضافة أنيقة وعملية لغرفة نومك، توفر مساحة تخزين مريحة ولمسة من الأناقة."
+   "descriptionAr": "طاولة السرير من خشب الكرز الأفريقي إضافة أنيقة وعملية لغرفة نومك، توفر مساحة تخزين مريحة ولمسة من الأناقة.",
+   "rating": 2.9
   },
   {
    "sourceId": 18,
@@ -1546,7 +1597,8 @@
    "title": "Cat Food",
    "titleAr": "طعام قطط",
    "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
-   "descriptionAr": "طعام قطط مغذٍّ مصمم لتلبية الاحتياجات الغذائية لقطتك."
+   "descriptionAr": "طعام قطط مغذٍّ مصمم لتلبية الاحتياجات الغذائية لقطتك.",
+   "rating": 3.1
   },
   {
    "sourceId": 45,
@@ -1561,7 +1613,8 @@
    "title": "House Showpiece Plant",
    "titleAr": "نبتة زينة صناعية",
    "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
-   "descriptionAr": "نبتة الزينة الصناعية تضفي لمسة من الطبيعة على منزلك دون الحاجة إلى عناية. تضيف الخضرة والأناقة إلى أي مساحة."
+   "descriptionAr": "نبتة الزينة الصناعية تضفي لمسة من الطبيعة على منزلك دون الحاجة إلى عناية. تضيف الخضرة والأناقة إلى أي مساحة.",
+   "rating": 4.7
   },
   {
    "sourceId": 50,
@@ -1574,7 +1627,8 @@
    "title": "Black Whisk",
    "titleAr": "مضرب بيض أسود",
    "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
-   "descriptionAr": "مضرب البيض الأسود أداة أساسية في المطبخ لخفق المكونات. بمقبض مريح وتصميم أنيق، أداة عملية وعصرية."
+   "descriptionAr": "مضرب البيض الأسود أداة أساسية في المطبخ لخفق المكونات. بمقبض مريح وتصميم أنيق، أداة عملية وعصرية.",
+   "rating": 3.9
   },
   {
    "sourceId": 80,
@@ -1589,7 +1643,8 @@
    "title": "Huawei Matebook X Pro",
    "titleAr": "لابتوب Huawei Matebook X Pro",
    "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
-   "descriptionAr": "Huawei Matebook X Pro لابتوب نحيف وأنيق بشاشة لمس عالية الدقة، يقدم تجربة فاخرة للمستخدمين أثناء التنقل."
+   "descriptionAr": "Huawei Matebook X Pro لابتوب نحيف وأنيق بشاشة لمس عالية الدقة، يقدم تجربة فاخرة للمستخدمين أثناء التنقل.",
+   "rating": 5.0
   },
   {
    "sourceId": 85,
@@ -1605,7 +1660,8 @@
    "title": "Man Plaid Shirt",
    "titleAr": "قميص رجالي كاروهات",
    "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
-   "descriptionAr": "قميص الكاروهات الرجالي قميص خالد ومتعدد الاستخدامات بنقشة كاروهات كلاسيكية. قصته المريحة وأسلوبه الكاجوال يجعلانه أساسياً في خزانتك."
+   "descriptionAr": "قميص الكاروهات الرجالي قميص خالد ومتعدد الاستخدامات بنقشة كاروهات كلاسيكية. قصته المريحة وأسلوبه الكاجوال يجعلانه أساسياً في خزانتك.",
+   "rating": 3.5
   },
   {
    "sourceId": 90,
@@ -1621,7 +1677,8 @@
    "title": "Puma Future Rider Trainers",
    "titleAr": "حذاء Puma Future Rider",
    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
-   "descriptionAr": "حذاء Puma Future Rider يجمع بين الطابع الكلاسيكي والراحة العصرية. مثالي للإطلالات اليومية، خيار أنيق ومريح للاستخدام اليومي."
+   "descriptionAr": "حذاء Puma Future Rider يجمع بين الطابع الكلاسيكي والراحة العصرية. مثالي للإطلالات اليومية، خيار أنيق ومريح للاستخدام اليومي.",
+   "rating": 4.9
   },
   {
    "sourceId": 95,
@@ -1636,7 +1693,8 @@
    "title": "Rolex Cellini Date Black Dial",
    "titleAr": "ساعة Rolex Cellini Date بمينا أسود",
    "description": "The Rolex Cellini Date with Black Dial is a classic and prestigious watch. With a black dial and date complication, it exudes sophistication and is a symbol of Rolex's heritage.",
-   "descriptionAr": "ساعة Rolex Cellini Date بالمينا الأسود ساعة كلاسيكية مرموقة. بمينا أسود وخاصية عرض التاريخ، تنضح بالرقي وتمثل إرث Rolex."
+   "descriptionAr": "ساعة Rolex Cellini Date بالمينا الأسود ساعة كلاسيكية مرموقة. بمينا أسود وخاصية عرض التاريخ، تنضح بالرقي وتمثل إرث Rolex.",
+   "rating": 5.0
   },
   {
    "sourceId": 101,
@@ -1649,7 +1707,8 @@
    "title": "Apple AirPods Max Silver",
    "titleAr": "سماعات Apple AirPods Max فضي",
    "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
-   "descriptionAr": "سماعات Apple AirPods Max باللون الفضي سماعات رأس فاخرة بصوت عالي الدقة ومعادل صوت تكيّفي وعزل نشط للضوضاء. استمتع بصوت غامر بأناقة."
+   "descriptionAr": "سماعات Apple AirPods Max باللون الفضي سماعات رأس فاخرة بصوت عالي الدقة ومعادل صوت تكيّفي وعزل نشط للضوضاء. استمتع بصوت غامر بأناقة.",
+   "rating": 3.5
   },
   {
    "sourceId": 115,
@@ -1665,7 +1724,8 @@
    "title": "MotoGP CI.H1",
    "titleAr": "دراجة نارية MotoGP CI.H1",
    "description": "The MotoGP CI.H1 is a high-performance motorcycle inspired by MotoGP racing technology. It offers cutting-edge features and precision engineering for an exhilarating riding experience.",
-   "descriptionAr": "MotoGP CI.H1 دراجة نارية عالية الأداء مستوحاة من تقنيات سباقات MotoGP. تقدم مزايا متطورة وهندسة دقيقة لتجربة قيادة مثيرة."
+   "descriptionAr": "MotoGP CI.H1 دراجة نارية عالية الأداء مستوحاة من تقنيات سباقات MotoGP. تقدم مزايا متطورة وهندسة دقيقة لتجربة قيادة مثيرة.",
+   "rating": 3.0
   },
   {
    "sourceId": 120,
@@ -1680,7 +1740,8 @@
    "title": "Vaseline Men Body and Face Lotion",
    "titleAr": "لوشن Vaseline Men للجسم والوجه",
    "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
-   "descriptionAr": "لوشن Vaseline Men للجسم والوجه مصمم خصيصاً لترطيب بشرة الرجال لفترة طويلة. يُمتص بسرعة ويحافظ على البشرة رطبة وصحية."
+   "descriptionAr": "لوشن Vaseline Men للجسم والوجه مصمم خصيصاً لترطيب بشرة الرجال لفترة طويلة. يُمتص بسرعة ويحافظ على البشرة رطبة وصحية.",
+   "rating": 3.2
   },
   {
    "sourceId": 123,
@@ -1695,7 +1756,8 @@
    "title": "iPhone 13 Pro",
    "titleAr": "iPhone 13 Pro",
    "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
-   "descriptionAr": "iPhone 13 Pro هاتف ذكي متطور بنظام كاميرات قوي ومعالج عالي الأداء وشاشة مذهلة. يقدم مزايا متقدمة لمن يطلبون أفضل التقنيات."
+   "descriptionAr": "iPhone 13 Pro هاتف ذكي متطور بنظام كاميرات قوي ومعالج عالي الأداء وشاشة مذهلة. يقدم مزايا متقدمة لمن يطلبون أفضل التقنيات.",
+   "rating": 4.1
   },
   {
    "sourceId": 139,
@@ -1710,7 +1772,8 @@
    "title": "Baseball Glove",
    "titleAr": "قفاز بيسبول",
    "description": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
-   "descriptionAr": "قفاز البيسبول قفاز واقٍ يرتديه لاعبو البيسبول. مصمم لالتقاط الكرة، ويمنح اللاعبين الراحة والتحكم أثناء اللعب."
+   "descriptionAr": "قفاز البيسبول قفاز واقٍ يرتديه لاعبو البيسبول. مصمم لالتقاط الكرة، ويمنح اللاعبين الراحة والتحكم أثناء اللعب.",
+   "rating": 4.0
   },
   {
    "sourceId": 156,
@@ -1725,7 +1788,8 @@
    "title": "Green and Black Glasses",
    "titleAr": "نظارة خضراء وسوداء",
    "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
-   "descriptionAr": "النظارة الخضراء والسوداء بمزيج جريء من اللونين الأخضر والأسود، تضيف لمسة حيوية إلى مجموعة نظاراتك. أنيقة ولافتة للنظر."
+   "descriptionAr": "النظارة الخضراء والسوداء بمزيج جريء من اللونين الأخضر والأسود، تضيف لمسة حيوية إلى مجموعة نظاراتك. أنيقة ولافتة للنظر.",
+   "rating": 4.5
   },
   {
    "sourceId": 161,
@@ -1741,7 +1805,8 @@
    "title": "Samsung Galaxy Tab White",
    "titleAr": "Samsung Galaxy Tab أبيض",
    "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
-   "descriptionAr": "Samsung Galaxy Tab باللون الأبيض جهاز لوحي أنيق ومتعدد الاستخدامات بنظام Android. بشاشة زاهية وبطارية تدوم طويلاً ومزايا متعددة، يقدم تجربة رائعة لمختلف المهام."
+   "descriptionAr": "Samsung Galaxy Tab باللون الأبيض جهاز لوحي أنيق ومتعدد الاستخدامات بنظام Android. بشاشة زاهية وبطارية تدوم طويلاً ومزايا متعددة، يقدم تجربة رائعة لمختلف المهام.",
+   "rating": 3.7
   },
   {
    "sourceId": 164,
@@ -1757,7 +1822,8 @@
    "title": "Gray Dress",
    "titleAr": "فستان رمادي",
    "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
-   "descriptionAr": "الفستان الرمادي خيار أنيق ومتعدد الاستخدامات لمناسبات مختلفة. بلونه الرمادي المحايد يمكن تنسيقه بأسلوب رسمي أو كاجوال، قطعة أساسية لعاشقات الموضة."
+   "descriptionAr": "الفستان الرمادي خيار أنيق ومتعدد الاستخدامات لمناسبات مختلفة. بلونه الرمادي المحايد يمكن تنسيقه بأسلوب رسمي أو كاجوال، قطعة أساسية لعاشقات الموضة.",
+   "rating": 2.7
   },
   {
    "sourceId": 169,
@@ -1775,7 +1841,8 @@
    "title": "Dodge Hornet GT Plus",
    "titleAr": "سيارة Dodge Hornet GT Plus",
    "description": "The Dodge Hornet GT Plus is a compact and agile hatchback, perfect for urban driving with a touch of sportiness.",
-   "descriptionAr": "Dodge Hornet GT Plus سيارة هاتشباك صغيرة ورشيقة، مثالية للقيادة في المدينة بلمسة رياضية."
+   "descriptionAr": "Dodge Hornet GT Plus سيارة هاتشباك صغيرة ورشيقة، مثالية للقيادة في المدينة بلمسة رياضية.",
+   "rating": 2.6
   },
   {
    "sourceId": 174,
@@ -1790,7 +1857,8 @@
    "title": "Prada Women Bag",
    "titleAr": "حقيبة نسائية Prada",
    "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
-   "descriptionAr": "حقيبة Prada النسائية حقيبة مصممين أيقونية تنضح بالأناقة والفخامة. مصنوعة بدقة وتحمل شعار Prada، قطعة لافتة لعاشقات الموضة."
+   "descriptionAr": "حقيبة Prada النسائية حقيبة مصممين أيقونية تنضح بالأناقة والفخامة. مصنوعة بدقة وتحمل شعار Prada، قطعة لافتة لعاشقات الموضة.",
+   "rating": 2.7
   },
   {
    "sourceId": 179,
@@ -1806,7 +1874,8 @@
    "title": "Corset With Black Skirt",
    "titleAr": "كورسيه مع تنورة سوداء",
    "description": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
-   "descriptionAr": "طقم الكورسيه مع التنورة السوداء إطلالة أنيقة ومتعددة الاستخدامات تجمع كورسيه عصرياً مع تنورة سوداء كلاسيكية. يقدم مظهراً متناسقاً وعصرياً لمناسبات مختلفة."
+   "descriptionAr": "طقم الكورسيه مع التنورة السوداء إطلالة أنيقة ومتعددة الاستخدامات تجمع كورسيه عصرياً مع تنورة سوداء كلاسيكية. يقدم مظهراً متناسقاً وعصرياً لمناسبات مختلفة.",
+   "rating": 4.5
   },
   {
    "sourceId": 184,
@@ -1821,7 +1890,8 @@
    "title": "Tropical Earring",
    "titleAr": "قرط استوائي",
    "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
-   "descriptionAr": "القرط الاستوائي إكسسوار مرح مستوحى من الطبيعة الاستوائية. بألوان زاهية وتصميم حيوي، مثالي لإضافة لمسة صيفية إلى إطلالتك."
+   "descriptionAr": "القرط الاستوائي إكسسوار مرح مستوحى من الطبيعة الاستوائية. بألوان زاهية وتصميم حيوي، مثالي لإضافة لمسة صيفية إلى إطلالتك.",
+   "rating": 4.4
   },
   {
    "sourceId": 187,
@@ -1837,7 +1907,8 @@
    "title": "Golden Shoes Woman",
    "titleAr": "حذاء نسائي ذهبي",
    "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
-   "descriptionAr": "الحذاء النسائي الذهبي خيار ساحر للمناسبات الخاصة. بلونه الذهبي وتصميمه الأنيق يضيف لمسة من الفخامة إلى إطلالتك."
+   "descriptionAr": "الحذاء النسائي الذهبي خيار ساحر للمناسبات الخاصة. بلونه الذهبي وتصميمه الأنيق يضيف لمسة من الفخامة إلى إطلالتك.",
+   "rating": 3.3
   },
   {
    "sourceId": 192,
@@ -1852,7 +1923,8 @@
    "title": "Rolex Datejust Women",
    "titleAr": "ساعة Rolex Datejust نسائية",
    "description": "The Rolex Datejust Women's watch is an iconic timepiece designed for women. With a timeless design and a date complication, it offers both elegance and functionality.",
-   "descriptionAr": "ساعة Rolex Datejust النسائية ساعة أيقونية مصممة للمرأة. بتصميم خالد وخاصية عرض التاريخ، تجمع بين الأناقة والعملية."
+   "descriptionAr": "ساعة Rolex Datejust النسائية ساعة أيقونية مصممة للمرأة. بتصميم خالد وخاصية عرض التاريخ، تجمع بين الأناقة والعملية.",
+   "rating": 2.9
   },
   {
    "sourceId": 4,
@@ -1865,7 +1937,8 @@
    "title": "Red Lipstick",
    "titleAr": "أحمر شفاه أحمر",
    "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
-   "descriptionAr": "أحمر الشفاه الأحمر خيار كلاسيكي وجريء لإضافة لمسة لون إلى شفتيك. بتركيبة كريمية غنية بالصبغة يمنح لوناً زاهياً يدوم طويلاً."
+   "descriptionAr": "أحمر الشفاه الأحمر خيار كلاسيكي وجريء لإضافة لمسة لون إلى شفتيك. بتركيبة كريمية غنية بالصبغة يمنح لوناً زاهياً يدوم طويلاً.",
+   "rating": 4.4
   },
   {
    "sourceId": 9,
@@ -1880,7 +1953,8 @@
    "title": "Dolce Shine Eau de",
    "titleAr": "عطر Dolce Shine",
    "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
-   "descriptionAr": "عطر Dolce Shine من Dolce & Gabbana عطر فاكهي منعش بنفحات المانجو والياسمين والأخشاب الشقراء. رائحة مبهجة وشبابية."
+   "descriptionAr": "عطر Dolce Shine من Dolce & Gabbana عطر فاكهي منعش بنفحات المانجو والياسمين والأخشاب الشقراء. رائحة مبهجة وشبابية.",
+   "rating": 4.0
   },
   {
    "sourceId": 14,
@@ -1895,7 +1969,8 @@
    "title": "Knoll Saarinen Executive Conference Chair",
    "titleAr": "كرسي اجتماعات تنفيذي Knoll Saarinen",
    "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
-   "descriptionAr": "كرسي الاجتماعات التنفيذي Knoll Saarinen كرسي عصري ومريح، مثالي لمكتبك أو قاعة اجتماعاتك بتصميمه الخالد."
+   "descriptionAr": "كرسي الاجتماعات التنفيذي Knoll Saarinen كرسي عصري ومريح، مثالي لمكتبك أو قاعة اجتماعاتك بتصميمه الخالد.",
+   "rating": 4.9
   },
   {
    "sourceId": 19,
@@ -1909,7 +1984,8 @@
    "title": "Chicken Meat",
    "titleAr": "لحم دجاج",
    "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
-   "descriptionAr": "لحم دجاج طازج وطري، مناسب لمختلف طرق الطهي."
+   "descriptionAr": "لحم دجاج طازج وطري، مناسب لمختلف طرق الطهي.",
+   "rating": 3.2
   },
   {
    "sourceId": 46,
@@ -1925,7 +2001,8 @@
    "title": "Plant Pot",
    "titleAr": "أصيص نباتات",
    "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
-   "descriptionAr": "أصيص النباتات وعاء أنيق لنباتاتك المفضلة. بتصميم أنيق يكمل حديقتك الداخلية أو الخارجية ويضيف لمسة عصرية إلى عرض نباتاتك."
+   "descriptionAr": "أصيص النباتات وعاء أنيق لنباتاتك المفضلة. بتصميم أنيق يكمل حديقتك الداخلية أو الخارجية ويضيف لمسة عصرية إلى عرض نباتاتك.",
+   "rating": 3.0
   },
   {
    "sourceId": 51,
@@ -1941,7 +2018,8 @@
    "title": "Boxed Blender",
    "titleAr": "خلاط",
    "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
-   "descriptionAr": "خلاط قوي وصغير الحجم، مثالي للعصائر والمشروبات المخفوقة وغيرها. تصميمه العملي ووظائفه المتعددة تجعله جهاز مطبخ متعدد الاستخدامات."
+   "descriptionAr": "خلاط قوي وصغير الحجم، مثالي للعصائر والمشروبات المخفوقة وغيرها. تصميمه العملي ووظائفه المتعددة تجعله جهاز مطبخ متعدد الاستخدامات.",
+   "rating": 4.6
   },
   {
    "sourceId": 81,
@@ -1956,7 +2034,8 @@
    "title": "Lenovo Yoga 920",
    "titleAr": "لابتوب Lenovo Yoga 920",
    "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
-   "descriptionAr": "Lenovo Yoga 920 لابتوب قابل للتحويل 2 في 1 بمفصل مرن، يمكنك استخدامه كلابتوب أو جهاز لوحي، ويوفر المرونة وسهولة الحمل."
+   "descriptionAr": "Lenovo Yoga 920 لابتوب قابل للتحويل 2 في 1 بمفصل مرن، يمكنك استخدامه كلابتوب أو جهاز لوحي، ويوفر المرونة وسهولة الحمل.",
+   "rating": 2.9
   },
   {
    "sourceId": 86,
@@ -1972,7 +2051,8 @@
    "title": "Man Short Sleeve Shirt",
    "titleAr": "قميص رجالي بأكمام قصيرة",
    "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
-   "descriptionAr": "القميص الرجالي بأكمام قصيرة خيار منعش وأنيق للأيام الدافئة. بقصة مريحة وأكمام قصيرة، مثالي لإطلالة مريحة ومرتبة."
+   "descriptionAr": "القميص الرجالي بأكمام قصيرة خيار منعش وأنيق للأيام الدافئة. بقصة مريحة وأكمام قصيرة، مثالي لإطلالة مريحة ومرتبة.",
+   "rating": 2.9
   },
   {
    "sourceId": 91,
@@ -1988,7 +2068,8 @@
    "title": "Sports Sneakers Off White & Red",
    "titleAr": "حذاء رياضي أوف وايت وأحمر",
    "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
-   "descriptionAr": "الحذاء الرياضي باللونين الأوف وايت والأحمر يجمع بين الأناقة والعملية، خيار عصري لعشاق الرياضة. مزيج الأحمر والأوف وايت يضيف لمسة جريئة وحيوية."
+   "descriptionAr": "الحذاء الرياضي باللونين الأوف وايت والأحمر يجمع بين الأناقة والعملية، خيار عصري لعشاق الرياضة. مزيج الأحمر والأوف وايت يضيف لمسة جريئة وحيوية.",
+   "rating": 4.8
   },
   {
    "sourceId": 96,
@@ -2003,7 +2084,8 @@
    "title": "Rolex Cellini Moonphase",
    "titleAr": "ساعة Rolex Cellini Moonphase",
    "description": "The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite design. It reflects Rolex's commitment to precision and elegance.",
-   "descriptionAr": "ساعة Rolex Cellini Moonphase تحفة في صناعة الساعات بخاصية عرض أطوار القمر وتصميم رائع. تعكس التزام Rolex بالدقة والأناقة."
+   "descriptionAr": "ساعة Rolex Cellini Moonphase تحفة في صناعة الساعات بخاصية عرض أطوار القمر وتصميم رائع. تعكس التزام Rolex بالدقة والأناقة.",
+   "rating": 2.6
   },
   {
    "sourceId": 102,
@@ -2016,7 +2098,8 @@
    "title": "Apple Airpower Wireless Charger",
    "titleAr": "شاحن لاسلكي Apple AirPower",
    "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
-   "descriptionAr": "شاحن Apple AirPower اللاسلكي يوفر طريقة مريحة لشحن أجهزة Apple المتوافقة لاسلكياً. ضع أجهزتك على قاعدة الشحن لتشحن دون عناء."
+   "descriptionAr": "شاحن Apple AirPower اللاسلكي يوفر طريقة مريحة لشحن أجهزة Apple المتوافقة لاسلكياً. ضع أجهزتك على قاعدة الشحن لتشحن دون عناء.",
+   "rating": 3.7
   },
   {
    "sourceId": 116,
@@ -2032,7 +2115,8 @@
    "title": "Scooter Motorcycle",
    "titleAr": "دراجة نارية سكوتر",
    "description": "The Scooter Motorcycle is a practical and fuel-efficient bike ideal for urban commuting. It features a step-through design and user-friendly controls for easy maneuverability.",
-   "descriptionAr": "دراجة السكوتر النارية دراجة عملية وموفرة للوقود، مثالية للتنقل في المدينة. بتصميم سهل الركوب وأدوات تحكم بسيطة لقيادة سلسة."
+   "descriptionAr": "دراجة السكوتر النارية دراجة عملية وموفرة للوقود، مثالية للتنقل في المدينة. بتصميم سهل الركوب وأدوات تحكم بسيطة لقيادة سلسة.",
+   "rating": 2.5
   },
   {
    "sourceId": 124,
@@ -2047,7 +2131,8 @@
    "title": "iPhone X",
    "titleAr": "iPhone X",
    "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
-   "descriptionAr": "iPhone X هاتف ذكي رائد بشاشة OLED بلا حواف وتقنية التعرف على الوجه Face ID وأداء مبهر. يمثل نقلة في تصميم iPhone وابتكاره."
+   "descriptionAr": "iPhone X هاتف ذكي رائد بشاشة OLED بلا حواف وتقنية التعرف على الوجه Face ID وأداء مبهر. يمثل نقلة في تصميم iPhone وابتكاره.",
+   "rating": 2.5
   },
   {
    "sourceId": 140,
@@ -2060,7 +2145,8 @@
    "title": "Basketball",
    "titleAr": "كرة سلة",
    "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
-   "descriptionAr": "كرة السلة القياسية المستخدمة في المباريات. مصممة للتنطيط والتصويب والتمرير، وتناسب اللعب في الصالات والملاعب الخارجية."
+   "descriptionAr": "كرة السلة القياسية المستخدمة في المباريات. مصممة للتنطيط والتصويب والتمرير، وتناسب اللعب في الصالات والملاعب الخارجية.",
+   "rating": 4.7
   },
   {
    "sourceId": 157,
@@ -2075,7 +2161,8 @@
    "title": "Party Glasses",
    "titleAr": "نظارة حفلات",
    "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
-   "descriptionAr": "نظارة الحفلات مصممة لإضافة لمسة مميزة إلى إطلالتك في الحفلات. بأشكال فريدة وإطارات ملونة، مثالية لإطلالة مرحة في المناسبات."
+   "descriptionAr": "نظارة الحفلات مصممة لإضافة لمسة مميزة إلى إطلالتك في الحفلات. بأشكال فريدة وإطارات ملونة، مثالية لإطلالة مرحة في المناسبات.",
+   "rating": 2.8
   },
   {
    "sourceId": 165,
@@ -2091,7 +2178,8 @@
    "title": "Short Frock",
    "titleAr": "فستان قصير",
    "description": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
-   "descriptionAr": "الفستان القصير فستان مرح وعصري. مثالي للنزهات والمناسبات الخاصة، يجمع بين الأناقة والراحة لإطلالة عصرية."
+   "descriptionAr": "الفستان القصير فستان مرح وعصري. مثالي للنزهات والمناسبات الخاصة، يجمع بين الأناقة والراحة لإطلالة عصرية.",
+   "rating": 3.2
   },
   {
    "sourceId": 170,
@@ -2109,7 +2197,8 @@
    "title": "Durango SXT RWD",
    "titleAr": "سيارة Durango SXT RWD",
    "description": "The Durango SXT RWD is a spacious and versatile SUV, known for its strong performance and family-friendly features.",
-   "descriptionAr": "Durango SXT RWD سيارة SUV واسعة ومتعددة الاستخدامات، معروفة بأدائها القوي ومزاياها المناسبة للعائلة."
+   "descriptionAr": "Durango SXT RWD سيارة SUV واسعة ومتعددة الاستخدامات، معروفة بأدائها القوي ومزاياها المناسبة للعائلة.",
+   "rating": 4.1
   },
   {
    "sourceId": 175,
@@ -2124,7 +2213,8 @@
    "title": "White Faux Leather Backpack",
    "titleAr": "حقيبة ظهر بيضاء من الجلد الصناعي",
    "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
-   "descriptionAr": "حقيبة الظهر البيضاء من الجلد الصناعي حقيبة عصرية وعملية للمرأة الحديثة. بتصميم أبيض أنيق ومساحة تخزين واسعة، مثالية للإطلالات اليومية والتنقل."
+   "descriptionAr": "حقيبة الظهر البيضاء من الجلد الصناعي حقيبة عصرية وعملية للمرأة الحديثة. بتصميم أبيض أنيق ومساحة تخزين واسعة، مثالية للإطلالات اليومية والتنقل.",
+   "rating": 3.4
   },
   {
    "sourceId": 180,
@@ -2140,7 +2230,8 @@
    "title": "Dress Pea",
    "titleAr": "فستان منقّط",
    "description": "The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a playful and fun element to your wardrobe, making it a great choice for day-to-day wear.",
-   "descriptionAr": "الفستان المنقّط فستان أنيق ومريح بنقشة مرحة. مثالي للنزهات، ويضيف لمسة من المرح إلى خزانتك، خيار رائع للاستخدام اليومي."
+   "descriptionAr": "الفستان المنقّط فستان أنيق ومريح بنقشة مرحة. مثالي للنزهات، ويضيف لمسة من المرح إلى خزانتك، خيار رائع للاستخدام اليومي.",
+   "rating": 4.9
   },
   {
    "sourceId": 188,
@@ -2156,7 +2247,8 @@
    "title": "Pampi Shoes",
    "titleAr": "حذاء Pampi",
    "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
-   "descriptionAr": "حذاء Pampi يجمع بين الراحة والأناقة للاستخدام اليومي. بتصميم متعدد الاستخدامات يناسب مختلف المناسبات الكاجوال ويمنح إطلالة عصرية ومريحة."
+   "descriptionAr": "حذاء Pampi يجمع بين الراحة والأناقة للاستخدام اليومي. بتصميم متعدد الاستخدامات يناسب مختلف المناسبات الكاجوال ويمنح إطلالة عصرية ومريحة.",
+   "rating": 3.0
   },
   {
    "sourceId": 193,
@@ -2171,7 +2263,8 @@
    "title": "Watch Gold for Women",
    "titleAr": "ساعة ذهبية نسائية",
    "description": "The Gold Women's Watch is a stunning accessory that combines luxury and style. Featuring a gold-plated case and a chic design, it adds a touch of glamour to any outfit.",
-   "descriptionAr": "الساعة الذهبية النسائية إكسسوار مذهل يجمع بين الفخامة والأناقة. بهيكل مطلي بالذهب وتصميم أنيق، تضيف لمسة من البريق إلى أي إطلالة."
+   "descriptionAr": "الساعة الذهبية النسائية إكسسوار مذهل يجمع بين الفخامة والأناقة. بهيكل مطلي بالذهب وتصميم أنيق، تضيف لمسة من البريق إلى أي إطلالة.",
+   "rating": 4.2
   },
   {
    "sourceId": 5,
@@ -2184,7 +2277,8 @@
    "title": "Red Nail Polish",
    "titleAr": "طلاء أظافر أحمر",
    "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
-   "descriptionAr": "طلاء الأظافر الأحمر يمنح أظافرك لوناً أحمر غنياً ولامعاً. بتركيبة سريعة الجفاف يقدم لمسة نهائية بجودة الصالونات في المنزل."
+   "descriptionAr": "طلاء الأظافر الأحمر يمنح أظافرك لوناً أحمر غنياً ولامعاً. بتركيبة سريعة الجفاف يقدم لمسة نهائية بجودة الصالونات في المنزل.",
+   "rating": 4.3
   },
   {
    "sourceId": 10,
@@ -2199,7 +2293,8 @@
    "title": "Gucci Bloom Eau de",
    "titleAr": "عطر Gucci Bloom",
    "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
-   "descriptionAr": "عطر Gucci Bloom من Gucci عطر زهري آسر بنفحات مسك الروم والياسمين وزهرة رانغون. رائحة عصرية ورومانسية."
+   "descriptionAr": "عطر Gucci Bloom من Gucci عطر زهري آسر بنفحات مسك الروم والياسمين وزهرة رانغون. رائحة عصرية ورومانسية.",
+   "rating": 2.7
   },
   {
    "sourceId": 15,
@@ -2214,7 +2309,8 @@
    "title": "Wooden Bathroom Sink With Mirror",
    "titleAr": "مغسلة حمام خشبية مع مرآة",
    "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
-   "descriptionAr": "مغسلة الحمام الخشبية مع المرآة إضافة فريدة وأنيقة لحمامك، بسطح مغسلة خشبي ومرآة مطابقة."
+   "descriptionAr": "مغسلة الحمام الخشبية مع المرآة إضافة فريدة وأنيقة لحمامك، بسطح مغسلة خشبي ومرآة مطابقة.",
+   "rating": 3.6
   },
   {
    "sourceId": 20,
@@ -2227,7 +2323,8 @@
    "title": "Cooking Oil",
    "titleAr": "زيت طبخ",
    "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
-   "descriptionAr": "زيت طبخ متعدد الاستخدامات يناسب القلي والتشويح ومختلف أنواع الطهي."
+   "descriptionAr": "زيت طبخ متعدد الاستخدامات يناسب القلي والتشويح ومختلف أنواع الطهي.",
+   "rating": 4.8
   },
   {
    "sourceId": 47,
@@ -2240,7 +2337,8 @@
    "title": "Table Lamp",
    "titleAr": "مصباح طاولة",
    "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
-   "descriptionAr": "مصباح الطاولة إضاءة عملية وزخرفية لمساحة معيشتك. بتصميم عصري يوفر إضاءة عامة وإضاءة للقراءة والعمل، ويحسّن أجواء المكان."
+   "descriptionAr": "مصباح الطاولة إضاءة عملية وزخرفية لمساحة معيشتك. بتصميم عصري يوفر إضاءة عامة وإضاءة للقراءة والعمل، ويحسّن أجواء المكان.",
+   "rating": 3.5
   },
   {
    "sourceId": 52,
@@ -2253,7 +2351,8 @@
    "title": "Carbon Steel Wok",
    "titleAr": "مقلاة ووك من الفولاذ الكربوني",
    "description": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.",
-   "descriptionAr": "مقلاة الووك من الفولاذ الكربوني مقلاة متعددة الاستخدامات للتقليب السريع والتشويح والقلي العميق. بنيتها المتينة توزع الحرارة بالتساوي لوجبات لذيذة."
+   "descriptionAr": "مقلاة الووك من الفولاذ الكربوني مقلاة متعددة الاستخدامات للتقليب السريع والتشويح والقلي العميق. بنيتها المتينة توزع الحرارة بالتساوي لوجبات لذيذة.",
+   "rating": 4.0
   },
   {
    "sourceId": 82,
@@ -2268,7 +2367,8 @@
    "title": "New DELL XPS 13 9300 Laptop",
    "titleAr": "لابتوب DELL XPS 13 9300 الجديد",
    "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
-   "descriptionAr": "لابتوب DELL XPS 13 9300 الجديد جهاز صغير وقوي بشاشة InfinityEdge شبه بلا حواف وأداء عالٍ لمختلف المهام."
+   "descriptionAr": "لابتوب DELL XPS 13 9300 الجديد جهاز صغير وقوي بشاشة InfinityEdge شبه بلا حواف وأداء عالٍ لمختلف المهام.",
+   "rating": 2.7
   },
   {
    "sourceId": 87,
@@ -2284,7 +2384,8 @@
    "title": "Men Check Shirt",
    "titleAr": "قميص رجالي مربعات",
    "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe.",
-   "descriptionAr": "القميص الرجالي بالمربعات قميص كلاسيكي ومتعدد الاستخدامات بنقشة أنيقة. يناسب مختلف المناسبات ويضيف لمسة مرتبة إلى خزانتك."
+   "descriptionAr": "القميص الرجالي بالمربعات قميص كلاسيكي ومتعدد الاستخدامات بنقشة أنيقة. يناسب مختلف المناسبات ويضيف لمسة مرتبة إلى خزانتك.",
+   "rating": 2.7
   },
   {
    "sourceId": 92,
@@ -2300,7 +2401,8 @@
    "title": "Sports Sneakers Off White Red",
    "titleAr": "حذاء رياضي أوف وايت وأحمر - تصميم آخر",
    "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions.",
-   "descriptionAr": "تصميم آخر من الحذاء الرياضي باللونين الأوف وايت والأحمر بشكل مميز. يوفر الأناقة والراحة للمناسبات الكاجوال."
+   "descriptionAr": "تصميم آخر من الحذاء الرياضي باللونين الأوف وايت والأحمر بشكل مميز. يوفر الأناقة والراحة للمناسبات الكاجوال.",
+   "rating": 4.7
   },
   {
    "sourceId": 97,
@@ -2315,7 +2417,8 @@
    "title": "Rolex Datejust",
    "titleAr": "ساعة Rolex Datejust",
    "description": "The Rolex Datejust is an iconic and versatile timepiece with a date window. Known for its timeless design and reliability, it's a symbol of Rolex's watchmaking excellence.",
-   "descriptionAr": "ساعة Rolex Datejust ساعة أيقونية متعددة الاستخدامات بنافذة لعرض التاريخ. معروفة بتصميمها الخالد وموثوقيتها، وهي رمز لتميز Rolex في صناعة الساعات."
+   "descriptionAr": "ساعة Rolex Datejust ساعة أيقونية متعددة الاستخدامات بنافذة لعرض التاريخ. معروفة بتصميمها الخالد وموثوقيتها، وهي رمز لتميز Rolex في صناعة الساعات.",
+   "rating": 3.7
   },
   {
    "sourceId": 103,
@@ -2328,7 +2431,8 @@
    "title": "Apple HomePod Mini Cosmic Grey",
    "titleAr": "Apple HomePod Mini رمادي كوني",
    "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
-   "descriptionAr": "Apple HomePod Mini باللون الرمادي الكوني سماعة ذكية صغيرة بصوت مبهر، تتكامل بسلاسة مع أجهزة Apple لتجربة منزل ذكي."
+   "descriptionAr": "Apple HomePod Mini باللون الرمادي الكوني سماعة ذكية صغيرة بصوت مبهر، تتكامل بسلاسة مع أجهزة Apple لتجربة منزل ذكي.",
+   "rating": 4.6
   },
   {
    "sourceId": 117,
@@ -2344,7 +2448,8 @@
    "title": "Sportbike Motorcycle",
    "titleAr": "دراجة نارية رياضية",
    "description": "The Sportbike Motorcycle is designed for speed and agility, with a sleek and aerodynamic profile. It's suitable for riders looking for a dynamic and thrilling riding experience.",
-   "descriptionAr": "الدراجة النارية الرياضية مصممة للسرعة والرشاقة بشكل انسيابي. مناسبة للباحثين عن تجربة قيادة حيوية ومثيرة."
+   "descriptionAr": "الدراجة النارية الرياضية مصممة للسرعة والرشاقة بشكل انسيابي. مناسبة للباحثين عن تجربة قيادة حيوية ومثيرة.",
+   "rating": 3.9
   },
   {
    "sourceId": 125,
@@ -2359,7 +2464,8 @@
    "title": "Oppo A57",
    "titleAr": "Oppo A57",
    "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
-   "descriptionAr": "Oppo A57 هاتف ذكي متوسط الفئة معروف بتصميمه الأنيق ومزاياه الجيدة. يوازن بين الأداء والسعر المناسب، مما يجعله خياراً شائعاً."
+   "descriptionAr": "Oppo A57 هاتف ذكي متوسط الفئة معروف بتصميمه الأنيق ومزاياه الجيدة. يوازن بين الأداء والسعر المناسب، مما يجعله خياراً شائعاً.",
+   "rating": 3.9
   },
   {
    "sourceId": 141,
@@ -2372,7 +2478,8 @@
    "title": "Basketball Rim",
    "titleAr": "طوق كرة سلة",
    "description": "The Basketball Rim is a sturdy hoop and net assembly mounted on a basketball backboard. It provides a target for shooting and scoring in the game of basketball.",
-   "descriptionAr": "طوق كرة السلة طوق وشبكة متينان يُثبّتان على لوح كرة السلة. يوفر هدفاً للتصويب وتسجيل النقاط."
+   "descriptionAr": "طوق كرة السلة طوق وشبكة متينان يُثبّتان على لوح كرة السلة. يوفر هدفاً للتصويب وتسجيل النقاط.",
+   "rating": 4.6
   },
   {
    "sourceId": 158,
@@ -2387,7 +2494,8 @@
    "title": "Sunglasses",
    "titleAr": "نظارة شمسية",
    "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
-   "descriptionAr": "نظارة شمسية بتصميم كلاسيكي بسيط يركز على العملية. توفر حماية أساسية من الأشعة فوق البنفسجية بمظهر خالد."
+   "descriptionAr": "نظارة شمسية بتصميم كلاسيكي بسيط يركز على العملية. توفر حماية أساسية من الأشعة فوق البنفسجية بمظهر خالد.",
+   "rating": 3.0
   },
   {
    "sourceId": 166,
@@ -2403,7 +2511,8 @@
    "title": "Tartan Dress",
    "titleAr": "فستان ترتان",
    "description": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe. Perfect for fall and winter, it adds a hint of traditional charm.",
-   "descriptionAr": "فستان الترتان بنقشة الترتان الكلاسيكية يضيف لمسة خالدة وراقية إلى خزانتك. مثالي للخريف والشتاء بسحر تقليدي."
+   "descriptionAr": "فستان الترتان بنقشة الترتان الكلاسيكية يضيف لمسة خالدة وراقية إلى خزانتك. مثالي للخريف والشتاء بسحر تقليدي.",
+   "rating": 4.0
   },
   {
    "sourceId": 171,
@@ -2421,7 +2530,8 @@
    "title": "Pacifica Touring",
    "titleAr": "سيارة Pacifica Touring",
    "description": "The Pacifica Touring is a stylish and well-equipped minivan, offering comfort and convenience for family journeys.",
-   "descriptionAr": "Pacifica Touring سيارة ميني فان أنيقة ومجهزة جيداً، توفر الراحة والسهولة في رحلات العائلة."
+   "descriptionAr": "Pacifica Touring سيارة ميني فان أنيقة ومجهزة جيداً، توفر الراحة والسهولة في رحلات العائلة.",
+   "rating": 3.6
   },
   {
    "sourceId": 176,
@@ -2436,7 +2546,8 @@
    "title": "Women Handbag Black",
    "titleAr": "حقيبة يد نسائية سوداء",
    "description": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
-   "descriptionAr": "حقيبة اليد النسائية السوداء إكسسوار كلاسيكي متعدد الاستخدامات يكمل مختلف الإطلالات. بلونها الأسود الخالد وتصميمها العملي، قطعة أساسية لكل امرأة."
+   "descriptionAr": "حقيبة اليد النسائية السوداء إكسسوار كلاسيكي متعدد الاستخدامات يكمل مختلف الإطلالات. بلونها الأسود الخالد وتصميمها العملي، قطعة أساسية لكل امرأة.",
+   "rating": 2.9
   },
   {
    "sourceId": 181,
@@ -2452,7 +2563,8 @@
    "title": "Marni Red & Black Suit",
    "titleAr": "بدلة Marni حمراء وسوداء",
    "description": "The Marni Red & Black Suit is a sophisticated and fashion-forward suit ensemble. With a combination of red and black tones, it showcases a modern design for a bold and confident look.",
-   "descriptionAr": "بدلة Marni الحمراء والسوداء طقم راقٍ وعصري. بمزيج من الأحمر والأسود وتصميم حديث لإطلالة جريئة وواثقة."
+   "descriptionAr": "بدلة Marni الحمراء والسوداء طقم راقٍ وعصري. بمزيج من الأحمر والأسود وتصميم حديث لإطلالة جريئة وواثقة.",
+   "rating": 4.5
   },
   {
    "sourceId": 189,
@@ -2468,7 +2580,8 @@
    "title": "Red Shoes",
    "titleAr": "حذاء أحمر",
    "description": "The Red Shoes make a bold statement with their vibrant red color. Whether for a party or a casual outing, these shoes add a pop of color and style to your wardrobe.",
-   "descriptionAr": "الحذاء الأحمر يلفت الأنظار بلونه الأحمر الزاهي. سواء للحفلات أو النزهات، يضيف لمسة لون وأناقة إلى خزانتك."
+   "descriptionAr": "الحذاء الأحمر يلفت الأنظار بلونه الأحمر الزاهي. سواء للحفلات أو النزهات، يضيف لمسة لون وأناقة إلى خزانتك.",
+   "rating": 3.2
   },
   {
    "sourceId": 194,
@@ -2483,7 +2596,8 @@
    "title": "Women's Wrist Watch",
    "titleAr": "ساعة يد نسائية",
    "description": "The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear. With a comfortable strap and a simple yet elegant design, it complements various styles.",
-   "descriptionAr": "ساعة اليد النسائية ساعة عصرية متعددة الاستخدامات للاستخدام اليومي. بحزام مريح وتصميم بسيط وأنيق يكمل مختلف الأساليب."
+   "descriptionAr": "ساعة اليد النسائية ساعة عصرية متعددة الاستخدامات للاستخدام اليومي. بحزام مريح وتصميم بسيط وأنيق يكمل مختلف الأساليب.",
+   "rating": 3.5
   },
   {
    "sourceId": 21,
@@ -2496,7 +2610,8 @@
    "title": "Cucumber",
    "titleAr": "خيار",
    "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
-   "descriptionAr": "خيار مقرمش ومرطّب، مثالي للسلطات والوجبات الخفيفة أو كطبق جانبي منعش."
+   "descriptionAr": "خيار مقرمش ومرطّب، مثالي للسلطات والوجبات الخفيفة أو كطبق جانبي منعش.",
+   "rating": 4.1
   },
   {
    "sourceId": 53,
@@ -2509,7 +2624,8 @@
    "title": "Chopping Board",
    "titleAr": "لوح تقطيع",
    "description": "The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it provides a safe and hygienic surface for cutting and chopping.",
-   "descriptionAr": "لوح التقطيع أداة مطبخ أساسية لتحضير الطعام. مصنوع من خامة متينة ويوفر سطحاً آمناً وصحياً للتقطيع والفرم."
+   "descriptionAr": "لوح التقطيع أداة مطبخ أساسية لتحضير الطعام. مصنوع من خامة متينة ويوفر سطحاً آمناً وصحياً للتقطيع والفرم.",
+   "rating": 3.7
   },
   {
    "sourceId": 98,
@@ -2524,7 +2640,8 @@
    "title": "Rolex Submariner Watch",
    "titleAr": "ساعة Rolex Submariner",
    "description": "The Rolex Submariner is a legendary dive watch with a rich history. Known for its durability and water resistance, it's a symbol of adventure and exploration.",
-   "descriptionAr": "ساعة Rolex Submariner ساعة غوص أسطورية بتاريخ عريق. معروفة بمتانتها ومقاومتها للماء، وهي رمز للمغامرة والاستكشاف."
+   "descriptionAr": "ساعة Rolex Submariner ساعة غوص أسطورية بتاريخ عريق. معروفة بمتانتها ومقاومتها للماء، وهي رمز للمغامرة والاستكشاف.",
+   "rating": 2.7
   },
   {
    "sourceId": 104,
@@ -2538,7 +2655,8 @@
    "title": "Apple iPhone Charger",
    "titleAr": "شاحن Apple للآيفون",
    "description": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
-   "descriptionAr": "شاحن Apple للآيفون شاحن عالي الجودة مصمم لشحن جهازك بسرعة وكفاءة، ليبقى جاهزاً دائماً."
+   "descriptionAr": "شاحن Apple للآيفون شاحن عالي الجودة مصمم لشحن جهازك بسرعة وكفاءة، ليبقى جاهزاً دائماً.",
+   "rating": 4.2
   },
   {
    "sourceId": 126,
@@ -2553,7 +2671,8 @@
    "title": "Oppo F19 Pro Plus",
    "titleAr": "Oppo F19 Pro Plus",
    "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
-   "descriptionAr": "Oppo F19 Pro Plus هاتف ذكي غني بالمزايا يركز على التصوير. يتميز بمزايا تصوير متقدمة وأداء قوي لتجربة استخدام فاخرة."
+   "descriptionAr": "Oppo F19 Pro Plus هاتف ذكي غني بالمزايا يركز على التصوير. يتميز بمزايا تصوير متقدمة وأداء قوي لتجربة استخدام فاخرة.",
+   "rating": 3.5
   },
   {
    "sourceId": 142,
@@ -2566,7 +2685,8 @@
    "title": "Cricket Ball",
    "titleAr": "كرة كريكيت",
    "description": "The Cricket Ball is a hard leather ball used in the sport of cricket. It is bowled and batted in the game, and its hardness and seam contribute to the dynamics of cricket play.",
-   "descriptionAr": "كرة الكريكيت كرة جلدية صلبة تُستخدم في رياضة الكريكيت. صلابتها وخياطتها تؤثران في ديناميكية اللعب."
+   "descriptionAr": "كرة الكريكيت كرة جلدية صلبة تُستخدم في رياضة الكريكيت. صلابتها وخياطتها تؤثران في ديناميكية اللعب.",
+   "rating": 3.5
   },
   {
    "sourceId": 22,
@@ -2579,7 +2699,8 @@
    "title": "Dog Food",
    "titleAr": "طعام كلاب",
    "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
-   "descriptionAr": "طعام كلاب بتركيبة خاصة توفر العناصر الغذائية الأساسية لكلبك."
+   "descriptionAr": "طعام كلاب بتركيبة خاصة توفر العناصر الغذائية الأساسية لكلبك.",
+   "rating": 4.5
   },
   {
    "sourceId": 54,
@@ -2592,7 +2713,8 @@
    "title": "Citrus Squeezer Yellow",
    "titleAr": "عصارة حمضيات صفراء",
    "description": "The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits. Its vibrant color adds a cheerful touch to your kitchen gadgets.",
-   "descriptionAr": "عصارة الحمضيات الصفراء أداة عملية لاستخراج عصير الحمضيات. لونها الزاهي يضيف لمسة مبهجة إلى أدوات مطبخك."
+   "descriptionAr": "عصارة الحمضيات الصفراء أداة عملية لاستخراج عصير الحمضيات. لونها الزاهي يضيف لمسة مبهجة إلى أدوات مطبخك.",
+   "rating": 4.6
   },
   {
    "sourceId": 105,
@@ -2606,7 +2728,8 @@
    "title": "Apple MagSafe Battery Pack",
    "titleAr": "بطارية Apple MagSafe",
    "description": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
-   "descriptionAr": "بطارية Apple MagSafe طريقة محمولة وعملية لإضافة شحن إضافي لهاتف iPhone المتوافق مع MagSafe. تُثبَّت مغناطيسياً لاتصال آمن."
+   "descriptionAr": "بطارية Apple MagSafe طريقة محمولة وعملية لإضافة شحن إضافي لهاتف iPhone المتوافق مع MagSafe. تُثبَّت مغناطيسياً لاتصال آمن.",
+   "rating": 3.6
   },
   {
    "sourceId": 127,
@@ -2622,7 +2745,8 @@
    "title": "Oppo K1",
    "titleAr": "Oppo K1",
    "description": "The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their stylish design and reliable performance, the Oppo K1 series caters to diverse user preferences.",
-   "descriptionAr": "سلسلة Oppo K1 تقدم هواتف ذكية بمزايا ومواصفات متنوعة. معروفة بتصميمها الأنيق وأدائها الموثوق لتلبية مختلف الأذواق."
+   "descriptionAr": "سلسلة Oppo K1 تقدم هواتف ذكية بمزايا ومواصفات متنوعة. معروفة بتصميمها الأنيق وأدائها الموثوق لتلبية مختلف الأذواق.",
+   "rating": 4.2
   },
   {
    "sourceId": 143,
@@ -2635,7 +2759,8 @@
    "title": "Cricket Bat",
    "titleAr": "مضرب كريكيت",
    "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
-   "descriptionAr": "مضرب الكريكيت قطعة أساسية يستخدمها الضارب لضرب الكرة. مصنوع من الخشب ويتوفر بأحجام وتصاميم مختلفة."
+   "descriptionAr": "مضرب الكريكيت قطعة أساسية يستخدمها الضارب لضرب الكرة. مصنوع من الخشب ويتوفر بأحجام وتصاميم مختلفة.",
+   "rating": 3.2
   },
   {
    "sourceId": 23,
@@ -2648,7 +2773,8 @@
    "title": "Eggs",
    "titleAr": "بيض",
    "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
-   "descriptionAr": "بيض طازج، مكوّن متعدد الاستخدامات للخبز والطهي والفطور."
+   "descriptionAr": "بيض طازج، مكوّن متعدد الاستخدامات للخبز والطهي والفطور.",
+   "rating": 2.5
   },
   {
    "sourceId": 55,
@@ -2661,7 +2787,8 @@
    "title": "Egg Slicer",
    "titleAr": "قطّاعة بيض",
    "description": "The Egg Slicer is a convenient tool for slicing boiled eggs evenly. It's perfect for salads, sandwiches, and other dishes where sliced eggs are desired.",
-   "descriptionAr": "قطّاعة البيض أداة عملية لتقطيع البيض المسلوق بالتساوي، مثالية للسلطات والسندويشات والأطباق الأخرى."
+   "descriptionAr": "قطّاعة البيض أداة عملية لتقطيع البيض المسلوق بالتساوي، مثالية للسلطات والسندويشات والأطباق الأخرى.",
+   "rating": 3.1
   },
   {
    "sourceId": 106,
@@ -2676,7 +2803,8 @@
    "title": "Apple Watch Series 4 Gold",
    "titleAr": "Apple Watch Series 4 ذهبي",
    "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
-   "descriptionAr": "Apple Watch Series 4 باللون الذهبي ساعة ذكية أنيقة ومتطورة بمزايا مثل قياس نبض القلب وتتبع اللياقة وشاشة Retina جميلة."
+   "descriptionAr": "Apple Watch Series 4 باللون الذهبي ساعة ذكية أنيقة ومتطورة بمزايا مثل قياس نبض القلب وتتبع اللياقة وشاشة Retina جميلة.",
+   "rating": 2.7
   },
   {
    "sourceId": 128,
@@ -2691,7 +2819,8 @@
    "title": "Realme C35",
    "titleAr": "Realme C35",
    "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
-   "descriptionAr": "Realme C35 هاتف ذكي اقتصادي يركز على المزايا الأساسية للاستخدام اليومي. يقدم أداءً موثوقاً وتجربة استخدام سهلة."
+   "descriptionAr": "Realme C35 هاتف ذكي اقتصادي يركز على المزايا الأساسية للاستخدام اليومي. يقدم أداءً موثوقاً وتجربة استخدام سهلة.",
+   "rating": 4.2
   },
   {
    "sourceId": 144,
@@ -2707,7 +2836,8 @@
    "title": "Cricket Helmet",
    "titleAr": "خوذة كريكيت",
    "description": "The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers. It provides protection against fast bowling and bouncers.",
-   "descriptionAr": "خوذة الكريكيت واقٍ للرأس يرتديه لاعبو الكريكيت، خاصة الضاربون وحراس الويكت. توفر الحماية من الرميات السريعة."
+   "descriptionAr": "خوذة الكريكيت واقٍ للرأس يرتديه لاعبو الكريكيت، خاصة الضاربون وحراس الويكت. توفر الحماية من الرميات السريعة.",
+   "rating": 4.7
   },
   {
    "sourceId": 24,
@@ -2720,7 +2850,8 @@
    "title": "Fish Steak",
    "titleAr": "ستيك سمك",
    "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
-   "descriptionAr": "ستيك سمك عالي الجودة، مناسب للشوي أو الخبز في الفرن أو القلي في المقلاة."
+   "descriptionAr": "ستيك سمك عالي الجودة، مناسب للشوي أو الخبز في الفرن أو القلي في المقلاة.",
+   "rating": 3.8
   },
   {
    "sourceId": 56,
@@ -2736,7 +2867,8 @@
    "title": "Electric Stove",
    "titleAr": "موقد كهربائي",
    "description": "The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs.",
-   "descriptionAr": "الموقد الكهربائي حل طهي محمول وفعّال، مثالي للمطابخ الصغيرة أو كسطح طهي إضافي لمختلف احتياجاتك."
+   "descriptionAr": "الموقد الكهربائي حل طهي محمول وفعّال، مثالي للمطابخ الصغيرة أو كسطح طهي إضافي لمختلف احتياجاتك.",
+   "rating": 4.1
   },
   {
    "sourceId": 107,
@@ -2749,7 +2881,8 @@
    "title": "Beats Flex Wireless Earphones",
    "titleAr": "سماعات Beats Flex اللاسلكية",
    "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
-   "descriptionAr": "سماعات Beats Flex اللاسلكية تقدم تجربة صوت مريحة ومتعددة الاستخدامات. بسماعات مغناطيسية وبطارية تدوم حتى 12 ساعة، مثالية للاستخدام اليومي."
+   "descriptionAr": "سماعات Beats Flex اللاسلكية تقدم تجربة صوت مريحة ومتعددة الاستخدامات. بسماعات مغناطيسية وبطارية تدوم حتى 12 ساعة، مثالية للاستخدام اليومي.",
+   "rating": 4.2
   },
   {
    "sourceId": 129,
@@ -2764,7 +2897,8 @@
    "title": "Realme X",
    "titleAr": "Realme X",
    "description": "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
-   "descriptionAr": "Realme X هاتف ذكي متوسط الفئة معروف بتصميمه الأنيق وشاشته المبهرة. يوازن بين الأداء والتصوير للباحثين عن جهاز جيد."
+   "descriptionAr": "Realme X هاتف ذكي متوسط الفئة معروف بتصميمه الأنيق وشاشته المبهرة. يوازن بين الأداء والتصوير للباحثين عن جهاز جيد.",
+   "rating": 3.7
   },
   {
    "sourceId": 145,
@@ -2777,7 +2911,8 @@
    "title": "Cricket Wicket",
    "titleAr": "ويكت كريكيت",
    "description": "The Cricket Wicket is a set of three stumps and two bails, forming a wicket used in the sport of cricket. Batsmen aim to protect the wicket while scoring runs.",
-   "descriptionAr": "ويكت الكريكيت طقم من ثلاثة أوتاد وقطعتين علويتين يُستخدم في رياضة الكريكيت. يحاول الضارب حماية الويكت أثناء تسجيل النقاط."
+   "descriptionAr": "ويكت الكريكيت طقم من ثلاثة أوتاد وقطعتين علويتين يُستخدم في رياضة الكريكيت. يحاول الضارب حماية الويكت أثناء تسجيل النقاط.",
+   "rating": 4.7
   },
   {
    "sourceId": 25,
@@ -2790,7 +2925,8 @@
    "title": "Green Bell Pepper",
    "titleAr": "فلفل رومي أخضر",
    "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
-   "descriptionAr": "فلفل رومي أخضر طازج وزاهٍ، مثالي لإضافة اللون والنكهة إلى أطباقك."
+   "descriptionAr": "فلفل رومي أخضر طازج وزاهٍ، مثالي لإضافة اللون والنكهة إلى أطباقك.",
+   "rating": 3.2
   },
   {
    "sourceId": 57,
@@ -2803,7 +2939,8 @@
    "title": "Fine Mesh Strainer",
    "titleAr": "مصفاة شبكية ناعمة",
    "description": "The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry ingredients. Its fine mesh ensures efficient filtering for smooth cooking and baking.",
-   "descriptionAr": "المصفاة الشبكية الناعمة أداة متعددة الاستخدامات لتصفية السوائل ونخل المكونات الجافة. شبكتها الدقيقة تضمن تصفية فعّالة لطهي وخبز سلس."
+   "descriptionAr": "المصفاة الشبكية الناعمة أداة متعددة الاستخدامات لتصفية السوائل ونخل المكونات الجافة. شبكتها الدقيقة تضمن تصفية فعّالة لطهي وخبز سلس.",
+   "rating": 3.0
   },
   {
    "sourceId": 108,
@@ -2819,7 +2956,8 @@
    "title": "iPhone 12 Silicone Case with MagSafe Plum",
    "titleAr": "جراب سيليكون iPhone 12 مع MagSafe برقوقي",
    "description": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. It features MagSafe technology for easy attachment of accessories.",
-   "descriptionAr": "جراب السيليكون لهاتف iPhone 12 مع MagSafe باللون البرقوقي جراب أنيق وواقٍ، بتقنية MagSafe لتثبيت الإكسسوارات بسهولة."
+   "descriptionAr": "جراب السيليكون لهاتف iPhone 12 مع MagSafe باللون البرقوقي جراب أنيق وواقٍ، بتقنية MagSafe لتثبيت الإكسسوارات بسهولة.",
+   "rating": 3.6
   },
   {
    "sourceId": 130,
@@ -2834,7 +2972,8 @@
    "title": "Realme XT",
    "titleAr": "Realme XT",
    "description": "The Realme XT is a feature-rich smartphone with a focus on camera technology. It comes equipped with advanced camera sensors, delivering high-quality photos and videos for photography enthusiasts.",
-   "descriptionAr": "Realme XT هاتف ذكي غني بالمزايا يركز على تقنيات التصوير. مزود بمستشعرات كاميرا متقدمة لصور وفيديوهات عالية الجودة."
+   "descriptionAr": "Realme XT هاتف ذكي غني بالمزايا يركز على تقنيات التصوير. مزود بمستشعرات كاميرا متقدمة لصور وفيديوهات عالية الجودة.",
+   "rating": 4.6
   },
   {
    "sourceId": 146,
@@ -2847,7 +2986,8 @@
    "title": "Feather Shuttlecock",
    "titleAr": "ريشة طائرة",
    "description": "The Feather Shuttlecock is used in the sport of badminton. It features natural feathers and is designed for high-speed play, providing stability and accuracy during matches.",
-   "descriptionAr": "ريشة الطائرة تُستخدم في رياضة الريشة الطائرة. مصنوعة من ريش طبيعي ومصممة للعب السريع بثبات ودقة."
+   "descriptionAr": "ريشة الطائرة تُستخدم في رياضة الريشة الطائرة. مصنوعة من ريش طبيعي ومصممة للعب السريع بثبات ودقة.",
+   "rating": 2.9
   },
   {
    "sourceId": 26,
@@ -2860,7 +3000,8 @@
    "title": "Green Chili Pepper",
    "titleAr": "فلفل أخضر حار",
    "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
-   "descriptionAr": "فلفل أخضر حار، مثالي لإضافة الحرارة إلى وصفاتك المفضلة."
+   "descriptionAr": "فلفل أخضر حار، مثالي لإضافة الحرارة إلى وصفاتك المفضلة.",
+   "rating": 3.7
   },
   {
    "sourceId": 58,
@@ -2873,7 +3014,8 @@
    "title": "Fork",
    "titleAr": "شوكة",
    "description": "The Fork is a classic utensil for various dining and serving purposes. Its durable and ergonomic design makes it a reliable choice for everyday use.",
-   "descriptionAr": "الشوكة أداة كلاسيكية لتناول الطعام وتقديمه. تصميمها المتين والمريح يجعلها خياراً موثوقاً للاستخدام اليومي."
+   "descriptionAr": "الشوكة أداة كلاسيكية لتناول الطعام وتقديمه. تصميمها المتين والمريح يجعلها خياراً موثوقاً للاستخدام اليومي.",
+   "rating": 3.1
   },
   {
    "sourceId": 109,
@@ -2887,7 +3029,8 @@
    "title": "Monopod",
    "titleAr": "عصا تصوير أحادية",
    "description": "The Monopod is a versatile camera accessory for stable and adjustable shooting. Perfect for capturing selfies, group photos, and videos with ease.",
-   "descriptionAr": "عصا التصوير الأحادية إكسسوار كاميرا متعدد الاستخدامات لتصوير ثابت وقابل للتعديل. مثالية لصور السيلفي والصور الجماعية والفيديو."
+   "descriptionAr": "عصا التصوير الأحادية إكسسوار كاميرا متعدد الاستخدامات لتصوير ثابت وقابل للتعديل. مثالية لصور السيلفي والصور الجماعية والفيديو.",
+   "rating": 4.4
   },
   {
    "sourceId": 131,
@@ -2902,7 +3045,8 @@
    "title": "Samsung Galaxy S7",
    "titleAr": "Samsung Galaxy S7",
    "description": "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features. It features a high-resolution display, powerful camera, and robust performance.",
-   "descriptionAr": "Samsung Galaxy S7 هاتف رائد معروف بتصميمه الأنيق ومزاياه المتقدمة. بشاشة عالية الدقة وكاميرا قوية وأداء متين."
+   "descriptionAr": "Samsung Galaxy S7 هاتف رائد معروف بتصميمه الأنيق ومزاياه المتقدمة. بشاشة عالية الدقة وكاميرا قوية وأداء متين.",
+   "rating": 3.3
   },
   {
    "sourceId": 147,
@@ -2915,7 +3059,8 @@
    "title": "Football",
    "titleAr": "كرة قدم",
    "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
-   "descriptionAr": "كرة القدم القياسية المستخدمة في المباريات، مصممة للركل والتمرير."
+   "descriptionAr": "كرة القدم القياسية المستخدمة في المباريات، مصممة للركل والتمرير.",
+   "rating": 3.3
   },
   {
    "sourceId": 27,
@@ -2928,7 +3073,8 @@
    "title": "Honey Jar",
    "titleAr": "مرطبان عسل",
    "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
-   "descriptionAr": "عسل طبيعي نقي في مرطبان عملي، مثالي لتحلية المشروبات أو إضافته على الطعام."
+   "descriptionAr": "عسل طبيعي نقي في مرطبان عملي، مثالي لتحلية المشروبات أو إضافته على الطعام.",
+   "rating": 4.0
   },
   {
    "sourceId": 59,
@@ -2941,7 +3087,8 @@
    "title": "Glass",
    "titleAr": "كأس زجاجي",
    "description": "The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages. Its clear design allows you to enjoy the colors and textures of your drinks.",
-   "descriptionAr": "الكأس الزجاجي وعاء شرب أنيق ومتعدد الاستخدامات يناسب مختلف المشروبات. تصميمه الشفاف يتيح لك الاستمتاع بألوان مشروباتك."
+   "descriptionAr": "الكأس الزجاجي وعاء شرب أنيق ومتعدد الاستخدامات يناسب مختلف المشروبات. تصميمه الشفاف يتيح لك الاستمتاع بألوان مشروباتك.",
+   "rating": 4.0
   },
   {
    "sourceId": 110,
@@ -2954,7 +3101,8 @@
    "title": "Selfie Lamp with iPhone",
    "titleAr": "مصباح سيلفي للآيفون",
    "description": "The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video calls. Attach it to your iPhone for well-lit photos.",
-   "descriptionAr": "مصباح السيلفي للآيفون إضاءة LED محمولة وقابلة للتعديل لتحسين صور السيلفي ومكالمات الفيديو. ثبّته على هاتفك لصور بإضاءة مثالية."
+   "descriptionAr": "مصباح السيلفي للآيفون إضاءة LED محمولة وقابلة للتعديل لتحسين صور السيلفي ومكالمات الفيديو. ثبّته على هاتفك لصور بإضاءة مثالية.",
+   "rating": 3.5
   },
   {
    "sourceId": 132,
@@ -2969,7 +3117,8 @@
    "title": "Samsung Galaxy S8",
    "titleAr": "Samsung Galaxy S8",
    "description": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience. It boasts advanced camera capabilities and cutting-edge technology.",
-   "descriptionAr": "Samsung Galaxy S8 هاتف فاخر بشاشة Infinity Display لتجربة بصرية مذهلة. يتميز بقدرات تصوير متقدمة وتقنيات حديثة."
+   "descriptionAr": "Samsung Galaxy S8 هاتف فاخر بشاشة Infinity Display لتجربة بصرية مذهلة. يتميز بقدرات تصوير متقدمة وتقنيات حديثة.",
+   "rating": 4.4
   },
   {
    "sourceId": 148,
@@ -2982,7 +3131,8 @@
    "title": "Golf Ball",
    "titleAr": "كرة جولف",
    "description": "The Golf Ball is a small ball used in the sport of golf. It features dimples on its surface, providing aerodynamic lift and distance when struck by a golf club.",
-   "descriptionAr": "كرة الجولف كرة صغيرة تُستخدم في رياضة الجولف. سطحها المنقّر يمنحها رفعاً ومسافة أكبر عند ضربها."
+   "descriptionAr": "كرة الجولف كرة صغيرة تُستخدم في رياضة الجولف. سطحها المنقّر يمنحها رفعاً ومسافة أكبر عند ضربها.",
+   "rating": 4.3
   },
   {
    "sourceId": 28,
@@ -2998,7 +3148,8 @@
    "title": "Ice Cream",
    "titleAr": "آيس كريم",
    "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
-   "descriptionAr": "آيس كريم كريمي ولذيذ بنكهات متنوعة لتحلية ممتعة."
+   "descriptionAr": "آيس كريم كريمي ولذيذ بنكهات متنوعة لتحلية ممتعة.",
+   "rating": 3.4
   },
   {
    "sourceId": 60,
@@ -3011,7 +3162,8 @@
    "title": "Grater Black",
    "titleAr": "مبشرة سوداء",
    "description": "The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and more. Its sleek design and sharp blades make food preparation efficient and easy.",
-   "descriptionAr": "المبشرة السوداء أداة مطبخ عملية لبشر الجبن والخضروات وغيرها. تصميمها الأنيق وشفراتها الحادة تجعل تحضير الطعام سهلاً وسريعاً."
+   "descriptionAr": "المبشرة السوداء أداة مطبخ عملية لبشر الجبن والخضروات وغيرها. تصميمها الأنيق وشفراتها الحادة تجعل تحضير الطعام سهلاً وسريعاً.",
+   "rating": 3.2
   },
   {
    "sourceId": 111,
@@ -3024,7 +3176,8 @@
    "title": "Selfie Stick Monopod",
    "titleAr": "عصا سيلفي",
    "description": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. Compatible with smartphones and cameras.",
-   "descriptionAr": "عصا السيلفي أداة قابلة للتمديد والطي لالتقاط صورة السيلفي أو الصورة الجماعية المثالية. متوافقة مع الهواتف الذكية والكاميرات."
+   "descriptionAr": "عصا السيلفي أداة قابلة للتمديد والطي لالتقاط صورة السيلفي أو الصورة الجماعية المثالية. متوافقة مع الهواتف الذكية والكاميرات.",
+   "rating": 3.9
   },
   {
    "sourceId": 133,
@@ -3039,7 +3192,8 @@
    "title": "Samsung Galaxy S10",
    "titleAr": "Samsung Galaxy S10",
    "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
-   "descriptionAr": "Samsung Galaxy S10 جهاز رائد بشاشة Dynamic AMOLED ونظام كاميرات متعدد الاستخدامات وأداء قوي. يمثل الابتكار والتميز في الهواتف الذكية."
+   "descriptionAr": "Samsung Galaxy S10 جهاز رائد بشاشة Dynamic AMOLED ونظام كاميرات متعدد الاستخدامات وأداء قوي. يمثل الابتكار والتميز في الهواتف الذكية.",
+   "rating": 3.1
   },
   {
    "sourceId": 149,
@@ -3052,7 +3206,8 @@
    "title": "Iron Golf",
    "titleAr": "مضرب جولف حديدي",
    "description": "The Iron Golf is a type of golf club designed for various golf shots. It features a solid metal head and is used for approach shots, chipping, and other golfing techniques.",
-   "descriptionAr": "مضرب الجولف الحديدي نوع من مضارب الجولف لضربات متنوعة. برأس معدني صلب، يُستخدم للضربات القريبة والتقريبية."
+   "descriptionAr": "مضرب الجولف الحديدي نوع من مضارب الجولف لضربات متنوعة. برأس معدني صلب، يُستخدم للضربات القريبة والتقريبية.",
+   "rating": 4.4
   },
   {
    "sourceId": 29,
@@ -3065,7 +3220,8 @@
    "title": "Juice",
    "titleAr": "عصير",
    "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
-   "descriptionAr": "عصير فواكه منعش غني بالفيتامينات، رائع للحفاظ على ترطيب الجسم."
+   "descriptionAr": "عصير فواكه منعش غني بالفيتامينات، رائع للحفاظ على ترطيب الجسم.",
+   "rating": 3.9
   },
   {
    "sourceId": 61,
@@ -3078,7 +3234,8 @@
    "title": "Hand Blender",
    "titleAr": "خلاط يدوي",
    "description": "The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and powerful motor make it a convenient tool for various recipes.",
-   "descriptionAr": "الخلاط اليدوي جهاز مطبخ متعدد الاستخدامات للخلط والهرس والمزج. تصميمه الصغير ومحركه القوي يجعلانه أداة عملية لوصفات متنوعة."
+   "descriptionAr": "الخلاط اليدوي جهاز مطبخ متعدد الاستخدامات للخلط والهرس والمزج. تصميمه الصغير ومحركه القوي يجعلانه أداة عملية لوصفات متنوعة.",
+   "rating": 3.9
   },
   {
    "sourceId": 112,
@@ -3091,7 +3248,8 @@
    "title": "TV Studio Camera Pedestal",
    "titleAr": "حامل كاميرا استوديو",
    "description": "The TV Studio Camera Pedestal is a professional-grade camera support system for smooth and precise camera movements in a studio setting. Ideal for broadcast and production.",
-   "descriptionAr": "حامل كاميرا الاستوديو نظام دعم احترافي لحركة كاميرا سلسة ودقيقة في الاستوديو. مثالي للبث والإنتاج."
+   "descriptionAr": "حامل كاميرا الاستوديو نظام دعم احترافي لحركة كاميرا سلسة ودقيقة في الاستوديو. مثالي للبث والإنتاج.",
+   "rating": 2.8
   },
   {
    "sourceId": 134,
@@ -3106,7 +3264,8 @@
    "title": "Vivo S1",
    "titleAr": "Vivo S1",
    "description": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vibrant display, capable camera system, and reliable functionality.",
-   "descriptionAr": "Vivo S1 هاتف ذكي أنيق متوسط الفئة يجمع بين التصميم والأداء. بشاشة زاهية ونظام كاميرات جيد ووظائف موثوقة."
+   "descriptionAr": "Vivo S1 هاتف ذكي أنيق متوسط الفئة يجمع بين التصميم والأداء. بشاشة زاهية ونظام كاميرات جيد ووظائف موثوقة.",
+   "rating": 3.5
   },
   {
    "sourceId": 150,
@@ -3119,7 +3278,8 @@
    "title": "Metal Baseball Bat",
    "titleAr": "مضرب بيسبول معدني",
    "description": "The Metal Baseball Bat is a durable and lightweight baseball bat made from metal alloys. It is commonly used in baseball games for hitting and batting practice.",
-   "descriptionAr": "مضرب البيسبول المعدني مضرب متين وخفيف مصنوع من سبائك معدنية. يُستخدم في المباريات والتدريب على الضرب."
+   "descriptionAr": "مضرب البيسبول المعدني مضرب متين وخفيف مصنوع من سبائك معدنية. يُستخدم في المباريات والتدريب على الضرب.",
+   "rating": 4.7
   },
   {
    "sourceId": 30,
@@ -3132,7 +3292,8 @@
    "title": "Kiwi",
    "titleAr": "كيوي",
    "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
-   "descriptionAr": "كيوي غني بالعناصر الغذائية، مثالي كوجبة خفيفة أو لإضافة لمسة استوائية إلى أطباقك."
+   "descriptionAr": "كيوي غني بالعناصر الغذائية، مثالي كوجبة خفيفة أو لإضافة لمسة استوائية إلى أطباقك.",
+   "rating": 4.9
   },
   {
    "sourceId": 62,
@@ -3145,7 +3306,8 @@
    "title": "Ice Cube Tray",
    "titleAr": "قالب مكعبات ثلج",
    "description": "The Ice Cube Tray is a practical accessory for making ice cubes in various shapes. Perfect for keeping your drinks cool and adding a fun element to your beverages.",
-   "descriptionAr": "قالب مكعبات الثلج أداة عملية لصنع الثلج بأشكال متنوعة، مثالي لتبريد مشروباتك وإضافة لمسة مرحة إليها."
+   "descriptionAr": "قالب مكعبات الثلج أداة عملية لصنع الثلج بأشكال متنوعة، مثالي لتبريد مشروباتك وإضافة لمسة مرحة إليها.",
+   "rating": 4.7
   },
   {
    "sourceId": 135,
@@ -3160,7 +3322,8 @@
    "title": "Vivo V9",
    "titleAr": "Vivo V9",
    "description": "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies. It features a notch display, dual-camera setup, and a modern design.",
-   "descriptionAr": "Vivo V9 هاتف ذكي معروف بتصميمه الأنيق وتركيزه على صور السيلفي عالية الجودة. بشاشة بنتوء وكاميرا مزدوجة وتصميم عصري."
+   "descriptionAr": "Vivo V9 هاتف ذكي معروف بتصميمه الأنيق وتركيزه على صور السيلفي عالية الجودة. بشاشة بنتوء وكاميرا مزدوجة وتصميم عصري.",
+   "rating": 3.6
   },
   {
    "sourceId": 151,
@@ -3173,7 +3336,8 @@
    "title": "Tennis Ball",
    "titleAr": "كرة تنس",
    "description": "The Tennis Ball is a standard ball used in the sport of tennis. It is designed for bouncing and hitting with tennis rackets during matches or practice sessions.",
-   "descriptionAr": "كرة التنس القياسية المستخدمة في رياضة التنس، مصممة للارتداد والضرب بالمضارب خلال المباريات والتدريب."
+   "descriptionAr": "كرة التنس القياسية المستخدمة في رياضة التنس، مصممة للارتداد والضرب بالمضارب خلال المباريات والتدريب.",
+   "rating": 4.1
   },
   {
    "sourceId": 31,
@@ -3186,7 +3350,8 @@
    "title": "Lemon",
    "titleAr": "ليمون",
    "description": "Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.",
-   "descriptionAr": "ليمون منعش وحامض، متعدد الاستخدامات في الطهي والخبز وتحضير المشروبات المنعشة."
+   "descriptionAr": "ليمون منعش وحامض، متعدد الاستخدامات في الطهي والخبز وتحضير المشروبات المنعشة.",
+   "rating": 3.5
   },
   {
    "sourceId": 63,
@@ -3199,7 +3364,8 @@
    "title": "Kitchen Sieve",
    "titleAr": "منخل مطبخ",
    "description": "The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingredients. Its fine mesh design ensures smooth results in your cooking and baking.",
-   "descriptionAr": "منخل المطبخ أداة متعددة الاستخدامات لنخل وتصفية المكونات الجافة والسائلة. شبكته الدقيقة تضمن نتائج ناعمة في الطهي والخبز."
+   "descriptionAr": "منخل المطبخ أداة متعددة الاستخدامات لنخل وتصفية المكونات الجافة والسائلة. شبكته الدقيقة تضمن نتائج ناعمة في الطهي والخبز.",
+   "rating": 3.1
   },
   {
    "sourceId": 136,
@@ -3214,7 +3380,8 @@
    "title": "Vivo X21",
    "titleAr": "Vivo X21",
    "description": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display fingerprint sensor, a high-resolution display, and advanced camera capabilities.",
-   "descriptionAr": "Vivo X21 هاتف ذكي فاخر يركز على أحدث التقنيات. بمستشعر بصمة داخل الشاشة وشاشة عالية الدقة وقدرات تصوير متقدمة."
+   "descriptionAr": "Vivo X21 هاتف ذكي فاخر يركز على أحدث التقنيات. بمستشعر بصمة داخل الشاشة وشاشة عالية الدقة وقدرات تصوير متقدمة.",
+   "rating": 4.3
   },
   {
    "sourceId": 152,
@@ -3227,7 +3394,8 @@
    "title": "Tennis Racket",
    "titleAr": "مضرب تنس",
    "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
-   "descriptionAr": "مضرب التنس قطعة أساسية في رياضة التنس، بإطار وأوتار ومقبض يتيح للاعبين ضرب الكرة."
+   "descriptionAr": "مضرب التنس قطعة أساسية في رياضة التنس، بإطار وأوتار ومقبض يتيح للاعبين ضرب الكرة.",
+   "rating": 4.0
   },
   {
    "sourceId": 32,
@@ -3240,7 +3408,8 @@
    "title": "Milk",
    "titleAr": "حليب",
    "description": "Fresh and nutritious milk, a staple for various recipes and daily consumption.",
-   "descriptionAr": "حليب طازج ومغذٍّ، أساسي في كثير من الوصفات وللاستهلاك اليومي."
+   "descriptionAr": "حليب طازج ومغذٍّ، أساسي في كثير من الوصفات وللاستهلاك اليومي.",
+   "rating": 2.6
   },
   {
    "sourceId": 64,
@@ -3253,7 +3422,8 @@
    "title": "Knife",
    "titleAr": "سكين",
    "description": "The Knife is an essential kitchen tool for chopping, slicing, and dicing. Its sharp blade and ergonomic handle make it a reliable choice for food preparation.",
-   "descriptionAr": "السكين أداة مطبخ أساسية للتقطيع والتشريح والفرم. شفرتها الحادة ومقبضها المريح يجعلانها خياراً موثوقاً لتحضير الطعام."
+   "descriptionAr": "السكين أداة مطبخ أساسية للتقطيع والتشريح والفرم. شفرتها الحادة ومقبضها المريح يجعلانها خياراً موثوقاً لتحضير الطعام.",
+   "rating": 3.3
   },
   {
    "sourceId": 153,
@@ -3266,7 +3436,8 @@
    "title": "Volleyball",
    "titleAr": "كرة طائرة",
    "description": "The Volleyball is a standard ball used in the sport of volleyball. It is designed for passing, setting, and spiking over the net during volleyball matches.",
-   "descriptionAr": "الكرة الطائرة القياسية المستخدمة في المباريات، مصممة للتمرير والإعداد والضرب الساحق فوق الشبكة."
+   "descriptionAr": "الكرة الطائرة القياسية المستخدمة في المباريات، مصممة للتمرير والإعداد والضرب الساحق فوق الشبكة.",
+   "rating": 3.8
   },
   {
    "sourceId": 33,
@@ -3279,7 +3450,8 @@
    "title": "Mulberry",
    "titleAr": "توت أسود",
    "description": "Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.",
-   "descriptionAr": "توت أسود حلو وعصيري، مثالي كوجبة خفيفة أو لإضافته إلى الحلويات وحبوب الإفطار."
+   "descriptionAr": "توت أسود حلو وعصيري، مثالي كوجبة خفيفة أو لإضافته إلى الحلويات وحبوب الإفطار.",
+   "rating": 5.0
   },
   {
    "sourceId": 65,
@@ -3292,7 +3464,8 @@
    "title": "Lunch Box",
    "titleAr": "علبة غداء",
    "description": "The Lunch Box is a convenient and portable container for packing and carrying your meals. With compartments for different foods, it's perfect for on-the-go dining.",
-   "descriptionAr": "علبة الغداء حاوية عملية ومحمولة لتعبئة وجباتك وحملها. بأقسام مخصصة لأطعمة مختلفة، مثالية لتناول الطعام أثناء التنقل."
+   "descriptionAr": "علبة الغداء حاوية عملية ومحمولة لتعبئة وجباتك وحملها. بأقسام مخصصة لأطعمة مختلفة، مثالية لتناول الطعام أثناء التنقل.",
+   "rating": 4.9
   },
   {
    "sourceId": 34,
@@ -3305,7 +3478,8 @@
    "title": "Nescafe Coffee",
    "titleAr": "قهوة Nescafe",
    "description": "Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.",
-   "descriptionAr": "قهوة عالية الجودة من Nescafe بخلطات متنوعة لفنجان غني وممتع."
+   "descriptionAr": "قهوة عالية الجودة من Nescafe بخلطات متنوعة لفنجان غني وممتع.",
+   "rating": 4.8
   },
   {
    "sourceId": 66,
@@ -3321,7 +3495,8 @@
    "title": "Microwave Oven",
    "titleAr": "فرن مايكروويف",
    "description": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups.",
-   "descriptionAr": "فرن المايكروويف جهاز مطبخ متعدد الاستخدامات للطهي السريع وإعادة التسخين وإذابة التجميد. حجمه الصغير يناسب مختلف المطابخ."
+   "descriptionAr": "فرن المايكروويف جهاز مطبخ متعدد الاستخدامات للطهي السريع وإعادة التسخين وإذابة التجميد. حجمه الصغير يناسب مختلف المطابخ.",
+   "rating": 4.8
   },
   {
    "sourceId": 35,
@@ -3334,7 +3509,8 @@
    "title": "Potatoes",
    "titleAr": "بطاطس",
    "description": "Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.",
-   "descriptionAr": "بطاطس نشوية متعددة الاستخدامات، رائعة للشوي والهرس أو كطبق جانبي."
+   "descriptionAr": "بطاطس نشوية متعددة الاستخدامات، رائعة للشوي والهرس أو كطبق جانبي.",
+   "rating": 4.8
   },
   {
    "sourceId": 67,
@@ -3348,7 +3524,8 @@
    "title": "Mug Tree Stand",
    "titleAr": "حامل أكواب",
    "description": "The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs. Keep your favorite mugs easily accessible and neatly displayed in your kitchen.",
-   "descriptionAr": "حامل الأكواب حل أنيق وموفر للمساحة لتنظيم أكوابك. يُبقي أكوابك المفضلة في متناول اليد ومرتبة في مطبخك."
+   "descriptionAr": "حامل الأكواب حل أنيق وموفر للمساحة لتنظيم أكوابك. يُبقي أكوابك المفضلة في متناول اليد ومرتبة في مطبخك.",
+   "rating": 2.6
   },
   {
    "sourceId": 36,
@@ -3361,7 +3538,8 @@
    "title": "Protein Powder",
    "titleAr": "بروتين باودر",
    "description": "Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.",
-   "descriptionAr": "مسحوق بروتين غني بالعناصر الغذائية، مثالي لتزويد نظامك الغذائي بالبروتينات الأساسية."
+   "descriptionAr": "مسحوق بروتين غني بالعناصر الغذائية، مثالي لتزويد نظامك الغذائي بالبروتينات الأساسية.",
+   "rating": 4.2
   },
   {
    "sourceId": 68,
@@ -3374,7 +3552,8 @@
    "title": "Pan",
    "titleAr": "مقلاة",
    "description": "The Pan is a versatile and essential cookware item for frying, sautéing, and cooking various dishes. Its non-stick coating ensures easy food release and cleanup.",
-   "descriptionAr": "المقلاة أداة طهي أساسية ومتعددة الاستخدامات للقلي والتشويح وطهي أطباق متنوعة. طبقتها غير اللاصقة تسهّل الطهي والتنظيف."
+   "descriptionAr": "المقلاة أداة طهي أساسية ومتعددة الاستخدامات للقلي والتشويح وطهي أطباق متنوعة. طبقتها غير اللاصقة تسهّل الطهي والتنظيف.",
+   "rating": 2.8
   },
   {
    "sourceId": 37,
@@ -3387,7 +3566,8 @@
    "title": "Red Onions",
    "titleAr": "بصل أحمر",
    "description": "Flavorful and aromatic red onions, perfect for adding depth to your savory dishes.",
-   "descriptionAr": "بصل أحمر غني بالنكهة والرائحة، مثالي لإضافة عمق إلى أطباقك المالحة."
+   "descriptionAr": "بصل أحمر غني بالنكهة والرائحة، مثالي لإضافة عمق إلى أطباقك المالحة.",
+   "rating": 4.2
   },
   {
    "sourceId": 69,
@@ -3400,7 +3580,8 @@
    "title": "Plate",
    "titleAr": "طبق",
    "description": "The Plate is a classic and essential dishware item for serving meals. Its durable and stylish design makes it suitable for everyday use or special occasions.",
-   "descriptionAr": "الطبق قطعة أساسية وكلاسيكية لتقديم الوجبات. تصميمه المتين والأنيق يناسب الاستخدام اليومي والمناسبات الخاصة."
+   "descriptionAr": "الطبق قطعة أساسية وكلاسيكية لتقديم الوجبات. تصميمه المتين والأنيق يناسب الاستخدام اليومي والمناسبات الخاصة.",
+   "rating": 3.6
   },
   {
    "sourceId": 38,
@@ -3413,7 +3594,8 @@
    "title": "Rice",
    "titleAr": "أرز",
    "description": "High-quality rice, a staple for various cuisines and a versatile base for many dishes.",
-   "descriptionAr": "أرز عالي الجودة، أساسي في مختلف المطابخ وقاعدة متعددة الاستخدامات لأطباق كثيرة."
+   "descriptionAr": "أرز عالي الجودة، أساسي في مختلف المطابخ وقاعدة متعددة الاستخدامات لأطباق كثيرة.",
+   "rating": 3.2
   },
   {
    "sourceId": 70,
@@ -3426,7 +3608,8 @@
    "title": "Red Tongs",
    "titleAr": "ملقط أحمر",
    "description": "The Red Tongs are versatile kitchen tongs suitable for various cooking and serving tasks. Their vibrant color adds a pop of excitement to your kitchen utensils.",
-   "descriptionAr": "الملقط الأحمر ملقط مطبخ متعدد الاستخدامات للطهي والتقديم. لونه الزاهي يضيف لمسة حيوية إلى أدوات مطبخك."
+   "descriptionAr": "الملقط الأحمر ملقط مطبخ متعدد الاستخدامات للطهي والتقديم. لونه الزاهي يضيف لمسة حيوية إلى أدوات مطبخك.",
+   "rating": 4.4
   },
   {
    "sourceId": 39,
@@ -3439,7 +3622,8 @@
    "title": "Soft Drinks",
    "titleAr": "مشروبات غازية",
    "description": "Assorted soft drinks in various flavors, perfect for refreshing beverages.",
-   "descriptionAr": "تشكيلة من المشروبات الغازية بنكهات متنوعة، مثالية للانتعاش."
+   "descriptionAr": "تشكيلة من المشروبات الغازية بنكهات متنوعة، مثالية للانتعاش.",
+   "rating": 4.8
   },
   {
    "sourceId": 71,
@@ -3452,7 +3636,8 @@
    "title": "Silver Pot With Glass Cap",
    "titleAr": "قدر فضي بغطاء زجاجي",
    "description": "The Silver Pot with Glass Cap is a stylish and functional cookware item for boiling, simmering, and preparing delicious meals. Its glass cap allows you to monitor cooking progress.",
-   "descriptionAr": "القدر الفضي بالغطاء الزجاجي أداة طهي أنيقة وعملية للسلق والطهي على نار هادئة. غطاؤه الزجاجي يتيح لك متابعة الطهي."
+   "descriptionAr": "القدر الفضي بالغطاء الزجاجي أداة طهي أنيقة وعملية للسلق والطهي على نار هادئة. غطاؤه الزجاجي يتيح لك متابعة الطهي.",
+   "rating": 3.2
   },
   {
    "sourceId": 40,
@@ -3465,7 +3650,8 @@
    "title": "Strawberry",
    "titleAr": "فراولة",
    "description": "Sweet and succulent strawberries, great for snacking, desserts, or blending into smoothies.",
-   "descriptionAr": "فراولة حلوة وعصيرية، رائعة كوجبة خفيفة أو في الحلويات والعصائر المخفوقة."
+   "descriptionAr": "فراولة حلوة وعصيرية، رائعة كوجبة خفيفة أو في الحلويات والعصائر المخفوقة.",
+   "rating": 3.1
   },
   {
    "sourceId": 72,
@@ -3478,7 +3664,8 @@
    "title": "Slotted Turner",
    "titleAr": "ملعقة قلب مثقّبة",
    "description": "The Slotted Turner is a kitchen utensil designed for flipping and turning food items. Its slotted design allows excess liquid to drain, making it ideal for frying and sautéing.",
-   "descriptionAr": "ملعقة القلب المثقّبة أداة مطبخ مصممة لقلب الطعام. فتحاتها تسمح بتصريف السوائل الزائدة، مما يجعلها مثالية للقلي والتشويح."
+   "descriptionAr": "ملعقة القلب المثقّبة أداة مطبخ مصممة لقلب الطعام. فتحاتها تسمح بتصريف السوائل الزائدة، مما يجعلها مثالية للقلي والتشويح.",
+   "rating": 3.4
   },
   {
    "sourceId": 41,
@@ -3492,7 +3679,8 @@
    "title": "Tissue Paper Box",
    "titleAr": "علبة مناديل",
    "description": "Convenient tissue paper box for everyday use, providing soft and absorbent tissues.",
-   "descriptionAr": "علبة مناديل عملية للاستخدام اليومي، توفر مناديل ناعمة وماصة."
+   "descriptionAr": "علبة مناديل عملية للاستخدام اليومي، توفر مناديل ناعمة وماصة.",
+   "rating": 2.7
   },
   {
    "sourceId": 73,
@@ -3505,7 +3693,8 @@
    "title": "Spice Rack",
    "titleAr": "رف بهارات",
    "description": "The Spice Rack is a convenient organizer for your spices and seasonings. Keep your kitchen essentials within reach and neatly arranged with this stylish spice rack.",
-   "descriptionAr": "رف البهارات منظّم عملي لبهاراتك وتوابلك. يُبقي أساسيات مطبخك في متناول اليد ومرتبة بأناقة."
+   "descriptionAr": "رف البهارات منظّم عملي لبهاراتك وتوابلك. يُبقي أساسيات مطبخك في متناول اليد ومرتبة بأناقة.",
+   "rating": 4.9
   },
   {
    "sourceId": 42,
@@ -3518,7 +3707,8 @@
    "title": "Water",
    "titleAr": "مياه شرب",
    "description": "Pure and refreshing bottled water, essential for staying hydrated throughout the day.",
-   "descriptionAr": "مياه معبأة نقية ومنعشة، أساسية للحفاظ على ترطيب الجسم طوال اليوم."
+   "descriptionAr": "مياه معبأة نقية ومنعشة، أساسية للحفاظ على ترطيب الجسم طوال اليوم.",
+   "rating": 5.0
   },
   {
    "sourceId": 74,
@@ -3531,7 +3721,8 @@
    "title": "Spoon",
    "titleAr": "ملعقة",
    "description": "The Spoon is a versatile kitchen utensil for stirring, serving, and tasting. Its ergonomic design and durable construction make it an essential tool for every kitchen.",
-   "descriptionAr": "الملعقة أداة مطبخ متعددة الاستخدامات للتحريك والتقديم والتذوق. تصميمها المريح وصناعتها المتينة يجعلانها أداة أساسية في كل مطبخ."
+   "descriptionAr": "الملعقة أداة مطبخ متعددة الاستخدامات للتحريك والتقديم والتذوق. تصميمها المريح وصناعتها المتينة يجعلانها أداة أساسية في كل مطبخ.",
+   "rating": 4.0
   },
   {
    "sourceId": 75,
@@ -3544,7 +3735,8 @@
    "title": "Tray",
    "titleAr": "صينية تقديم",
    "description": "The Tray is a functional and decorative item for serving snacks, appetizers, or drinks. Its stylish design makes it a versatile accessory for entertaining guests.",
-   "descriptionAr": "صينية التقديم قطعة عملية وزخرفية لتقديم الوجبات الخفيفة والمقبلات والمشروبات. تصميمها الأنيق يجعلها مثالية لاستقبال الضيوف."
+   "descriptionAr": "صينية التقديم قطعة عملية وزخرفية لتقديم الوجبات الخفيفة والمقبلات والمشروبات. تصميمها الأنيق يجعلها مثالية لاستقبال الضيوف.",
+   "rating": 4.6
   },
   {
    "sourceId": 76,
@@ -3557,7 +3749,8 @@
    "title": "Wooden Rolling Pin",
    "titleAr": "شوبك خشبي",
    "description": "The Wooden Rolling Pin is a classic kitchen tool for rolling out dough for baking. Its smooth surface and sturdy handles make it easy to achieve uniform thickness.",
-   "descriptionAr": "الشوبك الخشبي أداة مطبخ كلاسيكية لفرد العجين. سطحه الأملس ومقابضه المتينة تسهّل الحصول على سماكة متساوية."
+   "descriptionAr": "الشوبك الخشبي أداة مطبخ كلاسيكية لفرد العجين. سطحه الأملس ومقابضه المتينة تسهّل الحصول على سماكة متساوية.",
+   "rating": 2.9
   },
   {
    "sourceId": 77,
@@ -3570,7 +3763,8 @@
    "title": "Yellow Peeler",
    "titleAr": "مقشرة صفراء",
    "description": "The Yellow Peeler is a handy tool for peeling fruits and vegetables with ease. Its bright yellow color adds a cheerful touch to your kitchen gadgets.",
-   "descriptionAr": "المقشرة الصفراء أداة عملية لتقشير الفواكه والخضروات بسهولة. لونها الأصفر الزاهي يضيف لمسة مبهجة إلى أدوات مطبخك."
+   "descriptionAr": "المقشرة الصفراء أداة عملية لتقشير الفواكه والخضروات بسهولة. لونها الأصفر الزاهي يضيف لمسة مبهجة إلى أدوات مطبخك.",
+   "rating": 4.2
   }
  ]
 }

@@ -70,6 +70,7 @@ export type Product = {
   description?: string;
   descriptionAr?: string;
   price?: number;
+  rating?: number;
   image?: {
     asset?: {
       _ref: string;
