@@ -12,6 +12,9 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const projectRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
+
+// A dropped connection should be reported, not stop the whole measurement.
+process.on('uncaughtException', (error) => console.log(`⚠️  Network error: ${error.code ?? error.message}`));
 for (const file of ['.env', '.env.local']) {
     const path = join(projectRoot, file);
     if (!existsSync(path)) continue;
