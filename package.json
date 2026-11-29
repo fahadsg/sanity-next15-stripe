@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "seed": "node scripts/seed/seed-products.mjs"
+    "seed": "node scripts/seed/seed-products.mjs",
+    "diagnose": "node scripts/diagnose-speed.mjs"
   },
   "dependencies": {
     "@oslojs/crypto": "^1.0.1",
