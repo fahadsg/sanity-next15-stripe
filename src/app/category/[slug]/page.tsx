@@ -1,5 +1,7 @@
 import SalesCampaignBanner from '@/components/layout/SalesCampaignBanner';
+import LoadMore from '@/components/product/LoadMore';
 import ProductGrid from '@/components/product/ProductGrid';
+import { parseLimit } from '@/lib/pagination';
 import { getI18n } from '@/i18n/server';
 import { localizedDescription, localizedTitle } from '@/i18n/localize';
 import { getCategoryBySlug, getProductsByCategorySlug } from '@/sanity/lib/client';
@@ -7,11 +9,13 @@ import React from 'react';
 
 type CategoryPageProps = {
     params: Promise<{ slug: string }>;
+    searchParams: Promise<{ limit?: string }>;
 };
-const CategoryPage = async ({ params }: CategoryPageProps) => {
+const CategoryPage = async ({ params, searchParams }: CategoryPageProps) => {
     const { slug } = await params;
+    const limit = parseLimit((await searchParams).limit);
 
-    const [category, products, { locale, t }] = await Promise.all([getCategoryBySlug(slug), getProductsByCategorySlug(slug), getI18n()]);
+    const [category, { products, total }, { locale, t }] = await Promise.all([getCategoryBySlug(slug), getProductsByCategorySlug(slug, limit), getI18n()]);
 
     return (
         <div>
@@ -46,10 +50,11 @@ const CategoryPage = async ({ params }: CategoryPageProps) => {
 
             <section className='container mx-auto py-8'>
                 <div className='text-center mb-8'>
-                    <p className='text-sm text-gray-500'>{t.listing.dealsAvailable(products.length)}</p>
+                    <p className='text-sm text-gray-500'>{t.listing.dealsAvailable(total)}</p>
                 </div>
 
                 <ProductGrid products={products} />
+                <LoadMore shown={products.length} total={total} limit={limit} pathname={`/category/${encodeURIComponent(slug)}`} />
             </section>
         </div>
     );

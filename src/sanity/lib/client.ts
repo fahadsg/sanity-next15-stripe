@@ -32,10 +32,15 @@ export const getCategoryBySlug = async (slug: string) => {
   return category.data as ProductCategory;
 }
 
-export const getProductsByCategorySlug = async (slug: string) => {
-  const query = `*[_type == "product" && references(*[_type == "productCategory" && slug.current == $slug][0]._id)]`
-  const products = await sanityFetch({ query: query, params: { slug } });
-  return products.data as Product[];
+/** The newest `limit` products in a category, plus how many there are in total. */
+export const getProductsByCategorySlug = async (slug: string, limit: number) => {
+  const filter = `_type == "product" && references(*[_type == "productCategory" && slug.current == $slug][0]._id)`
+  const query = `{
+    "products": *[${filter}] | order(_createdAt desc, _id asc) [0...$limit],
+    "total": count(*[${filter}])
+  }`
+  const result = await sanityFetch({ query: query, params: { slug, limit } });
+  return result.data as { products: Product[]; total: number };
 }
 
 export const getProductById = async (id: string) => {
@@ -44,8 +49,9 @@ export const getProductById = async (id: string) => {
   return product.data as Product;
 }
 
-export const searchProducts = async (searchQuery: string) => {
-  const query = `*[_type == "product" && (
+/** The newest `limit` products matching the search, plus how many match in total. */
+export const searchProducts = async (searchQuery: string, limit: number) => {
+  const filter = `_type == "product" && (
     title match "*" + $searchQuery + "*" ||
     titleAr match "*" + $searchQuery + "*" ||
     description match "*" + $searchQuery + "*" ||
@@ -53,8 +59,12 @@ export const searchProducts = async (searchQuery: string) => {
     category->title match "*" + $searchQuery + "*" ||
     category->titleAr match "*" + $searchQuery + "*" ||
     category->slug.current match "*" + $searchQuery + "*"
-  )]`;
+  )`;
+  const query = `{
+    "products": *[${filter}] | order(_createdAt desc, _id asc) [0...$limit],
+    "total": count(*[${filter}])
+  }`;
 
-  const products = await sanityFetch({ query: query, params: { searchQuery } });
-  return products.data as Product[];
+  const result = await sanityFetch({ query: query, params: { searchQuery, limit } });
+  return result.data as { products: Product[]; total: number };
 }

@@ -1,16 +1,19 @@
 import SalesCampaignBanner from '@/components/layout/SalesCampaignBanner';
+import LoadMore from '@/components/product/LoadMore';
 import ProductGrid from '@/components/product/ProductGrid';
+import { parseLimit } from '@/lib/pagination';
 import { getI18n } from '@/i18n/server';
 import { searchProducts } from '@/sanity/lib/client';
 import React from 'react';
 
 type SearchPageProps = {
-    searchParams: Promise<{ query: string }>;
+    searchParams: Promise<{ query?: string; limit?: string }>;
 };
 const SearchPage = async ({ searchParams }: SearchPageProps) => {
-    const { query } = await searchParams;
+    const { query = '', limit: limitParam } = await searchParams;
+    const limit = parseLimit(limitParam);
 
-    const [products, { t }] = await Promise.all([searchProducts(query), getI18n()]);
+    const [{ products, total }, { t }] = await Promise.all([searchProducts(query, limit), getI18n()]);
 
     return (
         <div>
@@ -51,10 +54,11 @@ const SearchPage = async ({ searchParams }: SearchPageProps) => {
 
             <section className='container mx-auto py-8'>
                 <div className='text-center mb-8'>
-                    <p className='text-sm text-gray-500'>{t.listing.dealsAvailable(products.length)}</p>
+                    <p className='text-sm text-gray-500'>{t.listing.dealsAvailable(total)}</p>
                 </div>
 
                 <ProductGrid products={products} />
+                <LoadMore shown={products.length} total={total} limit={limit} pathname='/search' searchParams={{ query }} />
             </section>
         </div>
     );
