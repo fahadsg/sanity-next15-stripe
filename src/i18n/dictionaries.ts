@@ -61,6 +61,7 @@ const en = {
         dealsAvailable: (count: number) => `🎉 ${count} Amazing Deals Available Now!`,
         showing: (shown: number, total: number) => `Showing ${shown} of ${total} products`,
         loadMore: 'Load more',
+        loadingMore: 'Loading...',
     },
     cart: {
         title: 'Shopping Cart',
@@ -208,6 +209,7 @@ const ar: Dictionary = {
         dealsAvailable: (count) => `🎉 ${count} عرضاً رائعاً متاحاً الآن!`,
         showing: (shown, total) => `عرض ${shown} من أصل ${total} منتج`,
         loadMore: 'عرض المزيد',
+        loadingMore: 'جارٍ التحميل...',
     },
     cart: {
         title: 'سلة التسوق',

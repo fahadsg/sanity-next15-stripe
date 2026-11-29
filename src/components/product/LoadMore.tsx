@@ -1,6 +1,7 @@
 import { getI18n } from '@/i18n/server';
 import { MAX_LIMIT, PAGE_SIZE } from '@/lib/pagination';
 import Link from 'next/link';
+import LoadMoreLabel from './LoadMoreLabel';
 import React from 'react';
 
 type LoadMoreProps = {
@@ -33,9 +34,10 @@ const LoadMore = async ({ shown, total, limit, pathname, searchParams = {} }: Lo
                 <Link
                     href={`${pathname}?${nextParams.toString()}`}
                     scroll={false}
+                    prefetch={false}
                     className='bg-black text-white px-8 py-3 rounded-full font-bold hover:bg-gray-900 transition-colors'
                 >
-                    {t.listing.loadMore}
+                    <LoadMoreLabel label={t.listing.loadMore} loadingLabel={t.listing.loadingMore} />
                 </Link>
             )}
         </div>
